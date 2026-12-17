@@ -1,0 +1,216 @@
+{
+  "id": 106,
+  "slug": "bifold-closet-door-knob-placement",
+  "type": "informational",
+  "cluster": "knobs-finishes-and-styles",
+  "title": "Where to Place a Knob on a Bi-Fold Closet Door",
+  "metaDescription": "Center of the lead panel vs edge of the pivot panel? Use simple folding-door leverage physics so heavy bifold doors glide open smoothly.",
+  "primaryKeyword": "where to put knob on bifold door",
+  "secondaryKeywords": [
+    "where to put knob on bifold door",
+    "knobs finishes and styles guide",
+    "Prime-Line Bifold Knob specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"where to put knob on bifold door\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Prime-Line Bifold Knob"
+  ],
+  "specBadge": {
+    "holeCenter": "Single Hole (3/16\" Bore)",
+    "screwThread": "#8-32 UNC / M4 Machine Bolt",
+    "material": "Solid Die-Cast Zinc or Stamped Brass",
+    "overlayOrLoad": "1-1/8\" to 1-3/8\" Bifold Door Thickness",
+    "bestFit": "Hollow-Core, Louvered & 6-Panel Bifold Closets"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "9 min read",
+  "wordCount": 1800,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Install a bi-fold closet door knob at the vertical midpoint—roughly 36\" to 38\" from the finished floor—on the leading (free-sliding) panel rather than the fixed pivot panel. On hollow-core flush or paneled doors, mount it dead-center horizontally across the lead panel (or 2\" in from the meeting stile edge on solid wood stiles) so pulling initiates immediate track folding without binding.",
+  "products": [
+    {
+      "name": "Prime-Line N 7372 Die-Cast Bifold Door Knob",
+      "badge": "Best Heavy-Duty Standard",
+      "bestFor": "Hollow-core flush and molded 6-panel bi-fold closet doors up to 1-3/8\" thick",
+      "centerToCenter": "Single Hole (3/16\" drill bit)",
+      "material": "Solid die-cast zinc alloy",
+      "finish": "Satin Nickel, Matte Black, Antique Brass, White",
+      "priceRange": "$6–$10",
+      "keySpecs": [
+        "1-11/16\" (43mm) wide cupped face with 1-3/8\" projection",
+        "Oversized 15/16\" base flange prevents hollow-core skin crushing",
+        "Includes dual-length #8-32 machine screws for 1-1/8\" and 1-3/8\" doors"
+      ],
+      "pros": [
+        "Wide 15/16\" base footprint spreads torque safely across thin hardboard skins",
+        "Deep 1-3/8\" projection clears fingertips cleanly on heavy solid-pine louvers"
+      ],
+      "cons": [
+        "1-3/8\" projection can strike recessed closet casing if mounted too close to the hinge",
+        "Single-screw design benefits from a drop of blue threadlocker on high-traffic closets"
+      ],
+      "analysis": "Prime-Line's N 7372 series is the contractor benchmark for residential bi-fold closets because its base geometry actually respects hollow-core door construction. Standard kitchen cabinet knobs often feature tiny 3/8\" stems that punch straight through 1/8\" molded Masonite skins the moment someone yanks a sticking overhead track. By contrast, the N 7372 casts a broad 15/16\" bearing collar right into the zinc body, distributing pull forces evenly without needing a bulky trim rosette. The 1-11/16\" face diameter fills a closed fist naturally—far easier to grab than a 1\" dresser knob—and the dual supplied screws handle both older 1-1/8\" hollow doors and modern 1-3/8\" solid-core panels cleanly.",
+      "queryUS": "Prime-Line N 7372 bifold closet door knob",
+      "queryES": "pomo puerta plegable armario Prime-Line N 7372"
+    },
+    {
+      "name": "Prime-Line N 6755 Low-Profile Bifold Door Pull",
+      "badge": "Best Tight-Clearance Option",
+      "bestFor": "Double-bifold closets and tight trim pockets needing minimal projection",
+      "centerToCenter": "Single Hole (3/16\" drill bit)",
+      "material": "Stamped heavy-gauge steel / brass-plated steel",
+      "finish": "Brass Plated, Satin Nickel, Antique Brass",
+      "priceRange": "$5–$8",
+      "keySpecs": [
+        "1-3/4\" wide contoured pull diameter with 3/4\" base flange",
+        "Ultra-slim 9/16\" projection avoids hitting adjacent folded panels",
+        "Fits up to 1-3/8\" thick closet doors"
+      ],
+      "pros": [
+        "9/16\" low profile prevents panel-to-panel bruising when folded 180 degrees",
+        "Economical multi-pack pricing for linen closets and bedroom wardrobes"
+      ],
+      "cons": [
+        "Shallow clearance feels tight for larger hands on stiff steel top tracks",
+        "Stamped lip is thinner than solid die-cast zinc knobs"
+      ],
+      "analysis": "When two bi-fold panels fold flat against a narrow drywall return or shallow door jamb casing, a standard 1-3/8\" projecting knob acts like a doorstop—preventing the closet from opening fully and denting the paint on the pivot panel. Prime-Line's N 6755 cuts total projection down to just 9/16\" while preserving a 1-3/4\" palm-friendly diameter. That shallow profile lets the folded panels tuck parallel to each other with almost zero standoff interference. Pair it with properly lubricated nylon top guide rollers so you never need a deep finger hook to break the door free from the snubber catch.",
+      "queryUS": "Prime-Line N 6755 low profile bifold door knob",
+      "queryES": "tirador perfil bajo puerta plegable Prime-Line N 6755"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bifold-leverage-physics",
+      "heading": "Folding-Door Leverage Physics: Lead Panel Center vs. Edge",
+      "level": 2,
+      "paragraphs": [
+        "A bi-fold closet door works on a simple three-point linkage: the anchored pivot panel swings at the jamb, three butt hinges connect the two leaves down the center seam, and an upper nylon guide roller slides inside the overhead steel track on the leading panel. Where you drill your single mounting hole determines whether that linkage glides effortlessly or binds sideways inside the track.",
+        "Never mount a knob on the fixed jamb-side pivot panel—pulling near the hinge pin creates massive lateral friction against the overhead track and rips bottom pivot brackets out of the floor jamb. Instead, place the knob on the leading (non-pivoting) panel. On standard 24\", 30\", and 36\" bi-fold units, finish carpenters favor two distinct spots on that leading panel depending on door construction and track stiffness: dead-center horizontally across the lead panel, or near the outer meeting edge."
+      ],
+      "bullets": [
+        "Dead-Center of the Lead Panel (Most Forgiving): Pulling from the horizontal midpoint of the leading panel applies balanced inward-and-outward force perpendicular to the track, folding the center hinge cleanly without racking lightweight hollow-core panels.",
+        "Outer Meeting Edge (2\"–2-1/2\" from the Lead Edge): Ideal on heavier solid-pine louvered or flush doors because it maximizes the lever arm from the center hinge, though pulling straight toward your body without guiding sideways can jam worn guide wheels.",
+        "Double-Door Closets (4-Panel Openings): Keep both knobs symmetrically placed on the two inner leading panels—either centered on each lead leaf or 2-1/2\" in from the center meeting gap—so the opening reads visually balanced like French doors."
+      ]
+    },
+    {
+      "id": "exact-height-and-offset-chart",
+      "heading": "Exact Height & Horizontal Offset Specs by Door Construction",
+      "level": 2,
+      "paragraphs": [
+        "Vertically, follow standard interior passage-latch ergonomics: mount the knob center 36\" to 38\" up from the finished floor. That puts the handle naturally at relaxed forearm height for adults while keeping it reachable for kids. If the door has a horizontal lock-rail (common on colonial 6-panel or louvered doors), align the knob vertically with the center of that middle rail—even if it lands at 35\" or 39\"—so the screw passes through solid framing rather than a hollow panel cavity.",
+        "Horizontally, always verify whether your door is hollow-core Masonite, molded 6-panel, or solid rail-and-stile wood before touching a drill. Hollow-core doors only contain a 1-1/8\" to 1-1/4\" perimeter pine stile along the vertical edges; drilling 2-1/2\" inward from the edge drops your screw straight into cardboard honeycomb core."
+      ],
+      "table": {
+        "headers": [
+          "Bifold Door Type",
+          "Recommended Panel",
+          "Horizontal Position",
+          "Height From Floor",
+          "Core & Hardware Note"
+        ],
+        "rows": [
+          [
+            "Flush Hollow-Core (Masonite)",
+            "Leading (track-guide) panel",
+            "Exact horizontal center of lead panel",
+            "36\" to 38\"",
+            "Use 15/16\" wide-base knob + 1\" fender washer inside hollow cavity"
+          ],
+          [
+            "Molded 6-Panel Hollow-Core",
+            "Leading (track-guide) panel",
+            "Center of panel or center of lock rail stile",
+            "Center of middle cross rail (~36\"–38\")",
+            "Avoid recessed bevel edges so knob base seats dead flat"
+          ],
+          [
+            "Solid Wood / Raised Panel",
+            "Leading (track-guide) panel",
+            "2\" to 2-1/4\" from outer lead edge (on stile)",
+            "36\" to 38\" (aligned with mid-rail)",
+            "Solid pine stile supports 1-3/8\" screw torque with zero crush risk"
+          ],
+          [
+            "Full or Half Louvered Pine",
+            "Leading (track-guide) panel",
+            "Center of solid lock rail or 2\" in on outer stile",
+            "Center of solid divider rail (~36\")",
+            "Never drill through angled louver slats"
+          ],
+          [
+            "Double 4-Panel Wardrobe",
+            "Both inner leading panels",
+            "Symmetric: center of each lead leaf or 2-1/2\" from center seam",
+            "Exact matched height (36\"–38\")",
+            "Verify both doors share identical 1/8\" center reveal before drilling"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hollow-core-crushing-and-screw-math",
+      "heading": "Preventing Hollow-Core Crushing & Getting Screw Length Right",
+      "level": 2,
+      "paragraphs": [
+        "Most residential builder-grade bi-fold doors are 1-3/8\" thick (older mobile homes and narrow closets occasionally use 1-1/8\" doors) built from two 1/8\" hardboard skins laminated over corrugated paper honeycomb. When you drill right through the middle of a hollow-core lead panel and tighten a small kitchen cabinet knob, the rear screw head pulls straight into the soft back face while the front stem dimples the finished skin.",
+        "Solve both issues at once with proper fastener hardware. Choose a dedicated bi-fold knob with at least a 15/16\" to 1\" base collar—like the Prime-Line N 7372—and slip a 3/16\" × 1\" zinc fender washer under the screw head on the closet side of the door. For thread length on a 1-3/8\" hollow door, use a 1-1/2\" #8-32 machine screw (not the standard 1\" kitchen door screw, which stops short inside the hollow core). On solid-pine stiles, a 1-5/8\" screw provides slightly deeper thread engagement inside the knob post."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "When drilling through hollow-core skins, apply blue painter's tape over the exit point on the closet side and drill with a sharp 3/16\" brad-point bit at high RPM with light pressure. Never hammer a screw through—let the bit cut cleanly so the rear hardboard skin stays intact under the fender washer."
+      }
+    },
+    {
+      "id": "pinch-points-and-folding-clearance",
+      "heading": "Avoiding Pinch Points & Wall-Casing Strikes at 180 Degrees",
+      "level": 2,
+      "paragraphs": [
+        "Before committing your pencil mark, fold the bi-fold door completely open and check two clearances that DIYers routinely miss. First, check the center hinge seam: never mount a knob within 2\" of the hinged side of the lead panel. When the two panels fold together like a book, fingers gripping a knob near the center hinges get pinched harshly between the closing stiles.",
+        "Second, check how the two panels stack when fully retracted against the side jamb. If your knob is centered horizontally on the leading panel, it sits neatly behind the open edge when folded—unless a bulky 1-3/8\" knob bumps against deep door casing or an adjacent bedroom entry door. In tight hallway alcoves with less than 1-1/2\" of side clearance, swap to a 9/16\" low-profile pull like the Prime-Line N 6755 or shift placement closer to the leading edge where the knob protrudes past the casing rather than crushing against the trim."
+      ]
+    },
+    {
+      "id": "step-by-step-drilling-workflow",
+      "heading": "Clean Installation Workflow for Single or Double Closets",
+      "level": 2,
+      "paragraphs": [
+        "Confirm the overhead track and bottom pivot adjuster are dialed in before installing any knob. If the top snubber clip holds the door too tightly or the panels scrape the carpet pile, even a perfectly placed knob will feel stiff and strain the door skin. Adjust the threaded bottom pivot pin until the vertical reveal between the jamb and pivot panel measures an even 1/4\" top to bottom.",
+        "Next, mark your 36\"–38\" height with a tape measure from the finished floor (not from the bottom of the door, which may have been trimmed unevenly for thick carpet), then locate the horizontal center of the leading panel or solid stile with a combination square. Drill straight through using a 3/16\" bit—holding a scrap block tightly against the back face prevents blowout—slip a fender washer onto the 1-1/2\" #8-32 machine screw, and snug the knob until it resists spinning without dimpling the door skin."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should a bi-fold door knob go in the center of the panel or on the edge?",
+      "answer": "Place it on the leading (non-pivoting) panel—never the fixed pivot panel. Centering the knob horizontally on the lead panel works best for hollow-core flush and molded doors because it folds the track smoothly without racking, whereas placing it 2\" from the outer edge works well on solid-wood stiles with sturdy center rails."
+    },
+    {
+      "question": "How high from the floor should a closet bi-fold door knob be installed?",
+      "answer": "Mount the knob 36\" to 38\" above the finished floor, matching standard interior passage-handle ergonomics. On 6-panel or louvered doors with a horizontal middle lock rail, align the knob height with the vertical center of that solid rail so the screw anchors cleanly."
+    },
+    {
+      "question": "Do I put one knob or two knobs on a double bi-fold closet door?",
+      "answer": "Install one knob per folding pair—meaning two knobs total on a four-panel double bi-fold opening. Place them symmetrically on the two inner leading panels, either centered on each lead leaf or mirrored 2\" to 2-1/2\" inward from the center meeting gap."
+    },
+    {
+      "question": "What screw length do I need for a bi-fold door knob?",
+      "answer": "Standard residential bi-fold doors measure 1-3/8\" thick, which requires a 1-1/2\" to 1-5/8\" #8-32 machine screw (older 1-1/8\" doors use a 1-1/4\" screw). Standard 1\" kitchen cabinet screws are too short and will not reach the knob threads."
+    }
+  ],
+  "relatedSlugs": [
+    "best-champagne-bronze-hardware-sets",
+    "best-knurled-industrial-pulls-knobs",
+    "best-matte-black-hardware-multi-packs",
+    "unlacquered-vs-lacquered-pvd-brass"
+  ]
+}

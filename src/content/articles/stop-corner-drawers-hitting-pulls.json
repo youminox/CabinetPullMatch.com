@@ -1,0 +1,229 @@
+{
+  "id": 230,
+  "slug": "stop-corner-drawers-hitting-pulls",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Stop Corner Kitchen Drawers From Hitting Pulls",
+  "metaDescription": "Fix L-shaped corner drawer collisions using low-projection cup pulls, edge tabs, filler strips, and exact 90-degree swing geometry checks.",
+  "primaryKeyword": "corner drawer hitting cabinet pull",
+  "secondaryKeywords": [
+    "corner drawer hitting cabinet pull",
+    "pulls and hole centers guide",
+    "Amerock BP36574 Edge Pull specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"corner drawer hitting cabinet pull\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock BP36574 Edge Pull"
+  ],
+  "specBadge": {
+    "holeCenter": "3-3/4\" (96mm) / Edge-Mount",
+    "screwThread": "#8-32 UNC / Rear Wood Screws",
+    "material": "Extruded Aluminum / 304 Stainless",
+    "overlayOrLoad": "1/2\" to 1-1/4\" Overlay + 1-1/2\" to 3\" Corner Filler",
+    "bestFit": "L-Shaped & U-Shaped Kitchen Corner Drawers"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "10 min read",
+  "wordCount": 2112,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A corner drawer hits an adjacent pull when the perpendicular cabinet's corner filler plus door reveal is narrower than the protruding hardware depth. To clear a standard 1-1/4\" to 1-1/2\" bar pull without binding, you need at least a 2\" to 2-1/2\" corner filler—or you must swap the obstructing handle for a low-projection edge tab or flush recessed pull.",
+  "products": [
+    {
+      "name": "Amerock BP36574 Edge Pull",
+      "badge": "Best Low-Clearance Fix",
+      "bestFor": "Tight 90-degree corners with 1-1/2\" filler strips where bar pulls collide",
+      "centerToCenter": "3-3/4\" (96mm) screw spacing; 4-9/16\" (116mm) overall length",
+      "material": "Extruded Aluminum",
+      "finish": "Matte Black / Satin Nickel / Golden Champagne",
+      "priceRange": "$8–$14",
+      "keySpecs": [
+        "1-5/8\" (41mm) total top-to-front depth; roughly 7/8\" front lip projection past a 3/4\" drawer face",
+        "Rear-edge mounting requires zero front face boring",
+        "1\" (25mm) slim profile height fits standard 3/4\" (19mm) drawer fronts and doors"
+      ],
+      "pros": [
+        "Shaves 3/8\" to 5/8\" off standard bar pull protrusion at the collision plane",
+        "Clean rear-bevel screw mount avoids plugging existing front holes when paired with a new drawer front or top-rail reveal"
+      ],
+      "cons": [
+        "Requires a minimum 1/8\" (3mm) vertical reveal above the drawer front so the top flange clears the countertop overhang or upper rail"
+      ],
+      "analysis": "The Amerock BP36574 Edge Pull solves one of the most common finish carpentry mistakes in L-shaped and U-shaped kitchens without tearing out installed cabinet boxes. Unlike a conventional 3-3/4\" (96mm) wire or bar pull that stands 1-1/4\" to 1-1/2\" proud of the drawer face, the BP36574 wraps over the top edge of a 3/4\" (19mm) door or drawer front with rear-mounted fasteners. While Amerock lists total front-to-back depth at 1-5/8\" (41mm), nearly half of that span rests atop the 3/4\" drawer thickness itself, leaving roughly 7/8\" of front lip projection in the swing path of the perpendicular drawer. On cabinets built with a narrow 1-1/2\" corner filler, swapping out a chunky knob or Euro bar for this edge tab frequently recovers the missing 1/2\" of clearance instantly. Check your upper reveal before ordering: you need at least 1/8\" (3mm) between the top of the drawer front and the countertop apron or upper frame rail so the 1/16\" mounting flange slides without scraping.",
+      "queryUS": "Amerock BP36574 Edge Pull 96mm",
+      "queryES": "Amerock BP36574 tirador borde 96mm"
+    },
+    {
+      "name": "Sugatsune HH-FB Recessed Flush Pull",
+      "badge": "Best Zero-Projection Option",
+      "bestFor": "Corners with 3/4\" or zero filler where any protruding lip blocks drawer travel",
+      "centerToCenter": "Routed mortise pocket (typically 3-15/16\" x 1-11/16\" cutout)",
+      "material": "304 Stainless Steel",
+      "finish": "Satin Stainless / Polished Stainless",
+      "priceRange": "$18–$28",
+      "keySpecs": [
+        "Zero to 1/16\" (1.5mm) face projection after mortising",
+        "1/2\" (13mm) minimum recess depth inside 3/4\" (19mm) solid wood or MDF front",
+        "Concealed screw mounting inside the finger cup"
+      ],
+      "pros": [
+        "Eliminates hardware protrusion completely so perpendicular drawers glide past a 3/4\" panel",
+        "304 stainless steel resists sink-corner splashes and wet-hand corrosion"
+      ],
+      "cons": [
+        "Requires a plunge router, mortising template, and steady hand on finished drawer fronts"
+      ],
+      "analysis": "When a cabinet installer leaves only a 1\" scribe molding or zero corner filler between two perpendicular runs, even a slim edge pull can clip the passing drawer box. The Sugatsune HH-FB Recessed Flush Pull is the definitive mechanical cure because its finger cup sinks into a routed 1/2\"-deep pocket inside a standard 3/4\" (19mm) drawer front. Once seated, the perimeter flange sits virtually flush—projecting no more than 1/16\" (1.5mm)—giving the perpendicular drawer full travel past the face plane. Because the pocket cuts through roughly two-thirds of a 3/4\" front, verify you have at least 1/4\" of solid back wall remaining before routing, and never place a mortise directly over a glued five-piece Shaker rail-and-stile joint where a thin center panel sits. On slab drawers or solid rail bands, a quick pass with a 1/4\" spiral upcut bit and a shop-made template creates a factory-clean recess that stops corner collisions permanently.",
+      "queryUS": "Sugatsune recessed flush cabinet pull 304 stainless",
+      "queryES": "Sugatsune tirador empotrado acero inoxidable 304"
+    }
+  ],
+  "sections": [
+    {
+      "id": "corner-clearance-math",
+      "heading": "The Exact 90-Degree Clearance Formula Behind Corner Drawer Collisions",
+      "level": 2,
+      "paragraphs": [
+        "Corner drawer collisions rarely happen because a drawer slide is crooked; they happen because cabinet layouts forget to add hardware projection to door and drawer overlay math. At a 90-degree L-corner, Drawer A must travel straight forward past the face plane of Cabinet B, including whatever knob, bar pull, or appliance handle is bolted onto Cabinet B.",
+        "To verify whether two cabinets will clear before drilling a single #8-32 UNC or M4 x 0.7 hole, calculate Total Corner Clearance Demand: take the perpendicular cabinet's door or drawer projection from its box front (usually 3/4\" front thickness plus 1/16\" rubber bumper, or 13/16\" total), add the pull's front projection (typically 1-1/8\" to 1-1/2\"), and add 1/8\" for drawer slide lateral play. That equals 2-1/16\" to 2-7/16\" of required clear space from the inside edge of Drawer A's opening.",
+        "On a frameless European-style cabinet with 1-1/4\" full-overlay fronts, the drawer front overhangs the cabinet side panel almost to the edge. If the kitchen designer installed only a standard 1-1/2\" corner filler strip between the two runs, subtracting the 1-1/4\" drawer overhang and 1-3/8\" pull projection leaves a negative clearance of -1-1/8\"—meaning the drawer cannot open past the adjacent pull at all."
+      ],
+      "bullets": [
+        "Framed 1/2\" overlay cabinets naturally retain 1\" of exposed face-frame stile next to the drawer, reducing required filler width compared to frameless boxes.",
+        "Frameless 1-1/4\" full-overlay cabinets push the drawer face within 1/16\" of the box edge, forcing the corner filler to carry 100% of the hardware clearance.",
+        "Double-front or thick 7/8\" solid wood custom drawers add an extra 1/8\" of front travel collision risk and often need 1-1/2\" to 1-3/4\" #8-32 mounting screws."
+      ]
+    },
+    {
+      "id": "clearance-reference-table",
+      "heading": "Hardware Projection vs. Minimum Corner Filler Width",
+      "level": 2,
+      "paragraphs": [
+        "Use the table below to match your existing corner filler width to safe pull projections for both traditional 1/2\" overlay face-frame cabinets and modern 1-1/4\" full-overlay frameless boxes. Measurements assume standard 3/4\" (19mm) cabinet fronts with 1/8\" lateral safety clearance."
+      ],
+      "table": {
+        "headers": [
+          "Hardware Profile",
+          "Typical Front Projection",
+          "Min. Filler (1/2\" Overlay Face-Frame)",
+          "Min. Filler (1-1/4\" Full-Overlay Frameless)",
+          "Collision Risk Level"
+        ],
+        "rows": [
+          [
+            "Flush Recessed Pull (e.g., Sugatsune HH-FB)",
+            "0\" to 1/16\" (1.5mm)",
+            "1\" (0\" extra filler needed)",
+            "1-1/4\" to 1-1/2\"",
+            "Zero — clears tightest scribes"
+          ],
+          [
+            "Low-Profile Edge Tab (e.g., Amerock BP36574)",
+            "3/4\" to 7/8\" (19–22mm)",
+            "1-1/4\" to 1-1/2\"",
+            "1-3/4\" to 2\"",
+            "Low — ideal retrofit fix"
+          ],
+          [
+            "Shallow Cup Pull",
+            "3/4\" to 1\" (19–25mm)",
+            "1-1/2\" to 1-3/4\"",
+            "2\" to 2-1/4\"",
+            "Moderate — check flared bottom edge"
+          ],
+          [
+            "Standard Mushroom Knob",
+            "1\" to 1-1/8\" (25–29mm)",
+            "1-3/4\" to 2\"",
+            "2-1/4\" to 2-1/2\"",
+            "Moderate-High on 1-1/2\" fillers"
+          ],
+          [
+            "Euro Bar Pull / Tubular Handle",
+            "1-1/4\" to 1-1/2\" (32–38mm)",
+            "2\" to 2-1/4\"",
+            "2-1/2\" to 3\"",
+            "High — primary cause of corner crashes"
+          ],
+          [
+            "Heavy Appliance Pull (12\"–18\" CC)",
+            "1-3/4\" to 2-1/4\" (44–57mm)",
+            "2-1/2\" to 3\"",
+            "3\" to 3-1/2\"",
+            "Severe — keep off perpendicular corners"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hinged-door-and-slide-adjustments",
+      "heading": "90-Degree Swing Geometry, Hinge Clips, and Slide Clearance Checks",
+      "level": 2,
+      "paragraphs": [
+        "Not every corner collision happens between two sliding drawers. Often a corner drawer catches the pull on an adjacent lazy Susan bifold door, a sink-base hinged door, or a 90-degree blind corner cabinet. Even worse, swinging a hinged door open beyond 90 degrees can slam its handle straight into a perpendicular drawer front and chip painted maple or thermofoil.",
+        "First inspect your concealed European hinges. Most frameless and face-frame cup hinges bore a 35mm hole at 12–13mm depth with a 3mm to 6mm K-tab setback from the door edge, opening to 105 or 110 degrees by default. Snapping an 86-degree or 95-degree angle restriction clip into the hinge cup stops the door just before its handle crosses the adjacent drawer plane. Many Blum CLIP top BLUMOTION hinges accept a push-in plastic restrictor pin in under ten seconds without unmounting the door.",
+        "Next check whether drawer slide clearances give you hidden lateral recovery. Side-mount ball-bearing slides consume exactly 1/2\" (12.7mm) per side, whereas undermount slides like the Blum TANDEM 563H (for up to 5/8\" drawer box sides) or 563F (for 3/4\" drawer box sides) hide beneath the box. If your drawer front hits a corner knob by only 1/16\" to 1/8\", you can sometimes shift the drawer front laterally using the eccentric cam adjusters on Blum undermount locking devices, or swap a proud 3/4\" overlay front for a slightly trimmed front on that single bank—though reducing hardware projection almost always looks cleaner than uneven vertical reveals."
+      ],
+      "callout": {
+        "label": "Field Carpentry Tip",
+        "text": "Before swapping pulls on an already-drilled drawer front, check your existing center-to-center (CC) measurement carefully. Many builders mistake 3-3/4\" (96mm) metric pulls for 4\" (101.6mm) imperial pulls—a 1/4\" discrepancy that forces wood-filler patching and repainting if you order the wrong replacement."
+      }
+    },
+    {
+      "id": "five-minute-retrofit-fixes",
+      "heading": "Five Practical Retrofits Without Rebuilding Your Corner Cabinets",
+      "level": 2,
+      "paragraphs": [
+        "Once cabinets are scribed to the wall and countertops are templated with stone, pulling a base box out to insert a wider filler strip is off the table. Fortunately, five targeted adjustments resolve nearly every corner drawer clash in existing kitchens."
+      ],
+      "bullets": [
+        "Offset the perpendicular pull horizontally: On a wide 30\" or 36\" drawer bank next to a corner, mounting two balanced pulls centered on the left and right thirds—rather than a single oversized 10-1/16\" (256mm) pull—still leaves the corner side clear, or shifting a knob 1-1/2\" away from the corner stile if un-drilled.",
+        "Install a corner-side edge pull or recessed pull only on the obstructing cabinet: Keep your matching 5-1/16\" (128mm) or 6-5/16\" (160mm) bar pulls everywhere else in the kitchen, and switch only the single offending corner door or drawer to a matching-finish edge tab like the Amerock BP36574.",
+        "Switch a protruding square knob to a low-profile chamfered knob or T-bar turned vertically? Wait—avoid rotating pulls sideways unless it suits a tall door; instead swap a 1-3/8\" deep bar pull for a 7/8\" low-projection oval knob when only 3/8\" is missing.",
+        "Add a spacer behind the drawer box? No—moving a drawer inward only works on inset doors; for overlay drawers, check if the perpendicular lazy Susan door's 35mm hinge overlays can be dialed 2mm outward toward the middle of its own opening via the side adjustment screw.",
+        "Trim and re-edge-band the colliding drawer front by 1/4\" on the corner side: If the drawer front is a flat-slab MDF or painted wood piece and sits next to a dark shadow line, ripping 1/4\" off the inner edge and shifting the front 1/8\" away from the corner recovers clearance, though replacing the offending hardware remains cleaner."
+      ]
+    },
+    {
+      "id": "drilling-mistakes-to-avoid",
+      "heading": "Common Drilling and Hardware Sizing Traps in L-Shaped Layouts",
+      "level": 2,
+      "paragraphs": [
+        "Most corner collisions begin on installation day when installers drill the entire kitchen with a single jig setting without doing a dry-fit sweep at the corners. Always clamp or blue-tape your actual pulls onto both corner drawers and test full extension before boring the 3/16\" (5mm) pass-through holes.",
+        "Watch out for dishwasher and refrigerator handles at the end of a run as well. A pro-style appliance pull (typically 12\" = 305mm to 18\" = 457mm CC) often projects 1-7/8\" to 2-1/4\" off the panel—nearly double a standard drawer pull. Placing a drawer bank at 90 degrees to an integrated dishwasher without a 3\" corner return filler will trap the top silverware drawer permanently.",
+        "Finally, watch your 1/3 drawer proportion rule when downsizing a wide corner-adjacent pull. On a 24\" drawer front, an 8\" pull obeys the classic 1/3 visual scale, yet if you drop down to a 3\" (76.2mm) or 3-3/4\" (96mm) pull to gain side clearance on a narrow drawer, make sure its projection actually drops too—many 3\" bar pulls still stick out 1-3/8\" just like their 12\" siblings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How wide should a corner cabinet filler be so drawers don't hit pulls?",
+      "answer": "Plan for at least a 2\" to 2-1/2\" corner filler on frameless 1-1/4\" full-overlay cabinets, or a 1-1/2\" to 2\" filler on traditional 1/2\" overlay face-frame cabinets, when using standard 1-1/4\" to 1-3/8\" projecting bar pulls. If you have protruding appliance handles on a corner-adjacent paneled dishwasher, step up to a 3\" filler."
+    },
+    {
+      "question": "Can I fix a corner drawer hitting a pull without plugging and repainting holes?",
+      "answer": "Yes, if you replace the offending pull with a wider backplate or a low-projection pull that shares the exact same center-to-center hole spacing—such as swapping a 1-3/8\" deep 96mm bar pull for a 7/8\" deep 96mm shallow cup pull. If you switch to a top-edge pull like the Amerock BP36574 on an already-drilled front, you will need wood filler, sanding, and touch-up paint for the old face holes."
+    },
+    {
+      "question": "Why does my corner drawer clear an empty cabinet door but hit the handle when installed?",
+      "answer": "Installers frequently check cabinet clearance using only the 3/4\" (19mm) wood door thickness, forgetting that standard knobs add 1\" to 1-1/8\" and bar pulls add 1-1/4\" to 1-1/2\" past the door face. Always measure total projection from the cabinet box face to the outermost tip of the hardware."
+    },
+    {
+      "question": "Do edge pulls work under granite or quartz countertops with an overhang?",
+      "answer": "Usually yes, because the countertop overhang sits above the drawer front reveal—typically 1/8\" to 3/16\" above the top edge of the drawer—while the Amerock BP36574 flange is only about 1/16\" thick. Just confirm your top drawer front has at least a 1/8\" (3mm) vertical gap below the counter lip or upper face-frame rail before ordering."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "best-5-inch-128mm-cabinet-pulls"
+  ]
+}

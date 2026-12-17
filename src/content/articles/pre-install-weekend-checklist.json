@@ -1,0 +1,233 @@
+{
+  "id": 206,
+  "slug": "pre-install-weekend-checklist",
+  "type": "informational",
+  "cluster": "measurement-placement-and-budget",
+  "title": "Weekend Kitchen Hardware Replacement Checklist",
+  "metaDescription": "Complete hour-by-hour prep list, tool kit, screw audit, and batch-order inspection for swapping 35+ pieces in one afternoon.",
+  "primaryKeyword": "kitchen hardware install checklist",
+  "secondaryKeywords": [
+    "kitchen hardware install checklist",
+    "measurement placement and budget guide",
+    "Kreg KHI-PULL-PRO specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"kitchen hardware install checklist\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-PULL-PRO",
+    "#8-32 Screw Kit"
+  ],
+  "specBadge": {
+    "holeCenter": "76.2mm (3\") to 192mm (7-9/16\") CC",
+    "screwThread": "#8-32 UNC (US) / M4 x 0.7 (Euro)",
+    "material": "3/4\" Doors & 1-1/2\" Double-Front Drawers",
+    "overlayOrLoad": "1/3 Drawer Width Proportion Rule",
+    "bestFit": "35–55 Piece Full Kitchen Hardware Swaps"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min read",
+  "wordCount": 1382,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To replace 35 or more cabinet pulls and knobs in one afternoon, inspect finish dye-lots and thread pitch (#8-32 UNC vs. M4 x 0.7) on Friday night, stage a 3/16\" brad-point bit, sacrificial pine backing block, and Kreg KHI-PULL-PRO jig, then drill doors in one locked batch before tackling double-front drawer banks.",
+  "products": [
+    {
+      "name": "Kreg KHI-PULL-PRO Cabinet Hardware Jig Pro",
+      "badge": "Best Time-Saver",
+      "bestFor": "Repeating exact door and drawer centers across 35+ cabinet fronts without drifting",
+      "centerToCenter": "1-3/4\" to 12\" (44mm to 305mm) adjustable hardened drill guides",
+      "material": "Extruded aluminum body with hardened steel drill bushings",
+      "finish": "Anodized Kreg Blue / Silver Laser Scales",
+      "priceRange": "$45–$60",
+      "keySpecs": [
+        "Hardened steel 3/16\" drill bushings prevent bit wander on oak grain",
+        "Tool-free sliding edge stop locks repeatable stile offsets from 1\" to 5\"",
+        "Imperial and metric scale markings for 96mm, 128mm, 160mm, and 192mm pulls"
+      ],
+      "pros": [
+        "Handles oversized 10-1/16\" (256mm) and 12\" (305mm) appliance-sized pulls",
+        "Reversible edge guide mirrors left and right doors without re-measuring"
+      ],
+      "cons": [
+        "Costs more than plastic single-use templates if you only drill four doors"
+      ],
+      "analysis": "Plastic slip-on templates flex and elongate around the third cabinet, slowly walking holes off center. The Kreg KHI-PULL-PRO stops that drift using hardened steel 3/16\" drill bushings on an extruded aluminum bar. Lock the wide edge stop against 3/4\" shaker stiles to drill every upper and base door in one batch before resetting for drawers. Laser scales cover 96mm (3-3/4\"), 128mm (5-1/16\"), 160mm (6-5/16\"), and 192mm (7-9/16\") pulls up to 12 inches wide.",
+      "queryUS": "Kreg KHI-PULL-PRO Cabinet Hardware Jig Pro",
+      "queryES": "Kreg KHI-PULL-PRO plantilla tiradores muebles"
+    },
+    {
+      "name": "Rok Hardware #8-32 Breakaway & Fixed Screw Assortment Kit",
+      "badge": "Essential Backup",
+      "bestFor": "Double-front dovetail drawers and thick inset doors where factory 1\" screws fall short",
+      "centerToCenter": "Standard #8-32 UNC machine threads (1\" to 2\" lengths)",
+      "material": "Zinc-plated steel truss-head machine screws",
+      "finish": "Zinc / Matte Black Heads",
+      "priceRange": "$14–$22",
+      "keySpecs": [
+        "Covers 1\", 1-1/4\", 1-1/2\", and 1-3/4\" lengths in one organized box",
+        "Wide truss heads clamp tightly without crushing soft plywood drawer boxes",
+        "Standard #8-32 UNC pitch fits 90% of North American bar and cup pulls"
+      ],
+      "pros": [
+        "Eliminates mid-project hardware store runs when a false drawer front hits 1-1/2\" total thickness",
+        "Fixed-length screws thread cleaner than snapped-off segmented breakaway bolts"
+      ],
+      "cons": [
+        "Will not fit imported European hardware tapped strictly for M4 x 0.7 metric screws"
+      ],
+      "analysis": "Nothing stalls a Saturday swap faster than discovering ten drawers combine a 3/4\" decorative front with a 3/4\" dovetail box. Standard 1\" screws barely catch two threads on a 1-1/2\" stack. Keeping a dedicated #8-32 kit gives you instant access to 1-1/2\" and 1-3/4\" truss-head machine screws without snapping brittle breakaway bolts with pliers, which flattens lead threads and strips soft zinc pull posts.",
+      "queryUS": "#8-32 Cabinet Pull Screw Assortment Kit 1-3/4 inch",
+      "queryES": "Kit tornillos tiradores mueble cocina surtido"
+    }
+  ],
+  "sections": [
+    {
+      "id": "friday-night-batch-inspection",
+      "heading": "Friday Night Batch Inspection & Thread Audit",
+      "level": 2,
+      "paragraphs": [
+        "Unbox every pull and knob Friday evening under bright light before touching a screwdriver Saturday. Multi-pack hardware from separate warehouse bins sometimes mixes satin brass or champagne bronze dye lots, leaving upper cabinets warmer than base drawers.",
+        "Hand-thread factory screws into five random pulls to confirm thread pitch. US hardware uses #8-32 UNC threads, while European imports use M4 x 0.7 metric. M4 bolts wobble inside #8-32 posts, and forcing #8-32 into M4 shears zinc bosses. Also check center-to-center (CC) spacing before retrofitting 1990s oak fronts, where 3-3/4\" (96mm) holes look deceptively close to 4\" (101.6mm)."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Front Type",
+          "Typical Total Thickness",
+          "Required #8-32 Screw Length",
+          "Recommended Brad-Point Bit"
+        ],
+        "rows": [
+          [
+            "Standard 3/4\" Door / Shaker Stile",
+            "3/4\" (19mm)",
+            "1\" truss head",
+            "3/16\" (smooth slip fit)"
+          ],
+          [
+            "Thick Inset Door / Applied Molding",
+            "7/8\" to 1\" (22–25mm)",
+            "1-1/8\" to 1-1/4\"",
+            "3/16\" (zero thread bind)"
+          ],
+          [
+            "Double-Front Drawer (3/4\" + 5/8\" Box)",
+            "1-3/8\" (35mm)",
+            "1-5/8\" to 1-3/4\"",
+            "3/16\" (check exit squareness)"
+          ],
+          [
+            "Double-Front Drawer (3/4\" + 3/4\" Box)",
+            "1-1/2\" (38mm)",
+            "1-3/4\" fixed truss head",
+            "3/16\" with sacrificial backer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "weekend-tool-kit-setup",
+      "heading": "The Nine-Item Saturday Tool & Protection Kit",
+      "level": 2,
+      "paragraphs": [
+        "Stage every tool on a rolling cart or padded drop cloth before unthreading the first old knob. Skipping a sacrificial pine backing block or using a dull twist metal bit is how clean painted maple doors suffer ugly circular veneer blowout on the inside face."
+      ],
+      "bullets": [
+        "Cordless 12V or 18V drill-driver with clutch set low and a fresh 3/16\" brad-point wood bit (use 11/64\" only for tight M4 installs).",
+        "Scrap 3/4\" pine or MDF backing block held firmly behind the door stile to stop exit-hole splintering.",
+        "Adjustable aluminum cabinet jig (such as the Kreg KHI-PULL-PRO) plus a sharp mechanical pencil or awl.",
+        "1-1/2\" low-tack blue painter's tape for masking drill zones on glossy thermofoil or lacquered fronts.",
+        "Manual #2 Phillips screwdriver—never tighten zinc-alloy cabinet pulls with an impact driver or high-torque drill.",
+        "Digital calipers or 1/32\" steel rule, shop vacuum with soft brush tip, silicone door bumpers, and spare 1-3/4\" #8-32 screws."
+      ]
+    },
+    {
+      "id": "hour-by-hour-install-schedule",
+      "heading": "Hour-by-Hour Afternoon Workflow for 35–50 Pieces",
+      "level": 2,
+      "paragraphs": [
+        "Batching identical operations beats finishing one cabinet at a time. When you lock your jig for upper and lower doors first, you eliminate constant ruler checks and maintain uniform 2-1/2\" or 3\" stile reveals across the entire kitchen."
+      ],
+      "table": {
+        "headers": [
+          "Time Window",
+          "Zone & Task",
+          "Carpentry Checkpoint"
+        ],
+        "rows": [
+          [
+            "1:00 PM – 1:45 PM",
+            "Teardown, cleaning & masking",
+            "Bag old hardware; scrub grease around old holes with mild degreaser; apply blue tape to new drill spots."
+          ],
+          [
+            "1:45 PM – 2:45 PM",
+            "All upper & base cabinet doors",
+            "Lock jig stop once for stile width; drill using scrap backing block; hand-snug pulls vertically."
+          ],
+          [
+            "2:45 PM – 4:00 PM",
+            "Drawer banks & false sink fronts",
+            "Center pulls using the 1/3 drawer width rule; step up to 1-3/4\" screws on double-front dovetail boxes."
+          ],
+          [
+            "4:00 PM – 4:45 PM",
+            "Final torque, plumb check & cleanup",
+            "Sight reveals down the counter run; re-tighten loose posts by hand; replace flattened clear door bumpers."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "three-traps-that-stall-installs",
+      "heading": "Three Common Traps That Stall Afternoon Swaps",
+      "level": 2,
+      "paragraphs": [
+        "Even seasoned remodelers lose an hour to three predictable cabinetry surprises. First is the 1/3 drawer proportion rule: 30\" and 36\" pot drawers look undersized with a single 96mm (3-3/4\") pull, so confirm beforehand whether wide fronts need a 160mm (6-5/16\") or 192mm (7-9/16\") bar—or twin 128mm (5-1/16\") pulls at the quarter points.",
+        "Second, check wall and appliance clearances. Full-overlay 1-1/4\" doors using 35mm cup hinges (3–6mm K tab, 12–13mm bore depth) swing wider into adjacent casing than 1/2\" overlay doors, letting deep pulls dent drywall past 90 degrees. Third, check behind false sink-base panels for plastic tip-out trays before drilling."
+      ],
+      "callout": {
+        "label": "Shop Floor Warning",
+        "text": "If you are switching from single-hole knobs to two-hole pulls on stained wood, keep one old knob handy to confirm existing screw shadow lines fall completely under the new pull's standoff feet—otherwise plan to patch and tone before drilling."
+      }
+    },
+    {
+      "id": "post-install-inspection-and-spares",
+      "heading": "Final Alignment Walk and Spare Parts Stash",
+      "level": 2,
+      "paragraphs": [
+        "Before sweeping up sawdust, crouch to eye level along each run of base drawers and sight down the tops of the pulls. A 1/16\" drill-bit deflection shows up instantly when six pulls sit stacked vertically in a drawer bank. Because a 3/16\" hole leaves roughly 1/32\" of clearance around a #8-32 shaft, loosening both screws half a turn lets you level slight tilts cleanly before snug-tightening by hand.",
+        "Finish by sealing two spare pulls, one extra knob, and a dozen assorted 1\" and 1-3/4\" #8-32 screws inside a labeled zip bag taped inside your sink base cabinet. Five years later, having an identical dye-lot replacement saves you from hunting discontinued finishes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I drill cabinet doors with a 3/16-inch or 11/64-inch drill bit?",
+      "answer": "Use a sharp 3/16\" brad-point wood bit for almost all #8-32 UNC cabinet hardware. It gives roughly 1/64\" to 1/32\" of wiggle room so you can square up a pull cleanly if the drill wanders slightly in oak or hickory grain, while still remaining completely covered by the pull's base foot."
+    },
+    {
+      "question": "Why are my factory 1-inch pull screws too short for kitchen drawers?",
+      "answer": "Most quality drawers attach a 3/4\" outer decorative front onto a 5/8\" or 3/4\" dovetail drawer box, creating 1-3/8\" to 1-1/2\" of wood thickness. Factory 1\" screws only work on 3/4\" single-thickness doors; you need 1-5/8\" or 1-3/4\" #8-32 screws for double-front drawers."
+    },
+    {
+      "question": "Can I swap 96mm pulls directly into 4-inch existing cabinet holes?",
+      "answer": "No. A 96mm pull measures 3-3/4\" center-to-center, leaving a 1/4\" (6.4mm) discrepancy against 4\" (101.6mm) holes. Attempting to force a 96mm pull into 4\" holes cross-threads the bolts and twists the posts; you will either need to fill and redrill one hole or buy 101.6mm (4\") replacement hardware."
+    },
+    {
+      "question": "Is it safe to use an impact driver to tighten cabinet pulls?",
+      "answer": "No. Most decorative pulls are cast from zinc alloy or hollow brass, and an impact driver's hammering action will snap screw heads or strip internal threads instantly. Always run the final two turns manually with a #2 Phillips screwdriver."
+    }
+  ],
+  "relatedSlugs": [
+    "best-kitchen-hardware-kits-under-100",
+    "best-mixed-knob-and-pull-bundles",
+    "best-whole-kitchen-hinge-slide-bundles",
+    "count-kitchen-hardware-before-ordering"
+  ]
+}

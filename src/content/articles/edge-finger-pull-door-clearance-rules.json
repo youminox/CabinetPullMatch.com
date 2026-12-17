@@ -1,0 +1,216 @@
+{
+  "id": 222,
+  "slug": "edge-finger-pull-door-clearance-rules",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Edge & Finger Pull Clearance on Frameless Doors",
+  "metaDescription": "Top-mount edge pulls add 1.5–2mm of metal thickness. Check your 1/8\" cabinet reveal gap before ordering to prevent doors from rubbing.",
+  "primaryKeyword": "edge pull door clearance",
+  "secondaryKeywords": [
+    "edge pull door clearance",
+    "pulls and hole centers guide",
+    "Amerock BP36574 Edge Pull specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"edge pull door clearance\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock BP36574 Edge Pull"
+  ],
+  "specBadge": {
+    "holeCenter": "3-3/4\" (96mm) Mounting Flange",
+    "screwThread": "#4 x 16mm / M4 x 16mm Flat-Head Wood Screws",
+    "material": "Extruded Aluminum",
+    "overlayOrLoad": "1.5mm–2.0mm Flange; Needs >= 3mm Reveal",
+    "bestFit": "3/4\" Frameless Slab & Full-Overlay Doors"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "8 min read",
+  "wordCount": 1756,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Top-mount edge pulls add 1.5mm to 2.0mm (1/16\" to 5/64\") of aluminum thickness to a cabinet edge. On frameless doors with a standard 1/8\" (3.2mm) reveal, a single pull clears cleanly—but two opposing edge pulls sharing one gap use 3mm to 4mm and will bind unless you adjust hinges or rout a recess.",
+  "products": [
+    {
+      "name": "Amerock BP36574 Edge Pull (3-3/4\" / 96mm)",
+      "badge": "Best Low-Profile Flange",
+      "bestFor": "Frameless 3/4\" slab doors and single-pull drawer stacks with 1/8\" (3.2mm) reveals",
+      "centerToCenter": "3-3/4\" (96mm) rear screw spacing",
+      "material": "Extruded Aluminum",
+      "finish": "Matte Black, Satin Nickel, Golden Champagne, Matte White",
+      "priceRange": "$7–$12 per pull",
+      "keySpecs": [
+        "1.5mm (~1/16\") slim rear mounting flange reduces rub risk in 3.2mm European reveals",
+        "4-9/16\" (116mm) overall length, 1\" overall width, 1-5/8\" (41mm) forward projection",
+        "Ships with #4 x 16mm (M4 x 16mm) countersunk flat-head rear wood screws"
+      ],
+      "pros": [
+        "Thin 1.5mm mounting web rarely requires mortising on standard 1/8\" frameless gaps",
+        "Generous 1-5/8\" grip tab clears knuckles cleanly without scraping upper overhangs"
+      ],
+      "cons": [
+        "Short #4 x 16mm wood screws strip easily if over-torqued into loose particleboard edges",
+        "Square-cornered grip lip needs rounded-edge caution on high-traffic knee-level drawers"
+      ],
+      "analysis": "The Amerock BP36574 solves the primary headache of surface-mounted edge pulls: excess flange gauge. Because Amerock machines the rear mounting leg to roughly 1.5mm (1/16\"), a single pull installed along the top rail of a base drawer leaves roughly 1.7mm of breathing room inside a standard 1/8\" (3.2mm) frameless reveal. Its base tab spans 4-1/2\" x 15/16\" across the back face of a 3/4\" door, anchored by countersunk #4 x 16mm flat-head wood screws so screw heads sit flush against the door back rather than chewing into cabinet box bumpers. On tall 30\"–36\" pantry doors or double-door wall cabinets, keep the pulls horizontal at top/bottom rails or verify vertical stile gaps carefully before driving screws into melamine.",
+      "queryUS": "Amerock BP36574 edge pull 96mm",
+      "queryES": "Amerock BP36574 tirador perfil canto 96mm"
+    },
+    {
+      "name": "Richelieu Modern Aluminum Edge Pull (9898 / 9696 Series, 96mm)",
+      "badge": "Best Heavy-Duty Extrusion",
+      "bestFor": "Thick custom 3/4\"–13/16\" wood doors and routed flush installations",
+      "centerToCenter": "3-3/4\" (96mm) rear mounting centers",
+      "material": "Anodized Extruded Aluminum",
+      "finish": "Brushed Aluminum, Matte Black, Brushed Nickel, Brass",
+      "priceRange": "$9–$16 per pull",
+      "keySpecs": [
+        "Approx. 1.8mm–2.0mm rigid aluminum flange resists bending on heavy trash pullouts",
+        "25/32\" mounting lip width engineered for 5/8\" to 3/4\" (16mm–19mm) panels",
+        "Available in stepped multi-width lengths up to 12\"+ for consistent linear alignment"
+      ],
+      "pros": [
+        "Stiffer extruded wall will not flex when yanking heavy paneled dishwashers or deep drawers",
+        "Wide range of matching lengths lets you scale edge pulls cleanly across 30\" drawers"
+      ],
+      "cons": [
+        "Heavier 1.8mm–2.0mm flange thickness leaves minimal slack in 3mm double-door gaps",
+        "Usually demands shallow router mortising if mounted vertically between paired doors"
+      ],
+      "analysis": "Where the Amerock BP36574 prioritizes ultra-thin clearance, Richelieu's 9898 and 9696 extruded aluminum series prioritizes stiffness under load. Its 1.8mm to 2.0mm mounting flange handles heavy trash pullouts and deep pot drawers loaded onto full-extension slides without visibly bowing outward. That extra 0.5mm of metal gauge, however, tightens clearance math immediately: if two adjacent full-overlay doors share a 3mm center gap and each carries a 2mm vertical edge pull, the combined 4mm of aluminum exceeds the opening by 1mm. Plan either to widen the hinge gap using eccentric cup adjustments, mount pulls on top/bottom edges instead of center stiles, or mill a quick 2mm rabbet on the back edge before assembly.",
+      "queryUS": "Richelieu aluminum edge pull 96mm 9898",
+      "queryES": "Richelieu tirador aluminio perfil 96mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-edge-pulls-bind",
+      "heading": "How 1.5–2mm Flange Thickness Eats Into Your Cabinet Reveal",
+      "level": 2,
+      "paragraphs": [
+        "Unlike traditional face-mounted bar pulls that bolt straight through the front face of a door, top-mount and side-mount edge pulls wrap over the perimeter edge and screw into the back face of the panel. That wrap-around aluminum web sits directly inside the reveal gap—the narrow air space separating two cabinet doors or stacked drawer fronts.",
+        "Most extruded aluminum edge pulls measure between 1.5mm (0.059\", roughly 1/16\") and 2.0mm (0.079\", roughly 5/64\") thick at the bend, plus another 0.2mm–0.4mm if countersunk flat-head screw heads stand slightly proud of the hole chamfer. In a single-drawer stack where only the top edge of the lower drawer carries a pull, 1.5mm–2.0mm fits easily inside a 1/8\" (3.2mm) European reveal. The trouble starts when two pulls meet face-to-face in one shared vertical gap or when custom shop builders tighten reveals down to 1/16\" (1.6mm)."
+      ],
+      "bullets": [
+        "Horizontal drawer stacks: Safe on 1/8\" (3.2mm) reveals because pulls sit only along the top edges (one flange per gap).",
+        "Paired double doors (center vertical stile): High risk of metal-on-metal clashing if pulls mount vertically along the meeting center edges.",
+        "Under-countertop top drawers: Top drawer rails sit beneath a 1/8\"–1/4\" scribe gap under stone counters, usually clearing cleanly unless stone overhang drops flush."
+      ]
+    },
+    {
+      "id": "frameless-vs-face-frame-reveal-math",
+      "heading": "Clearance Math Table: Frameless 32mm Reveals vs. Face-Frame Overlays",
+      "level": 2,
+      "paragraphs": [
+        "Before ordering hardware for an entire kitchen, verify how your boxes are built. Frameless (European 32mm system) cabinets normally rely on full-overlay doors separated by a uniform 1/8\" (3.2mm) reveal around every side. Traditional American face-frame cabinets vary wildly: partial-overlay doors built with 1/2\" overlay leave huge 1/2\" to 1\" of exposed stile between adjacent doors, whereas full-overlay face-frame doors built on 1-1/4\" overlay hinges behave just like frameless cabinetry and enforce tight 1/8\"–3/16\" gaps.",
+        "Use the table below to check net remaining gap after installing 1.5mm or 2.0mm edge pulls without mortising."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Joint Scenario",
+          "Factory Reveal Gap",
+          "Total Edge Pull Thickness",
+          "Net Clearance & Verdict"
+        ],
+        "rows": [
+          [
+            "Frameless horizontal drawer stack (1 pull per gap)",
+            "1/8\" (3.2mm)",
+            "1.5mm–2.0mm (single flange)",
+            "+1.2mm to +1.7mm left — clears without routing"
+          ],
+          [
+            "Frameless paired doors, vertical center pulls (2 pulls)",
+            "1/8\" (3.2mm)",
+            "3.0mm–4.0mm (two flanges)",
+            "0.2mm to -0.8mm — rubs or binds; adjust hinges or rout"
+          ],
+          [
+            "Tight custom frameless reveal (1 pull per gap)",
+            "1/16\" (1.6mm)",
+            "1.5mm–2.0mm (single flange)",
+            "+0.1mm to -0.4mm — wood expansion will cause scraping"
+          ],
+          [
+            "Face-frame 1/2\" partial overlay paired doors",
+            "1/2\"+ (12.7mm+)",
+            "3.0mm–4.0mm (two flanges)",
+            "+8.7mm+ left — ample clearance on all sides"
+          ],
+          [
+            "Face-frame 1-1/4\" full overlay paired doors",
+            "3/16\" (4.8mm) typical",
+            "3.0mm–4.0mm (two flanges)",
+            "+0.8mm to +1.8mm left — clears if doors stay plumb"
+          ],
+          [
+            "Inset cabinet door (flush inside frame)",
+            "3/32\"–1/8\" (2.4–3.2mm)",
+            "1.5mm–2.0mm (single flange)",
+            "Only 0.4mm–1.7mm left — mortise pull or risk frame rub"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "surface-mount-vs-mortise-routing",
+      "heading": "Surface Mounting vs. Shallow Router Mortising on 3/4\" Doors",
+      "level": 2,
+      "paragraphs": [
+        "If your clearance math falls below 1.0mm—most commonly on inset doors, 1/16\" custom reveals, or vertical double-door pairs—you have two reliable fixes: widen the reveal via hinge adjustment, or recess (mortise) the aluminum flange flush into the door edge. To mortise an edge pull, set a 1/2\" straight bit or rabbet bit in a trim router to a depth matching the exact micrometer thickness of your pull (typically 1.6mm to 2.0mm) across the width of the mounting lip.",
+        "On painted MDF or lacquered wood doors, always seal exposed fresh rout cuts with two coats of shellac-based primer or clear polyurethane before fastening the aluminum pull; unsealed MDF swells rapidly near dishwashers and sinks. If surface-mounting onto 3/4\" melamine or thermally fused laminate (TFL) slab doors without routing, pre-drill 5/64\" (2mm) pilot holes exactly centered in the countersunk flange slots and drive #4 x 16mm wood screws by hand—impact drivers instantly strip shallow particleboard core threads."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Check screw-head protrusion before mounting. Some economical edge pulls have shallow stamping chamfers that leave #4 screw heads proud by 0.5mm. Test-fit one screw into the pull off the door; if the head sits proud, hit the countersink lightly with an 82-degree countersink bit before installation."
+      }
+    },
+    {
+      "id": "hinge-cup-and-drawer-slide-interactions",
+      "heading": "Hinge Cup Geometry, Drawer Boxes, and Corner Collision Traps",
+      "level": 2,
+      "paragraphs": [
+        "Even when static closed gaps measure clean, swinging a door open changes edge clearance dynamically. Standard 110-degree European concealed hinges use a 35mm hinge cup bored 12mm to 13mm deep with a K tab distance of 3mm to 6mm from the door edge. As a door opens to 90 degrees, the hinge-side edge pivots slightly outward—meaning you should never mount an edge pull along the hinge side, and always verify pull projection against adjacent walls or appliance handles.",
+        "On base cabinets, watch how the pull lip interacts with top drawer boxes and tall slide profiles. Side-mount ball-bearing slides require a strict 1/2\" (12.7mm) side clearance per side, whereas concealed undermount slides like Blum TANDEM 563H (5/8\" max drawer box wall thickness) and 563F (3/4\" max drawer box wall thickness) allow wider drawer boxes that sit very close to the inside face of the drawer front. Make sure the 15/16\" rear mounting tab of an edge pull clears the top edge of your dovetail drawer box so screws never collide with top sub-front nails."
+      ]
+    },
+    {
+      "id": "adjusting-european-hinges-for-clearance",
+      "heading": "How to Dial In European Hinges Before Drilling a Single Screw",
+      "level": 2,
+      "paragraphs": [
+        "Before grabbing a drill, measure every existing vertical and horizontal door gap across the kitchen with a 1.5mm or 2mm plastic shim or set of automotive feeler gauges. On concealed cup hinges, turning the front overlay cam screw moves each door laterally ±2mm, while the rear depth cam moves the door forward or back from the cabinet front edge.",
+        "If two paired wall doors meet with a 2.5mm gap and you want vertical edge pulls on both doors, back each hinge's overlay screw out by 1mm to widen the center gap to 4.5mm—just verify that widening the center doesn't push the outer hinge-side edges past the cabinet gable into an adjacent refrigerator panel or wall tile."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will a 1.5mm edge pull fit on a frameless cabinet with a standard 1/8\" reveal?",
+      "answer": "Yes, for single-pull applications like horizontal drawer stacks or top-edge pulls on base doors. A 1/8\" reveal equals 3.175mm, leaving roughly 1.6mm of spare gap beside a 1.5mm Amerock BP36574 flange. However, if two edge pulls sit directly opposite each other inside the same 1/8\" gap, 3.0mm to 4.0mm of combined metal will bind unless hinges are adjusted wider or the flanges are mortised."
+    },
+    {
+      "question": "How thick are typical aluminum edge pulls at the mounting flange?",
+      "answer": "Most quality extruded aluminum edge pulls measure between 1.5mm (roughly 1/16\") and 2.0mm (roughly 5/64\") thick along the top or side wrap-around flange. Stamped steel or heavy brass edge pulls can run thicker at 2.2mm to 2.5mm, requiring either wider cabinet reveals or a shallow router rabbet."
+    },
+    {
+      "question": "Should edge pulls mount on the top edge or side edge of tall cabinet doors?",
+      "answer": "Mount edge pulls along the top horizontal rail of base doors and bottom horizontal rail of upper wall doors whenever possible. Mounting vertically on the latch stile creates double-pull collisions where two cabinet doors meet in the center and increases the risk of catching clothing pockets in narrow kitchen aisles."
+    },
+    {
+      "question": "Do edge pulls damage painted wood or thermofoil doors over time?",
+      "answer": "Properly installed edge pulls sit clamped flat with #4 x 16mm screws and do not wiggle or mar finishes. Damage usually happens when screws are overtightened—cracking brittle thermofoil corners—or when users grab the sharp front lip with wet hands without wiping standing water off top drawer edges near the sink."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "replace-vintage-3-1-2-4-1-2-pulls"
+  ]
+}

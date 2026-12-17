@@ -1,0 +1,203 @@
+{
+  "id": 192,
+  "slug": "inset-cabinet-door-reveal-spacing",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Inset Cabinet Door Reveal Spacing (3/32\" Rule)",
+  "metaDescription": "Dial in razor-even 3/32\"–1/8\" gaps around flush inset doors and pair non-self-closing butt hinges with hidden magnetic catches.",
+  "primaryKeyword": "inset cabinet door gap spacing",
+  "secondaryKeywords": [
+    "inset cabinet door gap spacing",
+    "cabinet hinges and overlays guide",
+    "Jiayi Magnetic Catch specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"inset cabinet door gap spacing\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Jiayi Magnetic Catch",
+    "Blum 71B3750"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Euro Cup / Butt Leaf",
+    "screwThread": "#6 x 5/8\" Wood / M4",
+    "material": "Nickel-Plated Steel / Solid Brass",
+    "overlayOrLoad": "Flush Inset (0mm Overlay)",
+    "bestFit": "3/32\" (2.4mm) – 1/8\" (3.2mm) Reveal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min read",
+  "wordCount": 1177,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Standard flush inset cabinet doors require a uniform 3/32\" (2.4mm) perimeter reveal for factory-finished maple or MDF doors, widening to 1/8\" (3.2mm) on site-painted solid wood doors in humid climates. Size single doors at Opening Width minus 3/16\" (two reveals), and pair non-self-closing butt hinges with recessed 4mm magnetic catches to prevent bounce-back.",
+  "products": [
+    {
+      "name": "Blum 71B3750 110° Inset CLIP top BLUMOTION Hinge",
+      "badge": "Best Concealed Inset Hinge",
+      "bestFor": "Frameless or blocked face-frame inset doors needing 3-way cam adjustment",
+      "centerToCenter": "35mm Cup (45mm screw centers)",
+      "material": "Stamped Nickel-Plated Steel",
+      "finish": "Nickel",
+      "priceRange": "$9–$13 per hinge (with plate)",
+      "keySpecs": [
+        "18mm cranked inset arm with integrated BLUMOTION soft-close",
+        "±2mm side, ±2mm height, and +3mm/-2mm spiral depth cams",
+        "Fits 16mm (5/8\") to 24mm (15/16\") doors at 3–7mm K-tab"
+      ],
+      "pros": [
+        "Dialing an even 3/32\" reveal takes seconds with a #2 Phillips screwdriver",
+        "Deactivation switch tunes soft-close force on small upper doors"
+      ],
+      "cons": [
+        "Face-frame cabinets require a flush blocking cleat behind the stile"
+      ],
+      "analysis": "For razor-straight 3/32\" reveals without hand-planing stiles, the Blum 71B3750 is the shop standard. Its 18mm cranked arm pulls the door flush inside a 3/4\" box, while three cam screws tweak left/right, height, and depth alignment. On face-frame builds, glue a 3/4\" hardwood cleat flush with the inside edge of the stile to mount the plate.",
+      "queryUS": "Blum 71B3750 inset hinge soft close",
+      "queryES": "bisagra Blum 71B3750 solapamiento interior"
+    },
+    {
+      "name": "Jiayi Ultra-Thin Magnetic Cabinet Catch (4mm)",
+      "badge": "Best Catch for Butt Hinges",
+      "bestFor": "Exposed mortised butt or olive-knuckle hinges without self-closing springs",
+      "centerToCenter": "29mm / 1-1/8\" Mounting Slots",
+      "material": "Stainless Steel Housing + Neodymium Magnet",
+      "finish": "Brushed Silver / Matte Black",
+      "priceRange": "$9–$15 (4- to 8-pack)",
+      "keySpecs": [
+        "4mm (5/32\") slim housing with countersunk 1.5mm strike plate",
+        "15–20 lb holding force keeps tall pantry doors seated flush",
+        "Includes #5 wood screws and 3M VHB positioning pads"
+      ],
+      "pros": [
+        "Low-profile housing fits cleanly on a 1/2\" rabbeted door stop",
+        "Strong neodymium pull eliminates rattle without spring bounce"
+      ],
+      "cons": [
+        "Requires an interior stop block so the door stops flush"
+      ],
+      "analysis": "Traditional non-self-closing butt and olive-knuckle hinges lack closing springs, so they rely on a catch to sit flush with the face frame. The Jiayi Ultra-Thin Magnetic Catch keeps reveals crisp because its 4mm housing and 1.5mm strike add negligible depth behind the door stop, pulling the rail dead square against the block.",
+      "queryUS": "Jiayi ultra thin magnetic cabinet catch",
+      "queryES": "cierre magnetico ultrafino Jiayi mueble"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-three-thirty-seconds-rules",
+      "heading": "Why 3/32\" Is the Benchmark Inset Reveal (and When to Use 1/8\")",
+      "level": 2,
+      "paragraphs": [
+        "Inset cabinetry puts every door edge in full view inside the face frame or box opening. Across custom US cabinet shops, 3/32\" (0.094\", or 2.4mm) is the benchmark perimeter gap—tight enough to read as fine furniture while leaving room for primer and two coats of catalyzed lacquer.",
+        "Solid-wood stiles and wide slab panels expand across the grain as indoor humidity climbs from 25% in winter to 65% in summer. A 20-inch-wide solid maple slab can swell roughly 1/16\" in humid months, binding a tight 3/32\" latch gap. Stepping up to 1/8\" (3.2mm) on brush-painted latex finishes or coastal kitchens gives solid lumber room to move."
+      ],
+      "bullets": [
+        "3/32\" (2.4mm): Best for shop-sprayed conversion varnish, lacquer, and veneered MDF or quartersawn doors.",
+        "1/8\" (3.2mm): Safer for site-painted latex coatings (8–12 mils thick), wide solid-wood slabs, and humid mudrooms.",
+        "1/16\" (1.6mm): Reserved for stable veneered furniture builds using precision knife or pivot hinges."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Skip coins when spacing inset doors. A US nickel measures 0.077\" (closer to 5/64\") and a quarter measures 0.069\" (closer to 1/16\"). Keep 3/32\" (2.4mm) and 1/8\" (3.2mm) horseshoe tile spacers in your pouch so every gap matches."
+      }
+    },
+    {
+      "id": "exact-door-sizing-math",
+      "heading": "Exact Door Sizing Math for Single and Double Inset Openings",
+      "level": 2,
+      "paragraphs": [
+        "Before cutting rails or stiles, measure both diagonals of the cabinet opening; anything out of square beyond 1/32\" forces scribe-fitting. For a single inset door in an opening measuring W by H with target reveal R: Door Width = W - (2 × R) and Door Height = H - (2 × R). In a 15\" × 24\" opening at 3/32\" reveal, deduct 3/16\" to get 14-13/16\" × 23-13/16\".",
+        "For paired butt doors without a center stile, account for three vertical gaps (left, center meeting gap, and right): Each Door Width = (W - (3 × R)) ÷ 2. On a 30\" opening at 3/32\", subtract 9/32\" to get 29-23/32\", or 14-55/64\" per door—often cut at 14-7/8\" and skimmed 1/64\" with a block plane."
+      ],
+      "table": {
+        "headers": [
+          "Door Thickness",
+          "Target Reveal (R)",
+          "Single Door Formula",
+          "Double Door Formula",
+          "Concealed Euro K-Tab"
+        ],
+        "rows": [
+          [
+            "3/4\" (19mm) Lacquered",
+            "3/32\" (2.4mm)",
+            "Opening minus 3/16\"",
+            "(Opening minus 9/32\") ÷ 2",
+            "4mm–5mm K-tab"
+          ],
+          [
+            "3/4\" (19mm) Painted",
+            "1/8\" (3.2mm)",
+            "Opening minus 1/4\"",
+            "(Opening minus 3/8\") ÷ 2",
+            "3mm–4mm K-tab"
+          ],
+          [
+            "7/8\" (22mm) Custom",
+            "3/32\" (2.4mm)",
+            "Opening minus 3/16\" + 1° bevel",
+            "(Opening minus 9/32\") ÷ 2 + 1° bevel",
+            "5mm–6mm K-tab (thick hinge)"
+          ],
+          [
+            "1\" (25.4mm) Heavy Slab",
+            "1/8\" (3.2mm)",
+            "Opening minus 1/4\" + 2° bevel",
+            "(Opening minus 3/8\") ÷ 2 + 2° bevel",
+            "Blum 71B9750 thick-door hinge"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "swing-clearance-and-back-beveling",
+      "heading": "Preventing Hinge-Side and Latch-Side Bind on Thick Doors",
+      "level": 2,
+      "paragraphs": [
+        "Square-edge doors thicker than 3/4\" frequently clip the face frame during the first 15 degrees of swing because the diagonal stile thickness sweeps a wider arc than the face width alone. Planing a subtle 1- to 2-degree back-bevel along the latch edge relieves the rear corner by 1/32\" while keeping the front shadow line sharp.",
+        "On concealed Euro hinges, your K-tab cup setback (edge-to-cup bore distance) governs hinge-side clearance. Keeping K at 4mm–5mm on 3/4\" doors preserves a crisp 3/32\" knuckle reveal without pinching at 90 degrees open."
+      ]
+    },
+    {
+      "id": "butt-hinges-stops-and-magnetic-catches",
+      "heading": "Pairing Butt Hinges with Recessed Stops and Magnetic Catches",
+      "level": 2,
+      "paragraphs": [
+        "Non-self-closing brass butt and olive-knuckle hinges need both a physical stop and a positive catch to stay flush. Mill a 1/2\"-wide rabbeted stop or attach interior stop blocks set back at Door Thickness plus 1/16\" for thin felt or silicone bumpers.",
+        "Mount a Jiayi Magnetic Catch centered on the top rail (or top and bottom rails on tall pantry doors), adjusting the slotted bracket with a straightedge across the face frame before locking the final screw."
+      ],
+      "bullets": [
+        "Keep butt-hinge mortises flush with the wood; proud leaves push the door toward the latch stile.",
+        "Pre-drill #5/#6 brass screws with a 5/64\" self-centering bit and drive a steel test screw first in hard maple."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best spacer to set a 3/32\" inset cabinet door gap during installation?",
+      "answer": "Use 3/32\" (2.4mm) plastic horseshoe tile shims or machined brass setup bars rather than coins or cards. Two credit cards stack to roughly 0.060\" (1/16\") and a US nickel measures 0.077\", leaving doors tighter than true 3/32\"."
+    },
+    {
+      "question": "Why does my inset cabinet door rub in August after fitting cleanly in winter?",
+      "answer": "Solid wood expands across the grain as summer humidity rises, swelling wide rails or slab panels by 1/32\" to 1/16\". Using a 1/8\" (3.2mm) reveal on painted solid-wood doors—or choosing veneered MDF center panels—prevents seasonal binding."
+    },
+    {
+      "question": "Can I use concealed 35mm inset Euro hinges on a face-frame cabinet?",
+      "answer": "Yes, by gluing a 3/4\" blocking strip flush behind the face-frame stile so the mounting plate sits in the Euro plane, or by pairing the hinge with rear-mount face-frame adapter blocks."
+    },
+    {
+      "question": "How do I fix an inset door whose top gap is tight on the latch side and wide at the bottom?",
+      "answer": "The door is racked downward toward the latch side. Turn the top Euro hinge side-adjustment cam clockwise to pull the top stile toward the hinge frame, or place a 0.015\"–0.030\" shim behind the top butt-hinge leaf."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-lazy-susan-corner-cabinet-hinges"
+  ]
+}

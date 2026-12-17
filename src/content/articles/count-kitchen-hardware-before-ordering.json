@@ -1,0 +1,193 @@
+{
+  "id": 45,
+  "slug": "count-kitchen-hardware-before-ordering",
+  "type": "informational",
+  "cluster": "measurement-placement-and-budget",
+  "title": "How to Count Pulls, Knobs, Hinges & Slides",
+  "metaDescription": "Room-by-room counting checklist (including wide drawers, tall pantries, false fronts, and the +10% same-batch spare buffer).",
+  "primaryKeyword": "how to count kitchen cabinet hardware",
+  "secondaryKeywords": [
+    "how to count kitchen cabinet hardware",
+    "measurement placement and budget guide",
+    "Amerock Stature Suite specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to count kitchen cabinet hardware\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock Stature Suite"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2mm) to 12-5/8\" (320mm) CC",
+    "screwThread": "#8-32 UNC (1\" & 1-1/2\" included)",
+    "material": "Die-Cast Zinc Suite / Concealed Steel Hardware",
+    "overlayOrLoad": "1/2\" to 1-1/4\" Overlay / 75–100 lb Slides",
+    "bestFit": "Full-Kitchen Suites, Islands & Pantries"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "5 min read",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Walk the kitchen clockwise by elevation—upper cabinets, base cabinets, island, and tall pantry—tallying every individual door leaf and drawer box separately while noting cabinet widths for wide-drawer pulls. Add concealed hinges by door height (2 to 5 per leaf), one slide pair per drawer, and a +10% same-batch spare buffer to avoid finish dye-lot mismatches.",
+  "products": [
+    {
+      "name": "Amerock Stature Cabinet Pull & Knob Suite (BP36887 / BP36889 / BP11287)",
+      "badge": "Best Coordinated Suite",
+      "bestFor": "Whole-kitchen orders mixing knobs, standard pulls, and wide-drawer bars in one finish lot",
+      "centerToCenter": "1-1/4\" Knob; Pulls from 3\" (76.2mm) to 12-5/8\" (320mm) CC",
+      "material": "Heavy-Duty Die-Cast Zinc",
+      "finish": "Champagne Bronze (CZ), Matte Black (FB), Satin Nickel (G10), Golden Champagne (BBZ)",
+      "priceRange": "$5–$22 per piece",
+      "keySpecs": [
+        "Full CC ladder: 3\", 3-3/4\" (96mm), 5-1/16\" (128mm), 6-5/16\" (160mm), 7-9/16\" (192mm), 8-13/16\" (224mm), 10-1/16\" (256mm), 12-5/8\" (320mm)",
+        "Matching 1-1/4\" (32mm) square knob (BP11287) with 1-1/4\" projection",
+        "Ships with #8-32 x 1\" and #8-32 x 1-1/2\" truss-head machine screws",
+        "9/16\" bar width and 1-3/8\" projection for comfortable hand clearance"
+      ],
+      "pros": [
+        "Covers upper doors, 18\" drawers, 36\" pot banks, and 84\" pantries in one matching finish batch",
+        "Dual-length #8-32 screws fit both 3/4\" doors and thicker drawer fronts",
+        "Champagne Bronze (CZ) pairs cleanly with major brushed bronze plumbing lines"
+      ],
+      "cons": [
+        "Zinc alloy weighs less per inch than solid forged brass",
+        "10-1/16\" and 12-5/8\" spans increase per-unit budget on large islands"
+      ],
+      "analysis": "Stopping mid-install to discover a pull style tops out at 5-1/16\" (128mm) leaves 36\" island drawers and 84\" pantry doors mismatched. The Amerock Stature Suite avoids that trap by spanning eight center-to-center lengths from one coordinated casting line. Run 1-1/4\" square knobs (BP11287) or 3-3/4\" (96mm) pulls on upper doors, step up to 5-1/16\" (128mm) or 6-5/16\" (160mm) pulls on 18\"–24\" drawers, and anchor 30\"–36\" pot drawers with 8-13/16\" (224mm) or 10-1/16\" (256mm) pulls. Each zinc bar projects 1-3/8\" and ships with both #8-32 x 1\" door screws and #8-32 x 1-1/2\" drawer screws, letting you lock in Champagne Bronze (CZ), Matte Black (FB), or Satin Nickel (G10) across one uniform batch.",
+      "queryUS": "Amerock Stature cabinet pull BP36887 BP36889 knob BP11287",
+      "queryES": "Amerock Stature tirador mueble cocina pomo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clockwise-elevation-tally-method",
+      "heading": "The Clockwise Elevation Sweep: Counting Doors and Drawers Separately",
+      "level": 2,
+      "paragraphs": [
+        "Work from cabinet elevation drawings—or walk the kitchen clockwise—in four passes: perimeter uppers, perimeter bases, island or peninsula, and tall pantry towers.",
+        "Count every door leaf rather than cabinet boxes. A 30\" double-door base holds two leaves (two pulls), whereas a Lazy Susan corner bi-fold links two leaves together and takes only one pull on the primary lead door.",
+        "Record drawer widths next to counts—grouping narrow (<21\"), medium (21\"–27\"), and wide (30\"–36\") boxes so you can match the 1/3 width rule instead of ordering undersized 3\" (76.2mm) pulls everywhere."
+      ],
+      "callout": {
+        "label": "Tape Trick",
+        "text": "Stick painter's tape on every face as you count and mark the CC size ('K', '128', '224'). Any untaped door at the end of your sweep was skipped."
+      }
+    },
+    {
+      "id": "wide-drawers-false-fronts-and-pantries",
+      "heading": "Wide Drawers, False Sink Fronts, and Tall Pantry Doors",
+      "level": 2,
+      "paragraphs": [
+        "Leave clipped or glued sink false fronts blank unless you install tip-out tray hinges; mounting dummy hardware invites yanking on fixed trim.",
+        "On 30\"–36\" pot drawers, pick either one centered 8-13/16\" (224mm) or 10-1/16\" (256mm) pull for one-handed access, or twin 5-1/16\" (128mm) pulls at the quarter points to balance heavy cookware.",
+        "Tall 84\"–96\" pantry doors and paneled refrigerators scale properly with 7-9/16\" (192mm) to 12\" (305mm) pulls—or 1/4\"-20 bolted appliance handles."
+      ]
+    },
+    {
+      "id": "counting-concealed-hinges-and-drawer-slides",
+      "heading": "Counting Concealed Hinges and Drawer Slides in the Same Pass",
+      "level": 2,
+      "paragraphs": [
+        "Concealed 35mm European cup hinges (12mm–13mm bore depth, 3mm–6mm K-tab) scale with door height: tally 2 hinges per door up to 36\", 3 hinges from 37\" to 60\", and 4–5 hinges on 61\"–84\" pantry doors. Verify 1/2\" partial versus 1-1/4\" full overlay plates before ordering.",
+        "Count one pair of drawer slides per functioning box and measure side-wall thickness: side-mount ball-bearing slides need 1/2\" clearance per side, while Blum TANDEM 563H undermount slides cap box sides at 5/8\" max and 563F versions take 3/4\" max."
+      ],
+      "table": {
+        "headers": [
+          "Kitchen Zone",
+          "Pull / Knob Count",
+          "Recommended CC Size",
+          "Hinges / Slides",
+          "Critical Check"
+        ],
+        "rows": [
+          [
+            "Upper Doors (30\"–42\" H)",
+            "1 per door leaf",
+            "Knob or 96mm–128mm",
+            "2 hinges (<=36\"), 3 (42\")",
+            "Match 1/2\" vs 1-1/4\" overlay"
+          ],
+          [
+            "Base Doors",
+            "1 per door leaf",
+            "Knob or 5-1/16\" (128mm)",
+            "2 hinges per leaf",
+            "Bi-fold corner takes 1 pull total"
+          ],
+          [
+            "Sink False Front",
+            "0 (1 only if tip-out)",
+            "Blank (or 128mm tray)",
+            "0 (2 tip-out hinges if active)",
+            "Never pull fixed apron clips"
+          ],
+          [
+            "Drawers (12\"–24\" W)",
+            "1 horizontal pull",
+            "128mm to 160mm",
+            "1 slide pair per box",
+            "1/2\" side-mount vs 5/8\"–3/4\" undermount"
+          ],
+          [
+            "Pot Drawers (30\"–36\" W)",
+            "1 long or 2 medium",
+            "224mm–256mm or 2x 128mm",
+            "1 heavy-duty slide pair",
+            "Needs 1-1/2\" to 1-3/4\" #8-32 screws"
+          ],
+          [
+            "Tall Pantry (84\"–96\" H)",
+            "1 tall pull per leaf",
+            "192mm to 305mm",
+            "4–5 hinges per tall leaf",
+            "Check 1/4\"-20 appliance bolts"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "screw-length-math-and-same-batch-buffer",
+      "heading": "Screw Length Math and the +10% Same-Batch Spare Buffer",
+      "level": 2,
+      "paragraphs": [
+        "Plated finishes—especially Champagne Bronze, Satin Brass, and Matte Black—drift subtly between factory lots. Order a +10% spare buffer (minimum two extras per SKU) in your initial cart so replacements match identically.",
+        "Separate fastener specs before checkout: 3/4\" doors take #8-32 x 1\" screws, double-front drawers take #8-32 x 1-1/2\" or 1-3/4\" screws, and European imports tapped M4 x 0.7 will strip if forced with #8-32 UNC bolts."
+      ],
+      "bullets": [
+        "Add +10% extra knobs and pulls per SKU for single-lot color consistency.",
+        "Order #8-32 x 1-1/2\" or 1-3/4\" breakaway screws for every drawer box.",
+        "Verify #8-32 UNC vs. M4 x 0.7 thread pitch on mixed-brand orders."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should you put hardware on a false drawer front in front of the kitchen sink?",
+      "answer": "Leave fixed false fronts blank so guests do not yank on plastic retainer clips. Only add a pull if you retrofit the apron with tip-out sponge tray hinges."
+    },
+    {
+      "question": "How many hinges do I need for an 84-inch tall pantry cabinet door?",
+      "answer": "Use 4 to 5 concealed 35mm cup hinges per 84\" door leaf, depending on solid hardwood versus MDF weight, to prevent vertical sag."
+    },
+    {
+      "question": "Do I need one pull or two pulls on a 36-inch wide drawer?",
+      "answer": "Either works: choose one centered 10-1/16\" (256mm) to 12\" (305mm) pull for one-handed opening, or two 5-1/16\" (128mm) pulls at the quarter marks for heavy pot drawers."
+    },
+    {
+      "question": "Why order 10% extra cabinet pulls if retailers sell single replacements later?",
+      "answer": "Plated finishes like Champagne Bronze, Satin Brass, and Matte Black shift subtly across production batches. Keeping +10% spares from day one guarantees an exact match."
+    }
+  ],
+  "relatedSlugs": [
+    "best-kitchen-hardware-kits-under-100",
+    "best-mixed-knob-and-pull-bundles",
+    "best-rental-flipper-bulk-hardware",
+    "cabinet-pull-placement-diagram-shaker"
+  ]
+}

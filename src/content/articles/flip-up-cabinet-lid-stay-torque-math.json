@@ -1,0 +1,220 @@
+{
+  "id": 200,
+  "slug": "flip-up-cabinet-lid-stay-torque-math",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Upward-Opening Cabinet Lid Stay Torque Formula",
+  "metaDescription": "Calculate exact inch-pounds and Newton-meters (door height × weight × 0.5) so flip-up stays neither slam shut nor fly open.",
+  "primaryKeyword": "calculate cabinet lid stay torque",
+  "secondaryKeywords": [
+    "calculate cabinet lid stay torque",
+    "cabinet hinges and overlays guide",
+    "Sugatsune NSDX Lid Stay specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"calculate cabinet lid stay torque\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Sugatsune NSDX Lid Stay"
+  ],
+  "specBadge": {
+    "holeCenter": "32mm Euro / Surface Mount",
+    "screwThread": "#6 x 5/8\" Wood / M4 System",
+    "material": "Zinc Alloy / Steel Arm + Lapcon Damper",
+    "overlayOrLoad": "19–60 in-lb (2.1–6.8 N·m) per stay",
+    "bestFit": "Upward-Opening Doors (12\"–24\" Tall)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "9 min read",
+  "wordCount": 1874,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Calculate upward-opening cabinet lid stay torque using T = Door Height × Door Weight × 0.5. Multiply door height (inches) by total door weight (pounds) and 0.5 to get inch-pounds, then multiply by 0.113 for Newton-meters. If mounting a pair of stays (left and right), divide the total required torque by two and add twice your handle weight to account for bottom-rail leverage.",
+  "products": [
+    {
+      "name": "Sugatsune NSDX-35 Lapcon Soft-Down Lid Stay",
+      "badge": "Best Upward Stay",
+      "bestFor": "Overhead kitchen appliance garages, wall cabinets, and bar uppers needing an 80°, 90°, or 100° positive open stop.",
+      "centerToCenter": "Side-panel mount (37mm front setback)",
+      "material": "Zinc alloy body with steel arm and Lapcon silicone damper",
+      "finish": "Nickel / Dark Gray cover",
+      "priceRange": "$28–$42",
+      "keySpecs": [
+        "Torque rating: 19–60 in-lb (20–70 kgf·cm) per stay; 38–120 in-lb per pair",
+        "Hold-open stop angles: 80°, 90°, or 100° (adjustable mounting geometry)",
+        "Non-handed design works left or right; installs with concealed cup or piano hinges"
+      ],
+      "pros": [
+        "Consistent Lapcon soft-down damping prevents finger pinching on tall solid-wood doors",
+        "Clear published torque curve in both in-lb and kgf·cm eliminates guesswork"
+      ],
+      "cons": [
+        "Requires separate 35mm European cup hinges or butt hinges along the top rail"
+      ],
+      "analysis": "Sugatsune's NSDX-35 is the benchmark mechanical stay for upward-opening overhead cabinet doors paired with standard 35mm concealed cup hinges. Unlike generic gas struts that lose nitrogen pressure after a couple of winters or snap a lightweight shaker door skyward, the NSDX-35 relies on a sealed Lapcon rotary oil damper and spring clutch rated cleanly for 19 to 60 in-lb (20 to 70 kgf·cm) per unit. Installing a matched left-and-right pair doubles capacity to 38 to 120 in-lb, covering everything from a 14-inch tall painted MDF upper to a 22-inch solid maple door. You do need at least 1-1/2 inches of clear interior wall depth beside the hinge cup, and because the stay carries zero door-hanging load itself, your top-rail 35mm hinges (typically drilled with a 3mm to 5mm K-tab bore and 12–13mm cup depth) handle alignment and 1/2-inch or 1-1/4-inch overlay registration.",
+      "queryUS": "Sugatsune NSDX-35 Lid Stay",
+      "queryES": "Sugatsune NSDX-35 compas abatible"
+    },
+    {
+      "name": "Blum AVENTOS HK-S Stay Lift Mechanism (20K2C00)",
+      "badge": "Best Compact Hinge-Free Lift",
+      "bestFor": "Short frameless upper cabinets over refrigerators or microwaves up to 24 inches tall with zero top-rail cup hinges.",
+      "centerToCenter": "32mm frameless side boring (requires minimum 6-1/2\" interior depth)",
+      "material": "Steel lever arms with dual-spring lift pack and integrated BLUMOTION",
+      "finish": "Light Gray / Silk White / Dark Gray caps",
+      "priceRange": "$65–$95",
+      "keySpecs": [
+        "Power Factor (LF) range: 220–500, 400–1000, or 960–2215 depending on spring pack",
+        "Max cabinet height: 24 in (600 mm); max width: 72 in (1800 mm) per pair",
+        "3-dimensional front adjustment (height, side, tilt) built into front fixing brackets"
+      ],
+      "pros": [
+        "Eliminates top-rail 35mm cup hinges entirely, simplifying tall upper clearance",
+        "Stepless stop holds the door at any angle you release it, not just 90°"
+      ],
+      "cons": [
+        "Costlier than mechanical stays and uses Blum's Power Factor (LF) metric rather than inch-pounds"
+      ],
+      "analysis": "When an overhead cabinet sits flush against a ceiling soffit or crown molding, standard 35mm top-rail cup hinges plus a side stay can crowd the interior box. Blum's AVENTOS HK-S solves both tasks in one assembly because its heavy twin arms carry the door directly from front fixing brackets, removing top hinges from the bill of materials. Instead of a simple inch-pound torque spec, Blum sizes the HK-S by Power Factor: LF = Cabinet Height (mm) × [Door Weight (kg) + 2 × Handle Weight (kg)]. That extra multiplier on the handle weight is a critical engineering reminder—because a 6-inch cast bronze pull mounted near the bottom rail sits twice as far from the pivot axis as the door's center of mass, every ounce of pull hardware exerts double the rotational leverage. Built-in BLUMOTION cushions the close, and an optional opening-angle stop clips in to keep doors off adjacent crown.",
+      "queryUS": "Blum AVENTOS HK-S stay lift system",
+      "queryES": "Blum AVENTOS HK-S compas elevable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "moment-arm-physics",
+      "heading": "Why Door Height × Weight × 0.5 Governs Lift Geometry",
+      "level": 2,
+      "paragraphs": [
+        "An upward-opening cabinet door acts as a second-class lever hinged along its top horizontal edge. When a uniform rectangular door swings toward 90 degrees horizontal, gravity pulls straight down through its geometric center of mass—located exactly halfway down the door height (H × 0.5). Multiplying that effective lever arm by the panel weight gives the peak static rotational torque the stay must overcome right as the door reaches horizontal.",
+        "Cabinet installers frequently underestimate two variables in that equation: overlay sizing and bottom-rail hardware. A 15-inch tall face-frame opening with a 1/2-inch overlay uses a 16-inch tall door, whereas a 1-1/4-inch full-overlay Euro cabinet uses a 17-1/4-inch door—adding nearly 8 percent more moment arm before weight even changes. Worse, a heavy solid-brass bar pull or cup pull bolted 2 inches from the bottom edge operates at roughly 0.9 × H rather than 0.5 × H, which is why manufacturer sizing charts instruct you to double the handle weight when calculating bare wood panels."
+      ],
+      "bullets": [
+        "Measure actual finished door height (including overlay), not the raw cabinet opening height.",
+        "Weigh the door after painting, glazing, or glass-pane installation because waterborne lacquer and tempered glass add unexpected mass.",
+        "If weighing the panel before installing the cabinet pull, add 2 × handle weight to the door weight before multiplying by 0.5 × Height."
+      ]
+    },
+    {
+      "id": "unit-conversion-table",
+      "heading": "Converting Inch-Pounds, kgf·cm, and Newton-Meters Without Guessing",
+      "level": 2,
+      "paragraphs": [
+        "Hardware spec sheets split across three torque units depending on the manufacturer's origin. North American catalogs print inch-pounds (in-lb or lbs·in), Japanese brands like Sugatsune publish kilogram-centimeters (kgf·cm) alongside inch-pounds, and European lift charts use Newton-meters (N·m). Mixing up kgf·cm with in-lb is the fastest way to buy stays that either let a door crash onto your knuckles or launch a lightweight slab upward.",
+        "Use three exact constants to translate between catalogs: multiply inch-pounds by 0.113 to get Newton-meters, multiply inch-pounds by 1.152 to get kgf·cm, and multiply kgf·cm by 0.0981 to get Newton-meters. Keep in mind that a 10% safety margin in the middle of a stay's published band always outperforms running right against the upper or lower limit."
+      ],
+      "table": {
+        "headers": [
+          "Door Size & Material (3/4\" Thick)",
+          "Approx. Weight (with Pull)",
+          "Total Torque (in-lb)",
+          "Total Torque (kgf·cm)",
+          "Total Torque (N·m)",
+          "Sugatsune NSDX Sizing"
+        ],
+        "rows": [
+          [
+            "12\" H × 24\" W Painted MDF Slab",
+            "6.2 lb (2.8 kg)",
+            "37.2 in-lb",
+            "42.9 kgf·cm",
+            "4.20 N·m",
+            "1 × NSDX-35 (37.2 in-lb inside 19–60 band)"
+          ],
+          [
+            "15\" H × 30\" W Shaker Maple",
+            "9.5 lb (4.3 kg)",
+            "71.3 in-lb",
+            "82.1 kgf·cm",
+            "8.06 N·m",
+            "Pair (2 × NSDX-35) = 35.6 in-lb per stay"
+          ],
+          [
+            "18\" H × 30\" W 5-Piece White Oak",
+            "12.0 lb (5.4 kg)",
+            "108.0 in-lb",
+            "124.4 kgf·cm",
+            "12.20 N·m",
+            "Pair (2 × NSDX-35) = 54.0 in-lb per stay"
+          ],
+          [
+            "18\" H × 36\" W Aluminum/Glass Frame",
+            "14.2 lb (6.4 kg)",
+            "127.8 in-lb",
+            "147.2 kgf·cm",
+            "14.44 N·m",
+            "Exceeds NSDX pair (120 in-lb); step up to Blum AVENTOS HK-S/HK"
+          ],
+          [
+            "21\" H × 36\" W Solid Walnut Panel",
+            "16.5 lb (7.5 kg)",
+            "173.3 in-lb",
+            "199.6 kgf·cm",
+            "19.58 N·m",
+            "Exceeds NSDX; use twin heavy lift (Blum HK / Hafele Free Flap)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hinge-interaction-and-boring",
+      "heading": "How 35mm Cup Hinges and Screw Selection Affect Real-World Hold",
+      "level": 2,
+      "paragraphs": [
+        "Calculated torque assumes frictionless top pivots, yet most upward-opening kitchen doors hang on standard 35mm concealed European hinges bored 12mm to 13mm deep at a 3mm to 6mm K-tab setback. Standard self-closing Euro hinges contain an internal tension spring designed to pull the door shut over the final 15 to 20 degrees. On a 12-inch tall light door, two heavy self-closing cup hinges can overpower a single stay near the latch point, snapping the door closed before the damper engages.",
+        "When pairing mechanical stays like the Sugatsune NSDX-35 with 35mm hinges, specify free-swinging (unsprung) cup hinges whenever available, or step up to a pair of stays if using soft-close hinges. Also check your fasteners: mechanical stays transmit high cyclic shear into the cabinet side wall. In 3/4-inch plywood or particleboard, drive #6 × 5/8-inch pan-head screws into solid pilot holes—or 5mm Euro system screws into 32mm line-bore holes—so pull-out forces never elongate the bracket slots over time."
+      ],
+      "callout": {
+        "label": "Shop Rule",
+        "text": "Never combine soft-close 35mm cup hinges with a Lapcon soft-down stay on a door under 5 lb. Dual opposing dampers make the door feel syrupy and prevent the stay's catch from locking at 90 degrees."
+      }
+    },
+    {
+      "id": "single-vs-dual-racking",
+      "heading": "Single Stay vs. Paired Stays: Preventing Door Racking",
+      "level": 2,
+      "paragraphs": [
+        "Even when a 12-inch tall by 30-inch wide door calculates to 45 in-lb—comfortably inside a single stay's 60 in-lb ceiling—mounting hardware on only one side wall introduces twisting torque every time someone grabs the opposite corner pull. On frameless doors wider than 20 inches, one-sided support flexes the top-rail cup hinges unevenly and causes the unsupported corner to sag 1/16 to 1/8 inch below the reveal line.",
+        "For any upward door wider than 20 inches, install a left-and-right pair and divide total calculated door torque by two. If half of the total falls below a single stay's minimum threshold (for example, 14 in-lb per side on a 28-inch-wide featherweight door against a 19 in-lb minimum), switch to an adjustable friction stay or add ballast inside a hollow-core stile—or better yet, use a synchronized crossbar system that links left and right arms mechanically."
+      ]
+    },
+    {
+      "id": "troubleshooting-torque-errors",
+      "heading": "Diagnosing Under-Torqued Slam and Over-Torqued Snap-Back",
+      "level": 2,
+      "paragraphs": [
+        "If an upward-opening door drifts downward from its open stop or drops noticeably faster over the last 3 inches, your installed torque sits above the stay's rated ceiling—or the mounting bracket was screwed too close to the front edge, shortening the effective lever stroke. Double-check the door weight with a digital luggage scale and verify the side-wall pivot dimension down to the millimeter; shifting a bracket 5mm off spec alters leverage noticeably on short doors.",
+        "Conversely, if a door refuses to stay latched against the cabinet bumpers and floats open by 1 to 2 inches, your stay is over-torqued for the panel weight. Backing off the tension adjustment screw (where equipped, such as on AVENTOS packs) resolves minor over-lift, whereas fixed-rate torsion stays require adding a magnetic touch latch or swapping down one torque class."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the 0.5 torque formula work for downward-opening drop-front desk doors?",
+      "answer": "Yes. The exact same formula (Door Height × Door Weight × 0.5) calculates peak torque at horizontal (90 degrees open) for downward-opening bar or secretary flaps. You simply select a downward-rated stay such as the Sugatsune NSDX-10 or SDS-C100 instead of an upward-opening lift model, because downward stays use hydraulic damping on the opening stroke rather than spring lift."
+    },
+    {
+      "question": "How do I account for a heavy cabinet pull when sizing an upward stay?",
+      "answer": "Because cabinet pulls mount near the bottom rail—almost twice as far from the top hinge axis as the door's center of gravity—weigh the pull separately, multiply that pull weight by 2, and add it to the bare door weight before running Height × Weight × 0.5. If the door is already assembled with the pull attached, add one extra pull weight to compensate for the off-center mass."
+    },
+    {
+      "question": "Can I use one lid stay on a 30-inch-wide upper cabinet if the torque math checks out?",
+      "answer": "Avoid single-stay installations on doors wider than 20 inches, even if total torque sits inside one stay's rating. Grabbing the unbraced side of a 30-inch-wide door twists the top 35mm hinges and creates uneven corner reveals. Always split the load across a matched left/right pair on wide cabinets."
+    },
+    {
+      "question": "What happens if my calculated torque is right at the bottom edge of a stay's rating?",
+      "answer": "Running below or right on the minimum torque rating (for instance, 18–19 in-lb on a 19–60 in-lb stay) causes the door to spring upward abruptly and fail to stay seated flush against the cabinet bumper when closed. Either select a lighter-duty stay class or install a single stay instead of a pair on narrow doors under 20 inches."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "amerock-vs-liberty-exposed-hinges"
+  ]
+}

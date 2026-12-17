@@ -1,0 +1,201 @@
+{
+  "id": 226,
+  "slug": "recessed-flush-pull-mortise-depth",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Recessed Flush Pull Mortise Depth & Routing Guide",
+  "metaDescription": "Exact router mortise depth and clearance specs for installing flush pocket pulls inside 3/4\" sliding pantry and bifold cabinet doors.",
+  "primaryKeyword": "recessed pull mortise depth",
+  "secondaryKeywords": [
+    "recessed pull mortise depth",
+    "pulls and hole centers guide",
+    "Sugatsune Recessed Pull specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"recessed pull mortise depth\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Sugatsune Recessed Pull"
+  ],
+  "specBadge": {
+    "holeCenter": "Cutout: 35mm Round to 91x45mm",
+    "screwThread": "Adhesive / #4–#6 Wood Screws",
+    "material": "304 Stainless Steel / Zinc",
+    "overlayOrLoad": "10mm–15mm Depth in 3/4\" Doors",
+    "bestFit": "Sliding Pantry, Pocket & Bifold Doors"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "8 min read",
+  "wordCount": 1557,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "For standard 3/4\" (19mm) cabinet doors, keep recessed flush pull mortise depth between 3/8\" (9.8mm) and 17/32\" (13.5mm) so at least 7/32\" (5.5mm) of solid rear wood remains intact. Exceeding 15mm risks blowing out rear laminate, weakening Shaker stiles, or poking wood screws through the finished back face.",
+  "products": [
+    {
+      "name": "Sugatsune HH-AS2 Stainless Steel Recessed Pull (304SS)",
+      "badge": "Best Rectangular Sliding Pull",
+      "bestFor": "3/4\" (19mm) sliding pantry, pocket, and bypass cabinet doors",
+      "centerToCenter": "91mm x 45mm Mortise Cutout (105mm x 60mm Overall)",
+      "material": "304 Stainless Steel (Satin Brushed)",
+      "finish": "Satin Stainless Steel",
+      "priceRange": "$18–$26",
+      "keySpecs": [
+        "Exact mortise installation depth: 13.2mm (~33/64\")",
+        "Leaves 5.8mm (~7/32\") solid backing wall inside a standard 3/4\" (19mm) panel",
+        "Concealed edge-screw or polyurethane adhesive mounting option"
+      ],
+      "pros": [
+        "304 stainless steel resists rust in damp mudrooms, laundry closets, and bath vanities",
+        "Wide 6mm perimeter flange cleanly covers slight template-routing fuzz or chip-out"
+      ],
+      "cons": [
+        "Requires chiseling or corner-squaring a 91mm x 45mm pocket if using a round router bit"
+      ],
+      "analysis": "Sugatsune's HH-AS2 is a go-to architectural flush pull for 3/4\" sliding and pocket cabinet doors because its 13.2mm (just over 1/2\") mortise depth hits the sweet spot between comfortable finger grip and structural door safety. Inside a true 19mm (3/4\") hardwood stile or stable MDF core door, plunging 13.2mm leaves 5.8mm of continuous material behind the stainless cup—plenty to keep the rear veneer flat without cracking during thermal swings. The 105mm x 60mm outer bezel overlaps the 91mm x 45mm cutout generously, hiding minor router tear-out along plywood plies. For a clean mechanical hold without risking screw-tip dimples on the backside, scuff the stainless cup exterior with 120-grit sandpaper and bed the flange in a thin bead of MS polymer or neutral-cure silicone adhesive, clamping across scrap cauls for two hours.",
+      "queryUS": "Sugatsune HH-AS2 stainless steel recessed pull",
+      "queryES": "Sugatsune HH-AS2 tirador empotrable acero inoxidable"
+    },
+    {
+      "name": "Sugatsune SP-35 Round Recessed Flush Pull (35mm Bore)",
+      "badge": "Easiest No-Router Bore",
+      "bestFor": "5/8\" to 3/4\" bifold doors, media consoles, and zero-template installations",
+      "centerToCenter": "35mm (1-3/8\") Round Forstner Cutout",
+      "material": "304 Stainless Steel / ABS Cup",
+      "finish": "Satin Stainless / Matte Black",
+      "priceRange": "$9–$15",
+      "keySpecs": [
+        "Shallow mortise depth: 9.8mm (~25/64\"), safe even on 5/8\" (16mm) thin panels",
+        "Uses a standard 35mm concealed-hinge Forstner bit—no plunge router template needed",
+        "44mm overall outer flange diameter covers drill entry cleanly"
+      ],
+      "pros": [
+        "Installs in under three minutes using a standard 35mm hinge cup jig and depth stop",
+        "Leaves over 9mm of solid backing inside a 3/4\" door, eliminating rear blowout risk"
+      ],
+      "cons": [
+        "Single-finger pocket is best for light bifold and bypass doors rather than heavy appliance latches"
+      ],
+      "analysis": "Not every recessed pull installation justifies building an MDF router template. Sugatsune's SP-35 is engineered around the exact 35mm (1-3/8\") diameter used by European concealed cup hinges, allowing any finish carpenter or DIYer to bore the pocket with a standard 35mm carbide Forstner bit and a drill-press depth stop or handheld hinge jig. At just 9.8mm (25/64\") deep, the SP-35 leaves 9.2mm of solid material behind the pocket in a 3/4\" (19mm) door—and remains completely safe even in thinner 5/8\" (16mm) melamine or bifold closet panels where deeper 15mm rectangular cups would punch right through. While the compact circular cavity accommodates one or two fingertips rather than a full four-finger grip, it provides crisp, snag-free clearance on tight bypass tracks and flush media-cabinet doors.",
+      "queryUS": "Sugatsune SP-35 35mm round recessed pull",
+      "queryES": "Sugatsune SP-35 tirador redondo empotrado 35mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mortise-depth-safety-margins",
+      "heading": "The 3/16-Inch Rear Wall Rule for 3/4\" Cabinet Doors",
+      "level": 2,
+      "paragraphs": [
+        "When routing a pocket into a cabinet door for a flush pull, your primary constraint is not the pull's face dimensions—it is how much uninterrupted wood or MDF remains behind the bottom of the mortise. Standard North American cabinet doors measure 3/4\" thick (19mm, or sometimes 18mm on imported thermofoil panels). In finish carpentry, maintaining at least 3/16\" to 7/32\" (5mm to 5.5mm) of rear wall thickness prevents veneer telegraphing, warp cupping, and accidental drill-point breakthrough.",
+        "That leaves a practical maximum mortise depth of roughly 13.5mm to 14mm (17/32\" to 9/16\") on a 3/4\" door. Always measure the actual cup depth of your pull with digital calipers rather than trusting rounded marketing fractions—many imported cast-zinc pulls claim a 1/2\" recess on the box while measuring 14.5mm across the rear screw bosses."
+      ],
+      "callout": {
+        "label": "Calipers Before Cutouts",
+        "text": "If a recessed pull mounts with small #4 or #6 wood screws inside the bottom of the cup rather than angled side screws or adhesive, subtract an extra 6mm (1/4\") from your safe depth allowance—or swap to construction adhesive so screw tips never blister the finished back of the door."
+      }
+    },
+    {
+      "id": "panel-thickness-mortise-table",
+      "heading": "Mortise Depth & Door Thickness Clearance Reference",
+      "level": 2,
+      "paragraphs": [
+        "Panel thickness varies widely across European melamine, custom Shaker stiles, and tall pantry pocket doors. Use the clearance matrix below to match door thickness to safe router plunge depth and mounting method before setting your stop collar."
+      ],
+      "table": {
+        "headers": [
+          "Door Panel Thickness",
+          "Max Safe Mortise Depth",
+          "Min Rear Wall Left",
+          "Recommended Mounting Method",
+          "Typical Application"
+        ],
+        "rows": [
+          [
+            "5/8\" (16mm)",
+            "3/8\" (9.8mm–10mm)",
+            "1/4\" (6mm)",
+            "Friction-fit cup + MS polymer adhesive",
+            "Closet bifold & European melamine bypass doors"
+          ],
+          [
+            "3/4\" (18mm–19mm)",
+            "17/32\" (13.2mm–13.5mm)",
+            "7/32\" (5.5mm)",
+            "Angled side screws or adhesive bead",
+            "Standard kitchen pantry, pocket & vanity doors"
+          ],
+          [
+            "7/8\" (22mm)",
+            "5/8\" (16mm)",
+            "1/4\" (6mm)",
+            "Short #4 side screws or epoxy bedding",
+            "Custom painted MDF & thick Shaker doors"
+          ],
+          [
+            "1\" to 1-1/8\" (25mm–28mm)",
+            "3/4\" (19mm)",
+            "1/4\"–3/8\" (6mm–9mm)",
+            "Full recessed cup screws (angled or rear)",
+            "Tall heavy pantry doors & solid slab sliders"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "router-vs-forstner-cutouts",
+      "heading": "Rectangular Plunge Routing vs. 35mm Hinge-Cup Boring",
+      "level": 2,
+      "paragraphs": [
+        "Most rectangular flush pulls—like the Sugatsune HH-AS2—require a crisp rectangular mortise routed with a 1/4\" spiral downcut bit, a 3/8\" brass guide bushing, and a shop-made 1/2\" MDF template clamped securely with double-sided tape and bar clamps. A downcut spiral bit shears top wood fibers downward, preventing ugly splintering along rift oak or walnut face veneers. Hog out the interior waste in two shallow 6.5mm passes rather than one full-depth plunge so the router does not grab and wander into your stile edge.",
+        "If the pull cup has sharp 90-degree rear corners, finish the rounded 1/8\" router-bit corners by paring vertically with a razor-sharp 1/2\" bench chisel. By contrast, circular recessed pulls bored to 35mm (1-3/8\") use a standard hinge-cup Forstner bit set with a mechanical depth collar, eliminating templates entirely—just watch out for the Forstner bit's center brad point, which typically protrudes 1.5mm to 2mm deeper than the outer rim spurs."
+      ]
+    },
+    {
+      "id": "sliding-bypass-edge-clearance",
+      "heading": "Bypass Door Overlap and Shaker Stile Joint Math",
+      "level": 2,
+      "paragraphs": [
+        "Recessed pulls are prized on sliding bypass pantry doors because surface-mounted bar pulls slam into the overlapping door panel. Even with flush pulls, verify the flange projection height: most stamped stainless or cast flush pulls stand 1.5mm to 2.5mm proud of the door face at the outer lip. Check that your bypass track maintains at least 5mm (3/16\") of air gap between the front face of the rear door and the back face of the front door so the metal lip never scores the adjacent lacquer finish.",
+        "On five-piece Shaker doors, also check stile width and tenon location before plunging. On a standard 2-1/4\" (57mm) wide Shaker stile, centered rectangular pulls wider than 1-3/4\" (45mm) leave barely 1/4\" of solid stile wood beside the center panel groove. Routing too close to the rail-to-stile cope-and-stick joint can slice straight through the stub tenon and loosen the corner glue line; always place the mortise at least 1-1/2\" above or below the horizontal rail joint."
+      ]
+    },
+    {
+      "id": "back-to-back-pull-interference",
+      "heading": "Back-to-Back Flush Pulls on Double-Sided Pocket Doors",
+      "level": 2,
+      "paragraphs": [
+        "Walk-in pantry pocket doors and pass-through cabinet panels often need a recessed pull on both faces. Never install two 13mm deep rectangular flush pulls directly opposite each other inside a 3/4\" (19mm) door—their combined 26mm depth exceeds the panel thickness by 7mm, punching a rectangular hole straight through the door.",
+        "To run double-sided flush pulls on a 3/4\" door safely, either switch to ultra-shallow 8mm adhesive finger pulls or offset the front and back mortises vertically by at least 1-1/2\" (38mm) so each pocket rests behind solid uninterrupted wood. Only doors 1-3/8\" (35mm) or thicker can house standard 13mm pulls directly back-to-back with a 9mm core divider left between them."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I install a 15mm deep recessed pull in a standard 3/4\" cabinet door?",
+      "answer": "It is risky on veneered plywood or thermofoil doors because 15mm leaves only 4mm (5/32\") of material behind the pocket in a 19mm (3/4\") panel. On solid hardwood stiles it can work if routed slowly with adhesive mounting, but stepping down to a 10mm–13.2mm deep pull gives a much safer 5.8mm–9mm rear wall."
+    },
+    {
+      "question": "How do I account for a Forstner bit center spur when boring a 9.8mm pull cup?",
+      "answer": "Measure how far the center brad point extends past the outer rim cutters—usually 1.5mm to 2mm. Set your drill press or depth collar to 9.8mm at the outer cutters, which puts the center tip at roughly 11.8mm total depth. Inside a 19mm door, 7.2mm remains behind the center tip, keeping the back face completely smooth."
+    },
+    {
+      "question": "Should recessed cabinet pulls be fastened with screws or adhesive?",
+      "answer": "When mounting into 3/4\" doors, a flexible neutral-cure silicone or MS polymer adhesive bead under the lip and sides of the cup is often safer than bottom-mounted screws, which can dimple or poke through the back face. If the pull includes angled side-entry screws into the thick mortise wall, those are safe to use as well."
+    },
+    {
+      "question": "How far from the door edge should a recessed flush pull sit?",
+      "answer": "Keep at least 3/4\" to 1\" (19mm to 25mm) of solid wood between the outer edge of the cutout and the vertical edge of the door so the stile does not split under pulling load. On five-piece Shaker doors, center the mortise horizontally on the 2-1/4\" to 2-1/2\" stile and stay 1-1/2\" away from rail joints."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "best-ada-compliant-cabinet-pulls"
+  ]
+}

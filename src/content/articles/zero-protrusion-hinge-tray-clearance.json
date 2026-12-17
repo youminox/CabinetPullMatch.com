@@ -1,0 +1,196 @@
+{
+  "id": 172,
+  "slug": "zero-protrusion-hinge-tray-clearance",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Zero-Protrusion Hinge Rules for Pull-Out Trays",
+  "metaDescription": "Calculate exact door-thickness intrusion when doors open 90° so internal roll-out pantry drawers clear cleanly without thick spacer blocks.",
+  "primaryKeyword": "zero protrusion hinge clearance",
+  "secondaryKeywords": [
+    "zero protrusion hinge clearance",
+    "cabinet hinges and overlays guide",
+    "Blum 155° Zero-Protrusion specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"zero protrusion hinge clearance\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum 155° Zero-Protrusion"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup / 45mm x 9.5mm Screw Pattern",
+    "screwThread": "#6 x 5/8\" Wood & 20mm Anchor Screw",
+    "material": "Nickel-Plated Stamped Steel / Integrated BLUMOTION",
+    "overlayOrLoad": "0mm Protrusion at 90° (3mm–6mm K Tab)",
+    "bestFit": "Pantry Roll-Outs & Internal Pull-Out Trays"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min read",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Zero-protrusion hinges like the Blum 155° (71B7550) articulate the cabinet door entirely outside the box opening once swung to 90 degrees, producing 0mm of door-thickness intrusion for doors up to 24mm (15/16\") thick. Standard 110-degree hinges intrude 12mm to 15mm, forcing 3/4-inch slide spacer blocks that steal interior roll-out tray width.",
+  "products": [
+    {
+      "name": "Blum 71B7550 CLIP top BLUMOTION 155° Zero-Protrusion Hinge",
+      "badge": "Shop Standard Zero-Protrusion",
+      "bestFor": "Full-overlay frameless pantry cabinets and pull-out tray retrofits",
+      "centerToCenter": "35mm Cup / 45mm x 9.5mm Screw Pattern",
+      "material": "Nickel-plated steel cup & articulated straight arm",
+      "finish": "Nickel",
+      "priceRange": "$18–$26 per pair (with plates)",
+      "keySpecs": [
+        "0mm door protrusion at 90°+ opening for doors up to 24mm (15/16\") thick",
+        "Shallow 11.7mm (7/16\") cup depth with 3mm–6mm K tab range",
+        "Built-in BLUMOTION soft-close damper with deactivation switch on hinge arm"
+      ],
+      "pros": [
+        "Eliminates thick hinge-side spacer blocks on frameless roll-out drawer banks",
+        "Tool-free clip-on arm detaches quickly from 173H7100 plates during tray adjustment",
+        "Pairable with 70T7553.09 (92°) or 70T7553 (110°) restriction clips near adjacent walls"
+      ],
+      "cons": [
+        "Requires flush side blocking or adapter brackets when mounted inside face-frame boxes",
+        "Wide articulated arm uses more vertical space inside the box than compact 110° hinges"
+      ],
+      "analysis": "The Blum 71B7550 CLIP top BLUMOTION 155° hinge is the gold-standard fix whenever a pull-out tray scrapes against an open cabinet door. Unlike a standard 110-degree straight-arm hinge whose knuckle stays tucked inside the cabinet edge at 90 degrees, the 71B7550 uses a multi-link zero-protrusion arm that throws the door edge completely past the inner face of the side panel. Its 35mm cup only requires an 11.7mm (7/16\") bore depth—making it safe even on 5/8\" doors—and works across a 3mm to 6mm K tab boring distance with the industry-standard 45mm by 9.5mm Blum screw pattern. An integrated BLUMOTION switch lets you disable soft-close on one hinge for narrow, lightweight pantry doors so the swing stays balanced. For wall-adjacent pantries where a 155-degree swing would slam cabinet pulls into drywall, snap in a Blum 70T7553.09 restriction clip to lock opening at 92 degrees while preserving full zero-protrusion tray clearance.",
+      "queryUS": "Blum 71B7550 155 degree zero protrusion hinge",
+      "queryES": "Blum 71B7550 bisagra 155 grados cero protrusion"
+    },
+    {
+      "name": "Blum 173H7100 Cam-Adjustable 0mm Mounting Plate",
+      "badge": "Recommended Plate Upgrade",
+      "bestFor": "Dialing vertical height cleanly on heavy 155-degree tall pantry doors",
+      "centerToCenter": "32mm Euro System / 37mm Setback",
+      "material": "Stamped nickel-plated steel with spiral height cam",
+      "finish": "Nickel",
+      "priceRange": "$4–$7 per plate",
+      "keySpecs": [
+        "0mm plate height with ±2mm spiral cam vertical adjustment",
+        "37mm front edge setback on frameless 19mm (3/4\") cabinet sides",
+        "Includes third rear anchor hole for 20mm stability screw on wide-angle hinges"
+      ],
+      "pros": [
+        "Cam screw levels tall pantry doors without loosening main mounting screws",
+        "Extra anchor screw hole handles heavy leverage from 155-degree extended arms"
+      ],
+      "cons": [
+        "Sold separately from many hinge-only Amazon multi-packs—verify kit contents first",
+        "Requires 3/4\" (19mm) panel thickness or flush wood blocking on face-frame cabinets"
+      ],
+      "analysis": "Pairing a 155-degree zero-protrusion hinge with a cheap slotted plate (such as the 173L6100) turns tall pantry alignment into a frustrating two-person juggling act. Because the multi-link 71B7550 arm extends further out from the side wall than a 110-degree hinge, tall 60-inch or 84-inch pantry doors put significantly more torque on the mounting plate. The Blum 173H7100 cruciform wing plate solves both problems: its spiral cam shifts door height ±2mm with a quick quarter-turn of a Pozi #2 driver while the screws stay tight, and its rear anchor hole accepts a minimum 20mm auxiliary screw to keep the plate from racking under load. Before clicking checkout, double-check whether your hinge listing bundles the 173H7100 cam plate or ships the hinge arm body only.",
+      "queryUS": "Blum 173H7100 cam mounting plate 0mm",
+      "queryES": "Blum 173H7100 placa montaje regulable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-standard-hinges-block-pullouts",
+      "heading": "Why 90-Degree Door Intrusion Traps Pull-Out Trays",
+      "level": 2,
+      "paragraphs": [
+        "Most cabinetmakers discover door-to-tray collisions the hard way after hanging a bank of roll-out pantry shelves. On a standard 110-degree frameless Euro hinge or a face-frame Compact 38N/39C hinge, opening the door to 90 degrees does not clear the cabinet opening. Instead, the hinge knuckle—plus a portion of the 3/4\" (19mm) door thickness depending on your overlay—projects inward across the inside wall of the cabinet box.",
+        "Without changing hinges, installers have only one workaround: screwing 3/4\" to 1-1/4\" solid-wood spacer blocks onto the hinge side wall behind the drawer slides so the roll-out box tracks inboard of the door edge. On a double-door 30\" pantry cabinet, adding 1\" spacer blocks to both walls steals 2\" of usable tray width, shrinks pot storage, and leaves an awkward dead gap along both sides of every drawer."
+      ],
+      "table": {
+        "headers": [
+          "Hinge Type (at 90° Open)",
+          "Typical Intrusion Into Box",
+          "Spacer Block Needed Behind Slide",
+          "Usable Width Lost (Per Hinge Side)"
+        ],
+        "rows": [
+          [
+            "Blum 155° Zero-Protrusion (71B7550, Straight Arm)",
+            "0mm (0\") for doors up to 24mm thick",
+            "0\" on frameless (flush stile block only on face-frame)",
+            "0\" beyond standard slide clearance"
+          ],
+          [
+            "Standard 110° Euro Straight-Arm Hinge",
+            "12mm–15mm (1/2\" to 5/8\")",
+            "5/8\" to 3/4\" spacer block minimum",
+            "5/8\" to 3/4\" (1-1/2\" on paired doors)"
+          ],
+          [
+            "Face-Frame 1/2\" Overlay Hinge (e.g., 38N / 39C)",
+            "3/8\"–3/4\" (door overlap + hinge cup)",
+            "3/4\" to 1\" build-out behind stile",
+            "3/4\" to 1\" plus face-frame lip"
+          ],
+          [
+            "Inset 110° Concealed Hinge",
+            "19mm+ (full 3/4\" door sits inside opening)",
+            "1\" to 1-1/4\" thick hinge-side cleat",
+            "1\" to 1-1/4\" per hinged side"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Door Thickness & K Tab Limit",
+        "text": "Blum's zero-protrusion claim on the 71B7550 holds true across the full 3mm to 6mm K tab boring range for doors up to 24mm (15/16\") thick—producing a 0mm minimum reveal requirement. Custom 1\"+ thick doors swing slightly wider and require testing on a scrap mockup before drilling final tray cleats."
+      }
+    },
+    {
+      "id": "frameless-vs-face-frame-math",
+      "heading": "Frameless 32mm Cabinets vs Face-Frame Spacer Math",
+      "level": 2,
+      "paragraphs": [
+        "Zero-protrusion hinge geometry eliminates hinge intrusion, not the cabinet's own face-frame stile overhang. On a frameless 32mm European box with 3/4\" (19mm) sides, the inner side wall sits flush with the opening; bolting a Blum 173H7100 plate at a 37mm front setback lets side-mount ball-bearing slides (requiring 1/2\" side clearance per side) or undermount Blum TANDEM 563H (5/8\" max drawer side thickness) and 563F (3/4\" max drawer side thickness) rails mount directly onto the side panel with zero extra blocking.",
+        "Traditional American face-frame cabinets play by different geometry. Because the 1-1/2\" vertical stile overhangs the inside of the 1/2\" or 3/4\" plywood cabinet side wall by roughly 1/4\" to 3/4\", you still need a flush interior build-out strip equal to the exact stile lip—not to clear a protruding door, but simply to give the frameless 173H7100 hinge plate and the drawer slide a continuous coplanar surface behind the frame. Once that build-out matches the inside edge of the stile, the 71B7550 keeps the open door completely clear of the frame opening."
+      ],
+      "bullets": [
+        "Full-overlay frameless (71B7550 + 0mm plate): 14mm–18mm overlay across 3mm–6mm K tab; zero slide spacers required.",
+        "Half-overlay / dual-door partition (71B7650): Uses half-cranked arm geometry for two doors sharing one 3/4\" center partition.",
+        "Applied thick pulls or knobs: Even with zero-protrusion hinges, verify a cabinet door sitting next to a perpendicular wall can open past 90° without the pull handle gouging drywall."
+      ]
+    },
+    {
+      "id": "cup-bore-and-angle-restriction",
+      "heading": "35mm Cup Bore Specs and 92-Degree Restriction Clips",
+      "level": 3,
+      "paragraphs": [
+        "Drilling doors for the Blum 155-degree series differs slightly from standard 110-degree BLUMOTION cups. Whereas a typical 110-degree soft-close cup demands a 13mm bore depth, the 71B7550 packs its damper into the hinge arm rather than the cup bottom, dropping the required 35mm bore depth to just 11.7mm (7/16\"). Keep the K tab between 3mm and 6mm (5mm is standard shop practice) and use a 45mm by 9.5mm screw pattern.",
+        "You also do not have to let every pantry door swing a full 155 degrees to enjoy zero protrusion. Because the Blum arm pulls the door completely outside the box opening by the time it hits 90 degrees, snapping a Blum 70T7553.09 restriction clip into the outer arm caps opening at 92 degrees while preserving clean pull-out tray clearance. Snap in the dust-grey 70T7553 clip instead if you want a 110-degree stop near refrigerator surrounds or adjacent upper cabinets."
+      ]
+    },
+    {
+      "id": "mounting-zone-avoidance-rule",
+      "heading": "Vertical Hinge Placement Around Roll-Out Tray Tracks",
+      "level": 2,
+      "paragraphs": [
+        "Even when a door clears the horizontal width of a pull-out tray, the articulated 155-degree hinge arm itself still occupies vertical height inside the front 3-1/2\" of the side wall when the door closes. Setting a lower tray slide at the exact height of the bottom hinge plate guarantees the tray side or pull-out bracket will smack the closed hinge body.",
+        "Before laying out 35mm cup locations on a tall pantry door, map your vertical tray stack first. Position the bottom hinge cup 3-1/2\" to 4\" above the floor—or squarely between the lowest and second tray tracks—and place intermediate hinges on tall doors in the dead air gaps between pull-out box heights so no drawer slide ever crosses a 173H7100 wing plate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do zero-protrusion hinges still work if my cabinet sits next to a wall?",
+      "answer": "Yes. Because a zero-protrusion hinge clears the cabinet opening by 90 degrees, you can snap a Blum 70T7553.09 (92°) or 70T7553 (110°) angle restriction clip onto the hinge arm so the door stops cleanly before hitting the wall while pull-out trays still slide out freely."
+    },
+    {
+      "question": "Can I use Blum 71B7550 155° hinges on face-frame cabinets without thick spacer blocks?",
+      "answer": "You still need a flat wood build-out strip inside the side wall equal to the lip where the face frame overhangs the cabinet box so the 173H7100 plate and drawer slide sit flush with the inner edge of the stile. However, you avoid the extra 3/4\" to 1\" hinge-clearance spacers that standard hinges demand."
+    },
+    {
+      "question": "What is the difference between Blum 71B7550 and 71T7550 zero-protrusion hinges?",
+      "answer": "Both share the exact same 155-degree zero-protrusion geometry and 11.7mm cup depth, but the 71B7550 includes integrated BLUMOTION soft-close dampening with a deactivation switch, whereas the 71T7550 is a standard self-closing spring hinge without built-in soft-close."
+    },
+    {
+      "question": "Do Blum TANDEM 563H and 563F slides work with 155° zero-protrusion hinges?",
+      "answer": "Yes. On a frameless cabinet using 71B7550 hinges, both Blum TANDEM 563H (for 5/8\" max drawer sides) and 563F (for 3/4\" max drawer sides) clear the open door cleanly, provided you position the vertical tray heights to avoid the closed hinge arms along the front 3-1/2\" of the cabinet wall."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-clip-on-soft-close-damper-addons"
+  ]
+}

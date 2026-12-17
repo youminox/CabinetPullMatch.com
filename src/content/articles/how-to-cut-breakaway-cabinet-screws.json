@@ -1,0 +1,216 @@
+{
+  "id": 247,
+  "slug": "how-to-cut-breakaway-cabinet-screws",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "How to Cut Breakaway Cabinet Screws Without Burrs",
+  "metaDescription": "Shear segmented #8-32 and M4 break-off screws cleanly using threaded cutter holes so you never damage brass or zinc pull threads.",
+  "primaryKeyword": "how to cut breakaway cabinet screws",
+  "secondaryKeywords": [
+    "how to cut breakaway cabinet screws",
+    "pulls and hole centers guide",
+    "Klein Tools 1010 Screw Cutter specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to cut breakaway cabinet screws\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Klein Tools 1010 Screw Cutter"
+  ],
+  "specBadge": {
+    "holeCenter": "All Pulls (#8-32 UNC & M4)",
+    "screwThread": "#8-32 UNC (Klein 1010) / M4 x 0.7",
+    "material": "Hardened Carbon Steel Shear Jaws",
+    "overlayOrLoad": "Zero-Burr Lead Thread Chasing",
+    "bestFit": "1-3/4\" Segmented Breakaway Cabinet Screws"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min read",
+  "wordCount": 1563,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To cut breakaway cabinet screws without burrs, thread the #8-32 screw into the tapped side of a dedicated shear tool like the Klein Tools 1010 until the target V-groove sits flush with the cutting blade. Squeeze to shear cleanly, then back the screw out through the threaded hole so the steel dies chase and smooth the lead thread.",
+  "products": [
+    {
+      "name": "Klein Tools 1010 Long-Nose Multi-Purpose Tool & Screw Cutter",
+      "badge": "Best Screw Shear",
+      "bestFor": "Clean, burr-free shearing of #8-32, #6-32, #10-32, and #10-24 cabinet screws",
+      "centerToCenter": "Universal (#8-32 & #10-24 UNC)",
+      "material": "Hardened forged/stamped alloy steel",
+      "finish": "Black oxide with yellow cushioned grips",
+      "priceRange": "$22–$30",
+      "keySpecs": [
+        "Tapped shear holes for #4-40, #6-32, #8-32, #10-32, and #10-24 screws",
+        "Dual-action shearing face leaves threads ready for immediate pull installation",
+        "Integrated wire stripper (10–22 AWG) and needle-nose tip for tight drawer corners"
+      ],
+      "pros": [
+        "Threaded jaw chases the cut tip as you back the screw out",
+        "Cuts standard #8-32 breakaway screws and #10-24 appliance bolts cleanly"
+      ],
+      "cons": [
+        "Imperial UNC tapped holes do not match European M4 x 0.7 metric screws",
+        "Requires backing the screw completely out after each cut"
+      ],
+      "analysis": "Every finish carpenter's hardware pouch benefits from a dedicated Klein Tools 1010 Screw Cutter. Unlike diagonal cutters or lineman's pliers that pinch and ovalize the screw tip, the Klein 1010 holds the #8-32 shaft inside a precision-tapped steel collar while the opposing blade slices cleanly across the groove. When you spin the trimmed screw back out, the hardened collar threads act like a thread-restoring die, wiping away microscopic burrs so the fastener threads effortlessly into soft die-cast zinc or solid brass pulls. It also handles #10-24 screws used on heavy 12-inch to 18-inch appliance pulls.",
+      "queryUS": "Klein Tools 1010 screw cutter wire stripper",
+      "queryES": "alicate cortatornillos Klein Tools 1010"
+    },
+    {
+      "name": "Sumnacon #8-32 Breakaway Cabinet Screw Kit (1-3/4\" Segmented, 50-Pack)",
+      "badge": "Best Matching Fasteners",
+      "bestFor": "Stocking spare cut-to-length truss-head screws for 1\" to 1-3/4\" cabinet stacks",
+      "centerToCenter": "Universal (#8-32 UNC)",
+      "material": "Zinc-plated carbon steel",
+      "finish": "Silver zinc",
+      "priceRange": "$10–$14",
+      "keySpecs": [
+        "1-3/4\" overall length with machined break grooves every 1/4\"",
+        "Standard #8-32 UNC pitch pairs directly with Klein 1010 shear hole",
+        "Wide truss head seats cleanly on 5/8\" and 3/4\" dovetail drawer boxes"
+      ],
+      "pros": [
+        "Clean V-notches align accurately with shear blades",
+        "Covers doors, thick custom stiles, and double-front drawers"
+      ],
+      "cons": [
+        "Not compatible with M4 metric European pulls",
+        "Zinc coating offers light interior corrosion resistance only"
+      ],
+      "analysis": "Cheap stamped breakaway screws included in discount pull bags often suffer from shallow, off-center break grooves or sloppy rolled threads that bind halfway into a cutter plate. Pairing a proper screw cutter with a consistent aftermarket #8-32 breakaway kit keeps your installation rhythm predictable across an entire kitchen. Each 1-3/4-inch fastener trims cleanly at 1\", 1-1/4\", or 1-1/2\" markings, and the wide truss flange distributes clamp pressure evenly inside maple or birch drawer boxes without countersinking itself.",
+      "queryUS": "Sumnacon #8-32 breakaway cabinet hardware screws 1-3/4",
+      "queryES": "tornillos divisibles M4 45mm tiradores armario"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-pliers-ruin-pull-threads",
+      "heading": "Why Pliers and Hacksaws Destroy Brass and Zinc Pulls",
+      "level": 2,
+      "paragraphs": [
+        "Breakaway cabinet screws—those segmented 1-3/4-inch or 45mm fasteners stamped with V-grooves every 1/4 inch or 5mm—are engineered to snap at custom wood thicknesses. Yet the fastest way to ruin a brand-new set of satin brass or matte black pulls is snapping those screws between two pairs of pliers or nipping them with diagonal wire cutters.",
+        "Pinching a #8-32 or M4 screw with wire cutters crushes the cylindrical shaft slightly oval and raises a razor-sharp steel burr on the lead thread. When you drive that mushroomed tip into a soft die-cast Zamak (zinc alloy) or solid brass pull boss, the distorted lead thread galls the softer female threads inside the handle. Within two turns of the screwdriver, the screw locks tight with 1/8 inch of daylight still under the pull leg—or snaps flush inside the pull."
+      ],
+      "callout": {
+        "label": "The Two-Plier Snap Myth",
+        "text": "Snapping a breakaway screw by twisting two pairs of pliers back and forth fatigues the neck irregularly, often leaving a jagged tit on the centerline that prevents the screw from starting straight into a 3/16\" deep knob boss."
+      }
+    },
+    {
+      "id": "step-by-step-threaded-shear-protocol",
+      "heading": "Step-by-Step: Using a Threaded Screw Cutter Properly",
+      "level": 2,
+      "paragraphs": [
+        "A dedicated electrician's bolt cutter such as the Klein Tools 1010 features two overlapping steel plates: one plate is drilled and tapped with exact thread pitches (#4-40, #6-32, #8-32, #10-32, #10-24), while the opposing sliding plate is an unthreaded hardened shear blade. Orientation matters completely—threading the screw in from the wrong side ruins the entire mechanism."
+      ],
+      "bullets": [
+        "1. Measure your stack and mark the cut: Push the uncut breakaway screw through the door or drawer box, add 1/4 inch (6.3mm) of thread engagement, and identify the exact V-groove where the screw needs to part.",
+        "2. Open the cutter jaws until the #8-32 hole aligns, then thread the screw into the TAPPED plate side first (screw head facing the threaded jaw, excess tail poking out through the unthreaded shear side).",
+        "3. Spin the screw in until the target V-groove sits flush along the shear plane between the two plates—avoid cutting mid-thread between grooves when a groove aligns within 1/16 inch of your target length.",
+        "4. Squeeze the handles briskly in one decisive stroke. The unthreaded blade slices the excess shank cleanly off while the tapped jaw supports every thread behind the cut.",
+        "5. Unscrew the shortened fastener back out through the tapped hole. Backing it out forces the hardened steel #8-32 cutter threads to chase and burnish the cut tip, erasing any microscopic feather burr."
+      ]
+    },
+    {
+      "id": "cutting-methods-compared",
+      "heading": "Breakaway Screw Cutting Methods Compared",
+      "level": 2,
+      "paragraphs": [
+        "Not every tool handles high-volume kitchen installs or metric hardware equally. Compare the four shop methods below before tackling a 30-drawer remodel."
+      ],
+      "table": {
+        "headers": [
+          "Cutting Method",
+          "Lead Thread Quality",
+          "Burr Risk",
+          "Metric M4 Support",
+          "Time per Cut"
+        ],
+        "rows": [
+          [
+            "Threaded Bolt Shear (Klein 1010)",
+            "Clean, chased threads",
+            "Minimal (chased on exit)",
+            "No (#8-32 imperial only)",
+            "8–10 seconds"
+          ],
+          [
+            "Metric Shear Tool (M3.5/M4 Tapped)",
+            "Clean, chased threads",
+            "Minimal (chased on exit)",
+            "Yes (M4 x 0.7 native)",
+            "8–10 seconds"
+          ],
+          [
+            "Hacksaw + Jam Nut + Mill File",
+            "Clean if chamfered 45°",
+            "High without jam nut",
+            "Yes (with M4 hex nut)",
+            "35–45 seconds"
+          ],
+          [
+            "Two-Plier Snap at V-Groove",
+            "Jagged center nub",
+            "Moderate to high",
+            "Yes (any diameter)",
+            "12–15 seconds"
+          ],
+          [
+            "Diagonal Cutters / Nippers",
+            "Crushed / ovalized tip",
+            "Severe (galls Zamak)",
+            "Unsafe on soft pulls",
+            "5 seconds (avoid)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metric-m4-and-jam-nut-trick",
+      "heading": "Handling Metric M4 Breakaway Screws Without Stripping",
+      "level": 2,
+      "paragraphs": [
+        "Here is a critical jobsite distinction that catches even veteran installers off guard: North American screw cutters like the Klein Tools 1010 are tapped strictly for imperial UNC threads (#8-32, #10-24, etc.), NOT European metric M4 x 0.7 screws. Although #8-32 (0.164\" / 4.16mm) and M4 (0.157\" / 4.0mm) look nearly identical, threading a slightly narrower M4 screw into a #8-32 shear hole leaves sloppy play that can bend the tip or cross-pitch the final two threads during the shear stroke.",
+        "When installing European or imported bar pulls that use M4 x 0.7 breakaway screws—and you do not carry a metric-tapped shear tool—use the hex jam-nut method. Thread a standard M4 x 0.7 steel hex nut past the target cut groove before snapping the screw between two pliers or slicing it with a fine-tooth hacksaw. Touch the fresh cut tip lightly against a fine mill file at a 45-degree bevel to knock off the sharp edge, then spin the M4 hex nut off over the cut end. As the nut exits, its internal threads realign the lead thread pitch cleanly."
+      ]
+    },
+    {
+      "id": "batch-trimming-workflow",
+      "heading": "Batch-Trimming Strategy for Whole-Kitchen Installations",
+      "level": 2,
+      "paragraphs": [
+        "Never trim breakaway screws one at a time while balancing upside down inside a sink base cabinet. Measure your two or three actual wood stack thicknesses—for instance, 3/4-inch doors (1-inch screw) and 1-3/8-inch double drawers (1-5/8-inch screw)—at the start of the day. Test-fit one trimmed screw into a spare pull on the sawhorse to verify smooth threading and zero bottom-out rattle.",
+        "Once verified, clamp or hold your Klein 1010 over a cardboard trash box and batch-shear all 40 or 60 drawer screws at once in ten minutes. Keep a tiny drop of dry wax or soap off the threads (lubricant isn't needed on clean steel), and always start every machine screw by hand for the first three turns before touching a cordless drill or #2 Phillips driver."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which side of a Klein 1010 screw cutter do you thread the screw into?",
+      "answer": "Always thread the breakaway screw into the tapped (threaded) jaw plate side first, so the screw head sits against the threaded side and the excess tail protrudes through the unthreaded shear blade. That way, unscrewing the keeper piece after cutting chases and cleans the lead thread."
+    },
+    {
+      "question": "Can you cut M4 metric cabinet screws in a #8-32 Klein screw cutter?",
+      "answer": "It is not recommended. An M4 x 0.7 screw is slightly thinner and uses a finer pitch (~36 TPI) than a #8-32 UNC hole (32 TPI), so it wobbles inside the cutter threads and can shear crooked. Use a metric-tapped shear tool or spin an M4 hex nut past the cut line first to chase the threads afterward."
+    },
+    {
+      "question": "Can I snap breakaway cabinet screws while they are already installed in the drawer?",
+      "answer": "Avoid snapping a breakaway screw while it sits halfway inside the cabinet door or drawer front. Twisting the protruding tip with pliers puts side load on the wood hole, frequently snaps the screw at the wrong inner groove, or jams the bent stub inside the wood."
+    },
+    {
+      "question": "What should I do if a cut screw still feels gritty starting into a brass pull?",
+      "answer": "Stop immediately before forcing it with a drill. Take a fine flat mill file and lightly bevel the very tip at a 45-degree angle while rotating the screw in your fingers, or run a matching #8-32 hex nut back and forth over the tip to knock down any remaining steel burr."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "best-2-1-2-inch-64mm-cabinet-pulls"
+  ]
+}

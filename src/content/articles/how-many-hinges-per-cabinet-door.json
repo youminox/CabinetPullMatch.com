@@ -1,0 +1,224 @@
+{
+  "id": 176,
+  "slug": "how-many-hinges-per-cabinet-door",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "How Many Hinges Does a Cabinet Door Need? Chart",
+  "metaDescription": "Exact door-height (24\" to 90\") and MDF vs solid-wood weight chart telling you when to use 2, 3, 4, or 5 concealed hinges.",
+  "primaryKeyword": "how many hinges per cabinet door",
+  "secondaryKeywords": [
+    "how many hinges per cabinet door",
+    "cabinet hinges and overlays guide",
+    "Blum CLIP top 71B3550 specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how many hinges per cabinet door\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum CLIP top 71B3550"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup Bore (3–6mm K Tab)",
+    "screwThread": "#6 x 5/8\" Wood / 5mm Euro",
+    "material": "Nickel-Plated Stamped Steel",
+    "overlayOrLoad": "2 to 5 Hinges (Up to 57 lbs)",
+    "bestFit": "24\" to 90\" Tall Cabinet Doors"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "5 min read",
+  "wordCount": 1057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Standard 3/4\" cabinet doors up to 36\"–39\" tall and 26 lbs need 2 concealed 35mm hinges. Use 3 hinges for 36\"–60\" tall doors (up to 40 lbs), 4 hinges for 60\"–80\" pantry doors (up to 48 lbs), and 5 hinges for 80\"–94\" tall doors (up to 57 lbs) at a 24\" max width.",
+  "products": [
+    {
+      "name": "Blum CLIP top BLUMOTION 71B3550",
+      "badge": "Shop Standard 110° Hinge",
+      "bestFor": "Frameless Euro boxes and face-frame plate setups needing high load capacity and soft close",
+      "centerToCenter": "45mm Screw Pattern / 35mm Cup",
+      "material": "Nickel-Plated Steel",
+      "finish": "Nickel",
+      "priceRange": "$7–$10 per hinge + plate",
+      "keySpecs": [
+        "110° opening angle with integrated BLUMOTION damper",
+        "35mm cup bore (13mm depth, 3–6mm K tab setback)",
+        "Built-in soft-close deactivation switch on hinge cup"
+      ],
+      "pros": [
+        "Rated up to 26 lbs on 2 hinges and 57 lbs across 5 hinges (24\" max width)",
+        "Tool-free 3-way cam adjustment dials out tall pantry door sag"
+      ],
+      "cons": [
+        "Requires separate mounting plate matched to 1/2\" or 1-1/4\" overlay",
+        "13mm cup depth is too deep for 5/8\" doors without shallow-cup models"
+      ],
+      "analysis": "Blum's CLIP top BLUMOTION 71B3550 sets the load-rating standard behind most kitchen hinge charts. Unlike budget stamped hinges whose soft-close cartridges weaken under 84\" MDF pantry doors, the 71B3550 holds published weight curves up to 57 lbs across five hinges. Its deactivation switch on the cup face is equally handy on small 24\" doors—flipping one hinge off stops sluggish closing while keeping the second damper active. Pair it with 0mm or 3mm plates to match full or partial overlays.",
+      "queryUS": "Blum 71B3550 CLIP top BLUMOTION 110 degree hinge",
+      "queryES": "Blum 71B3550 bisagra cazoleta 35mm freno"
+    },
+    {
+      "name": "Blum COMPACT BLUMOTION 38N355B.08",
+      "badge": "Best 1/2\" Face-Frame Alternative",
+      "bestFor": "US face-frame cabinets with 1/2\" overlay doors up to 42\" tall",
+      "centerToCenter": "45mm Screw Pattern / 35mm Cup",
+      "material": "Nickel-Plated Steel",
+      "finish": "Nickel",
+      "priceRange": "$5–$8 per hinge",
+      "keySpecs": [
+        "105° opening angle for 1/2\" (12.7mm) face-frame overlay",
+        "One-piece wrap-around mount with 11mm shallow cup depth",
+        "3-way cam adjustment (height, side, depth)"
+      ],
+      "pros": [
+        "11mm cup depth fits safely in 5/8\" and 3/4\" door stock",
+        "Screws directly onto 3/4\" face frames with no separate plate"
+      ],
+      "cons": [
+        "Less rigid on 84\"+ pantry doors than full-arm CLIP top hinges",
+        "Fixed 1/2\" overlay cannot swap to 1-1/4\" full overlay"
+      ],
+      "analysis": "For traditional US face-frame kitchens using a 1/2\" overlay, the Blum COMPACT BLUMOTION 38N355B.08 eliminates separate mounting plates while preserving 3-way cam adjustment. Its 11mm cup depth clears thinner 5/8\" panels safely, and two hinges carry standard 30\" to 36\" uppers cleanly. On 42\" wall cabinets or dense oak doors, add a third center hinge because compact arms sit tighter to the frame stile.",
+      "queryUS": "Blum 38N355B.08 COMPACT BLUMOTION 1/2 inch overlay hinge",
+      "queryES": "Blum 38N355B.08 bisagra marco 1/2 pulgada"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hinge-count-chart-by-height-and-weight",
+      "heading": "Door Height and Weight Hinge Count Chart (24\" to 90\")",
+      "level": 2,
+      "paragraphs": [
+        "Sizing hinges by height alone causes sag whenever 3/4\" MDF or dense hardwood pushes weight past two 35mm cups. Blum calibrates its load curves around a 24\" (600mm) maximum door width. Whenever either height or total weight crosses into the next row below, step up to the higher hinge count.",
+        "Pay close attention to the 36\"–42\" transition zone. A 15\" x 36\" hollow or pine Shaker door weighs roughly 9 lbs and works on two hinges, whereas a 24\" x 42\" white oak or MDF door hits 16 to 22 lbs and needs three hinges to resist top-screw pull-out."
+      ],
+      "table": {
+        "headers": [
+          "Door Height Range",
+          "Max Door Weight (24\" Width)",
+          "Hinges Needed",
+          "Common Cabinet Door"
+        ],
+        "rows": [
+          [
+            "12\" to 36\" (300–915mm)",
+            "Up to 26 lbs (12 kg)",
+            "2 Hinges",
+            "30\" wall uppers, 24\" base & vanity doors"
+          ],
+          [
+            "36\" to 60\" (915–1525mm)",
+            "15 to 40 lbs (7–18 kg)",
+            "3 Hinges",
+            "42\" ceiling uppers, mid-tall utility doors"
+          ],
+          [
+            "60\" to 80\" (1525–2030mm)",
+            "26 to 48 lbs (12–22 kg)",
+            "4 Hinges",
+            "66\" to 78\" upper pantry & oven doors"
+          ],
+          [
+            "80\" to 94\" (2030–2400mm)",
+            "37 to 57 lbs (17–26 kg)",
+            "5 Hinges",
+            "84\" and 90\" tall pantry & fridge panels"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mdf-vs-solid-wood-weight-math",
+      "heading": "MDF vs. Solid Hardwood Weight Math",
+      "level": 2,
+      "paragraphs": [
+        "Many builders assume solid hardwood outweighs sheet goods, yet 3/4\" (19mm) MDF averages 3.0 lbs per square foot—heavier than a 5-piece maple Shaker door with a 1/4\" recessed panel at roughly 2.2 lbs per square foot.",
+        "Calculate door weight fast: multiply height by width (in inches), divide by 144, and multiply by the panel factor below. Add 2 to 4 lbs if your door holds tempered glass."
+      ],
+      "table": {
+        "headers": [
+          "3/4\" Door Construction",
+          "Weight / Sq Ft",
+          "18\" x 42\" Door",
+          "24\" x 84\" Pantry"
+        ],
+        "rows": [
+          [
+            "5-Piece Shaker (1/4\" Center Panel)",
+            "2.2 lbs",
+            "11.6 lbs (3 hinges)",
+            "30.8 lbs (5 hinges)"
+          ],
+          [
+            "3/4\" Melamine / Particleboard",
+            "2.6 lbs",
+            "13.7 lbs (3 hinges)",
+            "36.4 lbs (5 hinges)"
+          ],
+          [
+            "3/4\" Solid White Oak / Hickory",
+            "3.1 lbs",
+            "16.3 lbs (3 hinges)",
+            "43.4 lbs (5 hinges)"
+          ],
+          [
+            "3/4\" Routed MDF Slab",
+            "3.0 lbs",
+            "15.8 lbs (3 hinges)",
+            "42.0 lbs (5 hinges)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "width-leverage-and-wide-door-rule",
+      "heading": "Why Wide Doors Over 24\" Need an Extra Hinge",
+      "level": 2,
+      "paragraphs": [
+        "Door width multiplies leverage on the top hinge screws. Because standard charts cap door width at 24\" (600mm), any door wider than 24\"—or wider than it is tall, like an 18\" x 30\" over-fridge cabinet—needs one extra hinge beyond the height table.",
+        "For horizontal flip-up doors wider than 30\", switch from side-hung concealed hinges to overhead lift stays."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "On narrow 9\" or 12\" doors, two soft-close hinges can feel stiff and stop short of latching. Flip the BLUMOTION deactivation switch off on one hinge so the door closes cleanly."
+      }
+    },
+    {
+      "id": "35mm-cup-spacing-and-rail-clearance",
+      "heading": "35mm Cup Spacing, Bore Depth, and Rail Clearance",
+      "level": 3,
+      "paragraphs": [
+        "Place top and bottom 35mm cup centers 3-1/2\" to 4\" (90–100mm) from each door end so your Forstner bit clears the cope-and-stick rail joint on 5-piece Shaker doors. Space middle hinges evenly—or shift the upper-middle hinge slightly higher on 84\" tall panels where pull torque peaks.",
+        "Verify shelf heights before drilling middle hinge cups so no hinge arm strikes a fixed cabinet shelf."
+      ],
+      "bullets": [
+        "Cup bore depth: 12–13mm for CLIP top 71B3550 (11mm min for COMPACT 38N).",
+        "K-tab setback: 3mm to 6mm from door edge depending on 1/2\" vs 1-1/4\" overlay."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use 3 hinges on a 30-inch cabinet door?",
+      "answer": "Yes, especially on heavy MDF or glass doors, though two 35mm hinges handle up to 26 lbs. Turn off the soft-close switch on the middle hinge if a light door closes too slowly."
+    },
+    {
+      "question": "Where does the 3rd hinge go on a 42-inch door?",
+      "answer": "Set the top and bottom 35mm cups 3-1/2\" to 4\" from each end, then center the third hinge at 21\"—confirming no fixed shelf aligns with that spot."
+    },
+    {
+      "question": "How many hinges does a 24\" x 84\" MDF pantry door need?",
+      "answer": "A 24\" x 84\" 3/4\" MDF door weighs roughly 42 lbs and stands 84\" tall, requiring 5 concealed hinges on Blum's height-and-weight chart."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "ravinte-vs-rok-soft-close-hinges"
+  ]
+}

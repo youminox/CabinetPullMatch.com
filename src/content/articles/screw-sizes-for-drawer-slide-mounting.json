@@ -1,0 +1,215 @@
+{
+  "id": 154,
+  "slug": "screw-sizes-for-drawer-slide-mounting",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "Drawer Slide Screws: #8 Pan-Head vs 5mm Euro",
+  "metaDescription": "Pick low-profile truss or pan-head screws that clear rolling ball cages without binding inside 1/2\" side-mount tracks.",
+  "primaryKeyword": "drawer slide screw size euro vs wood",
+  "secondaryKeywords": [
+    "drawer slide screw size euro vs wood",
+    "drawer slides and glides guide",
+    "#8 x 1/2\" Pan-Head Screws specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"drawer slide screw size euro vs wood\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "#8 x 1/2\" Pan-Head Screws"
+  ],
+  "specBadge": {
+    "holeCenter": "32mm System (37mm Setback) vs. Slotted Cabinet Holes",
+    "screwThread": "#8 x 1/2\"–5/8\" Wood / 5mm x 13mm Euro (6.3mm OD)",
+    "material": "Zinc-Plated or Nickel-Plated Hardened Steel",
+    "overlayOrLoad": "1/2\" Side-Mount Clearance & 100-lb Rated Tracks",
+    "bestFit": "1/2\"–3/4\" Birch Ply, Hardwood, & Frameless Melamine"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min read",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Use #8 x 1/2-inch or #8 x 5/8-inch pan-head or modified truss-head screws for solid wood and plywood cabinets, pre-drilled with a 7/64-inch bit. Reserve 5mm x 13mm Euro system screws (6.3mm thread diameter) exclusively for 5mm pre-bored line holes in frameless 32mm cabinets. Both low-profile heads clear the 1/2-inch side-mount ball cage.",
+  "products": [
+    {
+      "name": "#8 x 1/2\" Modified Truss-Head Cabinet & Slide Screws (100-Pack, Zinc)",
+      "badge": "Best for 1/2\"–5/8\" Boxes",
+      "bestFor": "Side-mount tracks on 1/2\" Baltic birch drawer boxes and plywood walls",
+      "centerToCenter": "0.164\" Major Thread OD / 0.085\" Head Height",
+      "material": "Hardened Carbon Steel",
+      "finish": "Clear Zinc",
+      "priceRange": "$7–$12 per 100-pack",
+      "keySpecs": [
+        "#8 sharp point bites cleanly into Baltic birch, maple, and oak",
+        "Low-profile truss head spans 3/16\" slots without pull-through",
+        "1/2\" length avoids tip breakthrough on 1/2\" (12.7mm) drawer walls"
+      ],
+      "pros": [
+        "Clears rolling ball retainers inside Accuride and KV 1/2\" tracks",
+        "Wide bearing flange locks vertical adjustment slots securely"
+      ],
+      "cons": [
+        "Too short for thick rear face-frame mounting brackets"
+      ],
+      "analysis": "For shop-built US drawers, a #8 x 1/2-inch modified truss-head or low-profile pan-head screw balances shear strength and track clearance. On a 1/2-inch (12.7mm) birch drawer side, subtracting the 0.050-inch stamped steel rail leaves roughly 0.45 inches of thread embedment—holding firmly without dimpling the interior face. Unlike tall drywall bugle heads that strike the ball cage mid-stroke, the 0.085-inch truss dome glides cleanly beneath the steel retainer.",
+      "queryUS": "#8 x 1/2 modified truss head wood screws zinc drawer slide",
+      "queryES": "tornillos cabeza truss 4x13mm zincado guias cajon"
+    },
+    {
+      "name": "5mm x 13mm Euro System Drawer Slide Screws (100-Pack, Pozi #2)",
+      "badge": "Best for 32mm Frameless",
+      "bestFor": "Pre-bored 5mm system holes in frameless melamine and MDF cabinets",
+      "centerToCenter": "6.3mm Thread OD / 5mm Pilot Bore",
+      "material": "Cold-Forged Steel",
+      "finish": "Nickel-Plated",
+      "priceRange": "$8–$14 per 100-pack",
+      "keySpecs": [
+        "Blunt 6.3mm coarse threads fit 5mm (13/64\") European line boring",
+        "2.2mm low-profile Pozi #2 head sits clear of ball cages",
+        "13mm (1/2\") length seats safely inside 5/8\" or 3/4\" panels"
+      ],
+      "pros": [
+        "Superior pull-out strength in particleboard and MDF over wood screws",
+        "Self-centers slide rails on CNC or jig-bored 32mm grid holes"
+      ],
+      "cons": [
+        "Snaps or splits un-bored solid hardwood without a full 5mm pilot"
+      ],
+      "analysis": "Frameless 3/4-inch (19mm) melamine and particleboard boxes quickly strip tapered wood screws under repeated slam loads. A 5mm x 13mm Euro system screw uses a blunt parallel body with a 6.3mm outer thread diameter that locks into pre-bored 5mm holes set 37mm from the front edge. Its shallow 2.2mm Pozidriv #2 head stays clear of Accuride side-mount ball cages and Blum TANDEM undermount housings.",
+      "queryUS": "5mm x 13mm euro screws cabinet drawer slide pozi 2",
+      "queryES": "tornillos euro 6.3x13mm cabeza plana guias cajones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "track-clearance-inside-half-inch-slides",
+      "heading": "Why Screw Head Height Matters Inside 1/2\" Ball-Bearing Tracks",
+      "level": 2,
+      "paragraphs": [
+        "Standard 100-lb full-extension side-mount slides—including the Accuride 3832EC and Knape & Vogt KV 8450FM—rely on an exact 1/2-inch (12.7mm) side clearance per side, or 1 inch total between the cabinet opening and drawer box. Packed inside that 1/2-inch profile are three telescoping steel channels, twin ball-bearing tracks, a polymer ball cage, and a rear soft-close damper.",
+        "Every mounting screw head protrudes directly into the travel corridor of that rolling ball cage. Low-profile #8 pan-head (0.115-inch head height) and modified truss-head (0.085-inch) screws leave just enough radial clearance for the retainer and rubber hold-in bumper to pass freely.",
+        "Substituting a #8 bugle-head drywall screw, a tall round-head screw, or adding a lock washer pushes stack height past 0.150 inches. On the first test close, the ball cage slams into the proud head, gouging the raceway and locking the drawer short of flush."
+      ],
+      "bullets": [
+        "Flat underside bearing surface: Pan and truss heads clamp stamped 1.2mm steel flanges without flaring or splitting slots.",
+        "Skip drywall screws: Brittle black phosphate bugle heads sit proud over un-countersunk slots and shear under side load.",
+        "Span 3/16\" (4.8mm) adjustment slots: A #8 head diameter (0.310\"–0.420\") bridges wide vertical slots cleanly where #6 heads pull through."
+      ]
+    },
+    {
+      "id": "euro-vs-wood-screw-engineering",
+      "heading": "5mm Euro System Screws vs. #8 Wood Screws: Thread, Bore, and Grip",
+      "level": 2,
+      "paragraphs": [
+        "Although both fasteners measure roughly 1/2 inch long, 5mm Euro screws and #8 wood screws are engineered for incompatible hole geometry. Mixing them up guarantees stripped panels or sheared fastener heads.",
+        "A #8 wood screw carries a sharp gimlet tip, tapered shank, and 0.164-inch (4.17mm) major thread diameter. Driven through a 7/64-inch pilot in solid maple, face-frame stiles, or void-free Baltic birch ply, its tapered core wedges tightly into dense wood fibers.",
+        "A 5mm Euro system screw (6.3mm thread OD) is blunt and nearly untapered. It requires a pre-bored 5mm (3/16\"–13/64\") hole drilled on the 32mm European grid—typically 37mm back from the cabinet front edge at 32mm vertical steps. Dropping a #8 wood screw into a 5mm hole leaves it rattling loose; driving a 5mm Euro screw into un-bored hardwood snaps the head off."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Euro system screws and Blum mounting plates use Pozidriv #2 (PZ2) recesses, marked by four faint 45-degree ticks between the cross flutes. Using a standard Phillips #2 (PH2) bit causes cam-out and drops steel shavings into slide grease—always switch to a true PZ2 bit."
+      }
+    },
+    {
+      "id": "drawer-slide-screw-comparison-table",
+      "heading": "Drawer Slide Fastener Dimension & Clearance Reference",
+      "level": 2,
+      "paragraphs": [
+        "Match fastener diameter, head height, and pilot drill size to your slide style and cabinet wall thickness before mounting."
+      ],
+      "table": {
+        "headers": [
+          "Fastener Type",
+          "Thread OD / Length",
+          "Pilot Bore Size",
+          "Head Profile & Height",
+          "Best Slide & Material Fit"
+        ],
+        "rows": [
+          [
+            "#8 x 1/2\" Modified Truss",
+            "0.164\" (4.17mm) x 1/2\"",
+            "7/64\" (Hardwood) / 3/32\" (Ply)",
+            "Wide Wafer/Truss (~0.085\")",
+            "Side-mount rails on 1/2\"–5/8\" birch drawer boxes"
+          ],
+          [
+            "#8 x 5/8\" Pan-Head",
+            "0.164\" (4.17mm) x 5/8\"",
+            "7/64\" (Hardwood) / 1/8\" (Maple)",
+            "Pan Head (~0.115\")",
+            "Side-mount rails on 3/4\" plywood walls & boxes"
+          ],
+          [
+            "5mm x 13mm Euro System",
+            "6.3mm (0.248\") x 13mm",
+            "5.0mm (13/64\") exact bore",
+            "Flat Euro Pan (~0.087\" / 2.2mm)",
+            "Pre-bored 32mm frameless melamine & MDF panels"
+          ],
+          [
+            "#6 x 5/8\" Flat-Head",
+            "0.138\" (3.51mm) x 5/8\"",
+            "3/32\" self-centering Vix-Bit",
+            "82° Countersunk (0.00\" proud)",
+            "Blum TANDEM 563H/563F countersunk rail slots"
+          ],
+          [
+            "#8 x 3/4\"–1\" Pan-Head",
+            "0.164\" (4.17mm) x 3/4\"–1\"",
+            "7/64\" pilot through bracket",
+            "Pan Head (~0.115\")",
+            "Rear plastic/steel face-frame slide sockets"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "screw-length-math-and-undermounts",
+      "heading": "Length Math for 1/2\", 5/8\", and 3/4\" Boxes—Plus Undermount Exceptions",
+      "level": 2,
+      "paragraphs": [
+        "Most US shop-built drawers use 1/2-inch (12.7mm) Baltic birch, 5/8-inch (15.9mm) dovetail maple, or 3/4-inch (19mm) hardwood sides. On a 1/2-inch wall, a #8 x 5/8-inch screw pokes 1/8 inch out the inside face. Switching to #8 x 1/2-inch subtracts the 0.050-inch slide steel thickness for 0.450 inches of embedment—stopping roughly 1/16 inch short of breakthrough. Step up to #8 x 5/8-inch pan-heads on 3/4-inch cabinet walls carrying heavy pots-and-pans loads.",
+        "Concealed undermount slides like the Blum TANDEM 563H and 563F use different fasteners. Front orange locking devices attach beneath the drawer sub-front with #6 x 5/8-inch screws, while the cabinet rails accept either 5mm Euro screws in system bores or #6 x 5/8-inch 82-degree flat-head wood screws in countersunk slots so heads sit dead flush."
+      ]
+    },
+    {
+      "id": "pilot-holes-and-stripped-bore-repairs",
+      "heading": "Self-Centering Pilot Bits and Stripped Hole Repairs",
+      "level": 3,
+      "paragraphs": [
+        "Driving a screw off-center inside an oval adjustment slot drags the slide rail out of level. Use a 7/64-inch self-centering Vix-Bit to index cleanly off the slot bevel and set your cordless drill clutch low so heads snug down without crushing plywood plys.",
+        "If an older #8 screw has stripped out particleboard, never force a #10 screw whose taller head will jam the track. Instead, drill the blowout to 1/4 inch, glue in a fluted hardwood dowel flush, and re-pilot—or move to an adjacent unused bayonet hole along the rail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use #8 drywall screws to mount side-mount drawer slides?",
+      "answer": "No. Drywall screws have tall 82-degree bugle heads that sit 0.150\" to 0.180\" proud above flat slots, binding the ball-bearing cage, and their brittle steel snaps easily under side load."
+    },
+    {
+      "question": "What size pilot hole do I drill for #8 drawer slide screws vs. 5mm Euro screws?",
+      "answer": "Drill a 7/64\" pilot hole for #8 wood screws in hardwood or Baltic birch (3/32\" in softwood). For 5mm Euro screws (6.3mm thread OD), drill an exact 5mm or 13/64\" hole so the blunt body seats without splitting."
+    },
+    {
+      "question": "Why does my Phillips screwdriver slip out of European drawer slide screws?",
+      "answer": "Most Euro screws use Pozidriv #2 (PZ2) heads with extra secondary ribs rather than Phillips #2 (PH2). Use a dedicated PZ2 bit to prevent cam-out and metal shavings inside slide grease."
+    },
+    {
+      "question": "What screw length keeps #8 screws from poking through 1/2-inch drawer sides?",
+      "answer": "Use #8 x 1/2\" pan-head or modified truss-head screws on 1/2\" (12.7mm) drawer walls. Accounting for the ~0.050\" thick steel rail, the tip embeds 0.450\" deep, leaving ~1/16\" of clean margin inside."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "retrofit-cabinet-door-pull-out-trash"
+  ]
+}

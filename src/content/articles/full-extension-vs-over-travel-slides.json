@@ -1,0 +1,205 @@
+{
+  "id": 120,
+  "slug": "full-extension-vs-over-travel-slides",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "3/4-Extension vs Full-Extension vs Over-Travel",
+  "metaDescription": "See how much extra rear drawer access you gain (and whether countertop overhang makes over-travel slides worth the extra $12/pair).",
+  "primaryKeyword": "full extension vs 3/4 drawer slides",
+  "secondaryKeywords": [
+    "full extension vs 3/4 drawer slides",
+    "drawer slides and glides guide",
+    "Accuride 3832EC specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"full extension vs 3/4 drawer slides\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Accuride 3832EC"
+  ],
+  "specBadge": {
+    "holeCenter": "1/2\" (+1/32\" / -0\") Side Clearance",
+    "screwThread": "#8 x 1/2\" Pan Head / 5mm Euro",
+    "material": "Cold-Rolled Zinc-Plated Steel",
+    "overlayOrLoad": "100 lb Class (Full & Over-Travel)",
+    "bestFit": "21\"–24\" Base Cabinets & Vanities"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min read",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "On a standard 21-inch drawer box, 3/4-extension slides leave roughly 5-1/4 inches buried inside the cabinet, full-extension slides bring the rear interior wall flush with the box face, and over-travel slides push 1 to 1-1/2 inches farther—clearing a standard 1-1/2-inch countertop overhang so top utensil trays and hanging files stay completely reachable.",
+  "products": [
+    {
+      "name": "Accuride 3832EC Full-Extension Easy-Close Slide",
+      "badge": "Best Full-Extension",
+      "bestFor": "Standard kitchen base cabinets, vanities, and 21-inch drawer boxes",
+      "centerToCenter": "1/2\" (+1/32\" / -0\") clearance per side",
+      "material": "Cold-rolled steel with shielded Easy-Close damper",
+      "finish": "Zinc-plated steel",
+      "priceRange": "$28–$38 per pair (18\"–22\")",
+      "keySpecs": [
+        "100 lb load rating at 18\" length across 50,000–80,000 cycles",
+        "True 100% full travel (20\" travel on a 20\" slide; 22\" on a 22\" slide)",
+        "Built-in cam drawer adjust (~1/8\" vertical) and lever disconnect"
+      ],
+      "pros": [
+        "Shielded soft-close mechanism keeps sawdust and kitchen crumbs out of the damper",
+        "1-13/16\" (1.80\") slide height fits shallow 3-1/2\" top utility drawers cleanly"
+      ],
+      "cons": [
+        "Does not pull past the countertop overhang on top base-cabinet drawers",
+        "Requires strict 1/2\" (+1/32\") side clearance—binding occurs if squeezed tight"
+      ],
+      "analysis": "Accuride's 3832EC is the benchmark side-mount full-extension ball-bearing slide for residential kitchens and shop cabinetry. Rated at 100 lbs with a 1.80-inch height and lever disconnect, it brings a 20-inch or 22-inch drawer box flush to the cabinet face without sag. Its shielded Easy-Close module catches the drawer gently without needing external pistons. Note that the 14-inch 3832EC stops at ~12.19 inches of travel, while 16-inch through 28-inch lengths deliver true 1-to-1 extension. Deduct exactly 1 inch from the opening width (1/2 inch per side, +1/32 inch tolerance) so ball bearings never bind.",
+      "queryUS": "Accuride 3832EC full extension soft close drawer slide",
+      "queryES": "guia cajon Accuride 3832EC extraccion total"
+    },
+    {
+      "name": "Knape & Vogt 8455 1-Inch Over-Travel Slide",
+      "badge": "Best Over-Travel Upgrade",
+      "bestFor": "Top utensil drawers under stone overhangs and deep file cabinets",
+      "centerToCenter": "1/2\" (+1/32\" / -0\") clearance per side",
+      "material": "Zinc-plated steel, 3 ball bearings per inch",
+      "finish": "Zinc (Anochrome)",
+      "priceRange": "$38–$50 per pair (18\"–22\")",
+      "keySpecs": [
+        "1-inch over-travel past nominal slide length (23\" travel on a 22\" slide)",
+        "90 lb class medium-duty rating with push-in lever disconnect",
+        "1.79\" (approx. 1-13/16\") profile matches standard 8400 series footprints"
+      ],
+      "pros": [
+        "Clears typical 1\" to 1-1/2\" countertop bullnose overhangs for rear-row access",
+        "Uses the same 1/2\" side space as standard 100 lb ball-bearing slides"
+      ],
+      "cons": [
+        "Costs roughly $10–$14 more per pair than standard full-extension hardware",
+        "Base 8455 lacks soft-close (upgrade to 8455FM if damping is required)"
+      ],
+      "analysis": "When a 1-1/2-inch quartz bullnose overhangs a top silverware drawer, even a 100% full-extension slide leaves the back 1-1/2 inches shaded beneath the counter lip. The Knape & Vogt 8455 extends a full 1 inch past its closed length while keeping the identical 1/2-inch side-space requirement and 1.79-inch height of standard rails. To handle extra cantilever torque at full reach, KV packs three steel ball bearings per inch into a 90-pound-rated raceway. For soft-close damping on top of that extra inch, choose the KV 8455FM or Accuride 3834ESC, typically adding $12 per pair.",
+      "queryUS": "Knape Vogt 8455 over travel drawer slide 22 inch",
+      "queryES": "guia cajon Knape Vogt 8455 sobreextraccion"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-slide-travel-percentages-work-in-practice",
+      "heading": "How 3/4, Full, and Over-Travel Extension Compare in Inches",
+      "level": 2,
+      "paragraphs": [
+        "Three-quarter extension, full extension, and over-travel look subtle on a spec sheet until you measure from the inside back of a 21-inch drawer box to the cabinet face—or to the front edge of your countertop.",
+        "Epoxy roller slides and basic two-member rails open roughly 75% of their nominal length (~16-1/2 inches on a 22-inch box), trapping 5-1/2 inches inside the dark cabinet carcass. Three-member full-extension rails bring 100% of the box out flush to the cabinet face, while over-travel rails push 1 inch (KV 8455, Accuride 3834) or 1-1/2 inches (Accuride 4034) farther out into open air."
+      ],
+      "table": {
+        "headers": [
+          "Slide Class (22\" Box)",
+          "Nominal Travel",
+          "Dead Zone Inside Box",
+          "Exposure Under 1-1/2\" Overhang",
+          "Typical Pair Price"
+        ],
+        "rows": [
+          [
+            "3/4-Extension (Epoxy / 2-Member)",
+            "~16.5\" (75%)",
+            "5.5\" trapped inside box",
+            "7.0\" shaded under counter",
+            "$9–$16 / pair"
+          ],
+          [
+            "Full-Extension (Accuride 3832EC)",
+            "22.0\" (100%)",
+            "0\" (flush to face)",
+            "1.5\" shaded by overhang",
+            "$28–$38 / pair"
+          ],
+          [
+            "1\" Over-Travel (KV 8455 / Accuride 3834)",
+            "23.0\" (104.5%)",
+            "+1.0\" clear of face",
+            "0.5\" shaded at rear edge",
+            "$38–$50 / pair"
+          ],
+          [
+            "1-1/2\" Over-Travel (Accuride 4034)",
+            "23.5\" (107%)",
+            "+1.5\" clear of face",
+            "0\" shaded — clears overhang",
+            "$55–$75 / pair"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "countertop-overhang-and-clearance-math",
+      "heading": "Why Countertop Overhang Makes Over-Travel Worth $12 on Top Drawers",
+      "level": 2,
+      "paragraphs": [
+        "Most US countertops project 1 to 1-1/2 inches proud of the cabinet doors. Even with a 100% full-extension slide, the rear 1-1/2 inches of a top utensil drawer stays directly underneath that stone bullnose.",
+        "On deep lower pot drawers, you lift pans diagonally and never notice the overhang. On a shallow 4-inch silverware or knife drawer, spending an extra $10 to $14 per pair for 1-inch over-travel strictly on the top tier gives clear vertical reach to the back compartment row."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Before ordering over-travel slides for a narrow galley kitchen, check aisle clearance. A 22-inch over-travel drawer extends 23-1/2 inches plus the 3/4-inch drawer front—in a 36-inch aisle, opposing drawers will collide."
+      }
+    },
+    {
+      "id": "undermount-vs-side-mount-extension-tradeoffs",
+      "heading": "Side-Mount Clearance vs Undermount Concealed Rails",
+      "level": 3,
+      "paragraphs": [
+        "Side-mount rails like the Accuride 3832EC and KV 8455 need an exact 1/2-inch (+1/32\" / -0\") gap per side (box width equals opening minus 1 inch). Undermount runners like Blum TANDEM 563H (5/8\" box sides) and 563F (3/4\" box sides) hide beneath the drawer, need 3/16\" to 1/4\" side clearance, and stop at standard full extension.",
+        "When true over-travel is essential—such as lateral file drawers or top cutlery trays—stick with 100 to 150 lb side-mount ball-bearing slides and leave at least 1/4 inch of dead space behind the closed rail."
+      ],
+      "bullets": [
+        "3/4-Extension: Budget rentals or light 50–75 lb trays where rear reach is secondary.",
+        "Full-Extension: 90% of kitchen drawers, vanities, and pantry roll-outs.",
+        "Over-Travel: Top utensil tiers under 1-1/2\" overhangs and hanging-file drawers."
+      ]
+    },
+    {
+      "id": "cabinet-mounting-checklist-before-drilling",
+      "heading": "Four Checks Before Swapping 3/4 Slides for Over-Travel Rails",
+      "level": 2,
+      "paragraphs": [
+        "Upgrading from 3/4-extension epoxy roller slides to full-extension or over-travel ball-bearing rails usually keeps your existing drawer boxes because both use 1/2-inch side clearance. Verify these four dimensions before ordering:"
+      ],
+      "bullets": [
+        "Confirm 1/2\" per side (+1/32\" tolerance) at both the front frame and rear cabinet wall.",
+        "Check drawer side height: 1.80\" tall rails need at least 2-1/4\" drawer sides for clean screw hold.",
+        "Use rear face-frame brackets or side blocking—never cantilever an over-travel slide from the front stile alone.",
+        "Ensure interior cabinet depth exceeds slide length by 1/4\" (22-1/4\" clear depth for a 22\" rail)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do over-travel slides sag more than standard full-extension slides?",
+      "answer": "Quality 100 lb class rails like the Accuride 3834 and KV 8455 pack extra ball bearings per inch to offset cantilever load, keeping sag minimal on boxes up to 24 inches wide."
+    },
+    {
+      "question": "Can I swap 3/4 epoxy slides for Accuride 3832EC without rebuilding drawer boxes?",
+      "answer": "Usually yes. Both epoxy roller slides and 100 lb side-mount ball-bearing slides take 1/2 inch of clearance per side (1 inch total deduction), though you will drill new pilot holes and add rear brackets on face-frame boxes."
+    },
+    {
+      "question": "Are undermount drawer slides available with over-travel?",
+      "answer": "Almost all residential concealed undermounts—including Blum TANDEM 563H and 563F—max out at 100% full extension. Choose side-mount ball-bearing rails when you need 1\" to 1-1/2\" over-travel."
+    },
+    {
+      "question": "What slide length fits a standard 24-inch deep base cabinet?",
+      "answer": "Subtracting the back panel and face frame leaves roughly 22-1/2\" to 23-1/4\" inside, which pairs with a 21-inch drawer box and 22-inch side-mount slides."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "undermount-vs-side-mount-drawer-slides"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 144,
+  "slug": "drill-glass-mirrored-cabinet-fronts",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "Drilling Mirrored or Glass Cabinet Fronts Safely",
+  "metaDescription": "Mount knobs through glass-overlay or mirrored vanity doors using diamond core bits, water cooling, and cushioned silicone bushings.",
+  "primaryKeyword": "drill glass cabinet door hardware",
+  "secondaryKeywords": [
+    "drill glass cabinet door hardware",
+    "drilling jigs and tools guide",
+    "Diamond Core Glass Drill Bit specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"drill glass cabinet door hardware\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Diamond Core Glass Drill Bit"
+  ],
+  "specBadge": {
+    "holeCenter": "Single Bore or 3-3/4\" (96mm) / 5-1/16\" (128mm) CC",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "Annealed Glass, Silvered Mirror & MDF Overlay",
+    "overlayOrLoad": "1/4\" (6.35mm) to 5/16\" (7.94mm) Oversized Bore",
+    "bestFit": "Mirrored Vanities, Curio Doors & Back-Painted Glass Fronts"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "8 min read",
+  "wordCount": 1742,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To drill glass cabinet door hardware without shattering or chipping the face, first confirm the glass is annealed rather than tempered. Drill a 1/4-inch (6.35mm) or 5/16-inch (7.94mm) hole using a hollow diamond core bit at 400–600 RPM under continuous water cooling, then isolate the #8-32 UNC or M4 screw inside a silicone bushing.",
+  "products": [
+    {
+      "name": "DRILAX Diamond Core Glass Drill Bit Set (10-Piece, 3/16\"–1/2\")",
+      "badge": "Best Overall Kit",
+      "bestFor": "Oversizing hardware bores (1/4\" and 5/16\") in annealed glass and mirrored vanity fronts",
+      "centerToCenter": "Single hole or multi-post layout via template",
+      "material": "Nickel-plated steel body with electroplated diamond grit rim",
+      "finish": "Electroplated Industrial Diamond",
+      "priceRange": "$12–$18",
+      "keySpecs": [
+        "Includes 3/16\" (4.76mm), 1/4\" (6.35mm), 5/16\" (7.94mm), 3/8\" (9.53mm), and 1/2\" (12.7mm) hollow core bits",
+        "Zero center pilot bit prevents point-loading stress risers on brittle glass",
+        "Standard round shank fits 3/8\" and 1/2\" cordless drill chucks"
+      ],
+      "pros": [
+        "Covers both thin-wall nylon bushings (1/4\") and thick silicone grommets (5/16\")",
+        "Low cost per bit makes replacing dull diamond rims painless across big vanity runs"
+      ],
+      "cons": [
+        "Requires a plumber's putty water dam or suction guide because hollow core bits lack a pilot tip"
+      ],
+      "analysis": "Electroplated hollow core bits outperform carbide spear-point bits on cabinet glass because they grind a smooth circular kerf rather than wedging outward against the bore wall. The Drilax multi-diameter kit earns its spot in a finish carpenter's pouch because glass hardware rarely uses standard wood-door 3/16-inch holes. You need a 1/4-inch bore when running a #8-32 UNC (0.164-inch) or M4 x 0.7 (4.0mm) machine screw inside a thin nylon shoulder washer, and a 5/16-inch bore when stepping up to a compressible silicone grommet for heavier brass knobs. Keeping the 400 to 600 RPM feed wet with cool water prevents thermal shock on back-painted glass and keeps the silvering intact on bathroom mirrors.",
+      "queryUS": "DRILAX Diamond Core Glass Drill Bit Set 1/4 5/16",
+      "queryES": "broca diamante vidrio 6mm 8mm mueble"
+    },
+    {
+      "name": "DEWALT DW5570 3/16-Inch Diamond Tipped Drill Bit",
+      "badge": "Best Single Pro Bit",
+      "bestFor": "Tight-clearance 3/16\" (4.76mm) bores for thin heat-shrink sleeves on #8-32 or M4 screws",
+      "centerToCenter": "Single Bore",
+      "material": "Hardened steel core with diamond-welded edge",
+      "finish": "Gold / Diamond Grit",
+      "priceRange": "$11–$16",
+      "keySpecs": [
+        "3/16\" (0.1875\" / 4.76mm) cutting diameter with 1-3/8\" max drilling depth",
+        "Reverse-spiral flute pulls water down to the cutting rim",
+        "Integrated core-ejection slot clears glass plugs between holes"
+      ],
+      "pros": [
+        "Built-in core slot eliminates prying tiny glass discs out of the barrel with a brad nail",
+        "1-3/8\" drilling depth clears a 3/16\" mirror bonded to a 3/4\" door frame in one setup"
+      ],
+      "cons": [
+        "Too narrow for thick molded silicone grommets; pair with thin PTFE tubing or shrink sleeve"
+      ],
+      "analysis": "When a knob base is narrow—such as a 3/4-inch diameter round brass knob or a slim T-pull—drilling a wide 5/16-inch hole risks leaving the edge of the silicone grommet peeking out behind the hardware footprint. The DEWALT DW5570 solves that tight-footprint dilemma with an exact 3/16-inch (4.76mm) bore and a 1-3/8-inch barrel depth, deep enough to cut through an overlaid mirror and continue cleanly into the backing plywood or MDF core. Its reverse-spiral water channel and side ejection slot speed up production when drilling a bank of eight or ten mirrored medicine-cabinet doors, though you still must isolate the bare #8-32 threads with a thin-wall nylon sleeve.",
+      "queryUS": "DEWALT DW5570 3/16 diamond drill bit",
+      "queryES": "DEWALT broca diamante 5mm vidrio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tempered-vs-annealed-verification",
+      "heading": "Tempered vs. Annealed Glass: The Non-Negotiable Pre-Drill Check",
+      "level": 2,
+      "paragraphs": [
+        "Before touching a bit to any glazed or mirrored cabinet door, verify that the panel is standard annealed float glass (or conventional plate mirror) rather than tempered safety glass. Tempered panels carry locked-in surface compression balanced against intense internal tension. The instant a diamond core bit pierces that outer compression skin, the stored energy releases across the entire pane, exploding the door into thousands of pebble-sized cubes.",
+        "Inspect every corner of the glass under raking flashlight illumination for a small acid-etched or ceramic-frit safety stamp citing ANSI Z97.1 or CPSC 16 CFR 1201. On frameless or overlay doors where a bevel hides markings, view the panel outdoors or against a backlit LCD screen through polarized sunglasses; tempered glass exhibits faint wavy quench shadows or checkerboard strain bands that never appear in annealed glass. If you confirm tempered glass, stop immediately—a glass fabricator must bore hardware holes prior to kiln tempering, or you must switch to a frame-mounted edge pull clamped strictly to the perimeter stile."
+      ],
+      "callout": {
+        "label": "Shop Rule",
+        "text": "Never attempt to drill tempered curio shelves, shower-grade mirrored doors, or factory-tempered full-glass pantry inserts. Edge-mounted tab pulls or UV-bonded glass standoffs are the only field-safe alternatives."
+      }
+    },
+    {
+      "id": "bore-sizing-bushings-screw-math",
+      "heading": "Oversized Bore Math, Silicone Bushings, and Screw Length",
+      "level": 2,
+      "paragraphs": [
+        "Wood cabinet doors forgive a snug 3/16-inch (4.76mm) hole because maple and MDF flex microscopically around #8-32 UNC (0.164-inch major OD) or M4 x 0.7 (4.0mm OD) machine screws. Glass has zero ductility. Direct steel-to-glass contact creates a point load that fractures the bore rim the moment seasonal humidity shifts a backing frame or someone overtightens a knob.",
+        "To eliminate hard contact, drill an oversized hole—typically 1/4-inch (6.35mm) for rigid nylon shoulder washers or 5/16-inch (7.94mm) for thick compressible silicone grommets—and sandwich both sides of the glass with soft 1/16-inch rubber or silicone flat washers. When calculating screw length, measure the full assembly thickness including the mirror, adhesive mastic, wood substrate, and compressed rear washer, then add 3/8-inch (9.5mm) for knob thread engagement. A 1/8-inch mirror laminated onto a 3/4-inch MDF slab measures 7/8-inch overall, which pushes a standard 1-inch box screw to its bottom limit; stepping up to a 1-1/4-inch (32mm) #8-32 truss-head screw guarantees five full engaged threads without stripping shallow zinc-alloy knob bosses."
+      ],
+      "table": {
+        "headers": [
+          "Door Build-Up",
+          "Recommended Bit Size",
+          "Isolation Hardware",
+          "Target Screw Length (#8-32 / M4)"
+        ],
+        "rows": [
+          [
+            "1/4\" (6mm) Bare Annealed Glass",
+            "1/4\" (6.35mm) or 5/16\" (7.94mm)",
+            "Silicone grommet + 2 cushion washers",
+            "5/8\" (16mm) cut-off machine screw"
+          ],
+          [
+            "1/8\" (3mm) Mirror on 3/4\" MDF Overlay",
+            "1/4\" (6.35mm) through mirror, 3/16\" through MDF",
+            "Nylon shoulder bushing + front rubber washer",
+            "1-1/4\" (32mm) truss-head screw"
+          ],
+          [
+            "3/16\" (4.8mm) Back-Painted Glass on 3/4\" Plywood",
+            "5/16\" (7.94mm) through glass, 3/16\" through ply",
+            "Silicone sleeve + wide fender washer on back",
+            "1-1/4\" (32mm) to 1-3/8\" (35mm)"
+          ],
+          [
+            "Mirrored Slab on 3/4\" Drawer Box (1-1/2\" total)",
+            "1/4\" (6.35mm) through mirror, 3/16\" through fronts",
+            "Front cushion washer + nylon bore sleeve",
+            "1-3/4\" (45mm) drawer-front screw"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wet-diamond-core-drilling-protocol",
+      "heading": "Step-by-Step Wet Core Drilling Without Blowout",
+      "level": 2,
+      "paragraphs": [
+        "Remove the door from its 35mm European cup hinges or face-frame plates and lay it flat on a dead-level torsion box or solid bench padded with a sheet of rigid 1/2-inch foam board or clean MDF. Any unsupported hollow beneath the drill zone lets the glass flex downward under bit pressure and snap radially right before breakthrough.",
+        "Follow this sequence to keep the diamond grit cool, prevent surface skate, and stop backside clamshell chipping:"
+      ],
+      "bullets": [
+        "Tape and back-support the exit side: Apply two overlapping strips of blue painter's tape over the drill mark on the glass face, then clamp a flat scrap of 3/4-inch plywood tightly behind unbacked bare glass so the core bit exits directly into wood fibers instead of breaking out into open air.",
+        "Build a plumber's putty water dam: Roll a 1/4-inch rope of non-staining plumber's putty into a 2-inch ring centered on your layout mark, press it firmly to the taped glass, and fill the well with cool tap water to submerge the cutting rim.",
+        "Score the kerf at 45 degrees first: Because hollow diamond core bits have no center pilot point, set the drill to Gear 1 (400–600 RPM, hammer mode strictly off), tilt the bit at 45 degrees on the upper edge of your mark, and grind a shallow crescent groove 1/32-inch deep before slowly pivoting vertical.",
+        "Use feather-light, interrupted pressure: Let the diamond grit abrade the silica with roughly 2 to 3 pounds of downward force—barely more than the weight of a 12V drill—lifting the bit every 5 seconds so fresh water flushes glass slurry out of the kerf.",
+        "Seal exposed mirror silvering immediately: Once the glass plug pops free, dry the bore completely and dab clear nail polish or neutral-cure silicone sealant around the raw cut mirror edge before inserting your bushing so bathroom steam never triggers black edge corrosion."
+      ]
+    },
+    {
+      "id": "multi-post-pulls-vs-knobs",
+      "heading": "Single-Post Knobs vs. Two-Post Pulls on Glass Doors",
+      "level": 2,
+      "paragraphs": [
+        "Whenever a client wants hardware directly through an inset glass pane or full-mirror overlay, steer the layout toward single-post knobs or two-piece T-pulls backed by anti-rotation pins only when the substrate is solid wood behind the mirror. Installing a two-post bar pull at 3-3/4-inch (96mm) or 5-1/16-inch (128mm) center-to-center through bare 1/4-inch glass introduces dual-bore alignment stress: if your drill drifts by even 1/32-inch (0.8mm) between the upper and lower holes, tightening the pull binds both posts laterally against the glass wall and can crack the pane days later.",
+        "If two-post pulls are mandatory on a 1/4-inch glazed door, clamp a hardened steel drill bushing block with suction cups—or step-drill the glass holes to a full 5/16-inch (7.94mm) diameter with soft silicone grommets—so each #8-32 post floats inside a 1/16-inch radial cushion. On wood-backed mirrored vanity doors, drill the 1/4-inch clearance bore strictly through the 1/8-inch mirror first, switch to a sharp 3/16-inch brad-point wood bit to finish the MDF or maple frame, and snug the hardware strictly by hand with a #2 Phillips screwdriver rather than an impact driver."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use a standard carbide spear-point glass bit instead of a diamond core bit?",
+      "answer": "Carbide spear-point bits work for occasional 1/8-inch pilot holes in thin picture glass, but they create high wedging pressure at the bore perimeter and frequently chip the exit side of 1/4-inch cabinet glass or flake mirror silvering. A hollow diamond core bit grinds a clean plug out of the panel with far lower radial stress."
+    },
+    {
+      "question": "How tight should I torque a knob screw on a mirrored cabinet front?",
+      "answer": "Tighten the #8-32 or M4 screw with a hand screwdriver only until the silicone cushion washers compress slightly and the knob stops rotating—roughly 8 to 12 inch-pounds. Never use a cordless drill clutch or impact driver, and apply one drop of removable blue Loctite 242 to the threads so the knob never backs loose."
+    },
+    {
+      "question": "What happens if my knob base covers less than the 5/16-inch silicone grommet?",
+      "answer": "Step down to a 1/4-inch (6.35mm) diamond core bit and use a thin-wall nylon shoulder washer paired with a clear 1/2-inch polycarbonate or silicone backer washer trimmed flush to the knob foot. Alternatively, choose a knob with a built-in rosette base measuring at least 5/8-inch (16mm) across."
+    },
+    {
+      "question": "Why does black discoloration creep around drilled mirror holes months after installation?",
+      "answer": "Drilling breaks the protective copper and backing paint layer behind the silver mirror coating, allowing bathroom humidity and ammonia glass cleaners to wick into the raw edge. Painting the interior rim of the glass hole with neutral-cure clear silicone or clear lacquer before sliding in the bushing seals the silvering permanently."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "best-drawer-slide-mounting-jigs"
+  ]
+}

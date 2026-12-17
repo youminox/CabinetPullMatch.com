@@ -1,0 +1,223 @@
+{
+  "id": 236,
+  "slug": "bar-pull-overhang-ears-pocket-snag",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Why T-Bar Pull Overhang Snags Pockets & Aprons",
+  "metaDescription": "Compare open-ended Euro bar pulls vs closed-foot arch and square pulls in narrow galley kitchens—and how to measure overhang 'ears'.",
+  "primaryKeyword": "bar pull overhang pocket snag",
+  "secondaryKeywords": [
+    "bar pull overhang pocket snag",
+    "pulls and hole centers guide",
+    "Amerock Stature Closed-Foot Pull specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"bar pull overhang pocket snag\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock Stature Closed-Foot Pull"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2mm) to 12-5/8\" (320mm) CC",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "Solid Zinc Alloy vs Tubular Stainless Steel",
+    "overlayOrLoad": "1-1/4\" to 1-3/8\" Projection (32–35mm)",
+    "bestFit": "Galley aisles under 42\" & high-traffic prep zones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min read",
+  "wordCount": 1491,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Open-ended Euro T-bar pulls cantilever 1-1/8\" to 1-9/16\" past each mounting post, creating exposed hooks 1-1/4\" to 1-3/8\" off the cabinet face that catch pockets, belt loops, and apron strings. Switching to a closed-foot pull keeps end projection flush to the bore—typically just 3/8\"—while reusing your existing #8-32 or M4 hole centers.",
+  "products": [
+    {
+      "name": "Amerock Stature Closed-Foot Pull",
+      "badge": "Best Snag-Free Retrofit",
+      "bestFor": "Narrow galley kitchens, trash pullouts, and sink base doors",
+      "centerToCenter": "3\" (76mm), 3-3/4\" (96mm), 5-1/16\" (128mm), 6-5/16\" (160mm), 7-9/16\" (192mm), 8-13/16\" (224mm), 10-1/16\" (256mm)",
+      "material": "Die-Cast Zinc",
+      "finish": "Satin Nickel, Matte Black, Golden Champagne, Oil-Rubbed Bronze",
+      "priceRange": "$7–$18",
+      "keySpecs": [
+        "1-3/8\" (35mm) overall projection with 9/16\" (14mm) bar width",
+        "Closed stepped feet limit end overhang to 3/8\" (9.5mm) per side",
+        "Includes #8-32 x 1\" truss-head screws for 3/4\" cabinet doors"
+      ],
+      "pros": [
+        "Zero open cantilever behind the pull tips prevents pocket and apron snags",
+        "Exact metric CC spacing swaps straight onto existing Euro T-bar holes"
+      ],
+      "cons": [
+        "1-1/2\" to 1-3/4\" screws must be sourced separately for double-front drawer boxes"
+      ],
+      "analysis": "On a 6-5/16\" (160mm) center-to-center Amerock Stature pull, the overall length measures 7-1/16\" (179mm)—leaving only 9.5mm (3/8\") of solid stepped foot past each screw centerline rather than an open 30mm T-bar ear. Because the tapered rectangular posts return straight down to the rail or drawer face, hip pockets, apron ties, and purse straps deflect smoothly off the chamfered corner instead of threading behind the bar. At 9/16\" wide, the foot footprint also covers the shallow compression ring left behind by standard 1/2\" tubular stainless standoffs.",
+      "queryUS": "Amerock Stature cabinet pull closed foot",
+      "queryES": "Amerock Stature tirador mueble cocina"
+    },
+    {
+      "name": "Amerock Blackrock Closed-Foot Arch Pull",
+      "badge": "Best Modern Square-Edge Alternative",
+      "bestFor": "Flat-panel slab doors and transitional Shaker kitchens",
+      "centerToCenter": "3-3/4\" (96mm), 5-1/16\" (128mm), 6-5/16\" (160mm), 10-1/16\" (256mm)",
+      "material": "Solid Zinc Core",
+      "finish": "Matte Black, Satin Nickel, Golden Champagne (BBZ)",
+      "priceRange": "$6–$16",
+      "keySpecs": [
+        "Geometric arch profile with flush end-mounted legs",
+        "1-1/4\" to 1-3/8\" projection for full knuckle clearance",
+        "Compatible with standard 5mm or 3/16\" through-holes"
+      ],
+      "pros": [
+        "Clean architectural silhouette without protruding bar ends",
+        "Heavy zinc casting resists bending under loaded pot-and-pan drawers"
+      ],
+      "cons": [
+        "Crisp 90-degree inner corners require slight alignment precision with a jig"
+      ],
+      "analysis": "Finish carpenters frequently specify the Blackrock collection when homeowners want crisp modern geometry without living with Euro T-bar ears. Each leg drops straight to the cabinet face at the outer perimeter of the handle, eliminating the cantilevered pocket trap altogether while preserving generous finger clearance for heavy full-extension drawers.",
+      "queryUS": "Amerock Blackrock cabinet pull",
+      "queryES": "Amerock Blackrock tirador cocina"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy-of-t-bar-overhang",
+      "heading": "The Anatomy of an Overhang 'Ear' on Euro T-Bar Pulls",
+      "level": 2,
+      "paragraphs": [
+        "Standard Euro T-bar pulls—especially 1/2\" (12mm) hollow or solid stainless steel bars—do not anchor at their outer tips. Instead, the manufacturer welds or threads two cylindrical standoffs inboard along the shaft. Everything protruding past the standoff centerline is an unsupported cantilever that finish carpenters call an overhang 'ear'.",
+        "To measure single-side overhang before ordering hardware, subtract the center-to-center (CC) hole spacing from the overall length (OAL) and divide by two: Single-Side Ear = (OAL - CC) / 2. On a typical 5-1/16\" (128mm) CC Euro bar pull with a 7-3/8\" (187mm) overall length, each side extends 1-3/16\" (29.5mm) past its post. Because the bar stands 1-1/4\" to 1-3/8\" (32–35mm) proud of the drawer front, those two open ears function like blunt coat hooks positioned right at hip height (30\" to 34\" off the finished floor)."
+      ],
+      "bullets": [
+        "Hip pockets and carpenter-pant hammer loops ride along the 36\" countertop overhang and hook directly behind vertical door ears on sink bases and trash pullouts.",
+        "Chef apron strings and cardigan hems snag when pivoting between a range and an island in narrow 36\" to 42\" galley work aisles.",
+        "Top-drawer horizontal ears near 90-degree blind corners can collide with adjacent perpendicular drawers if stiles or filler strips are narrower than 1-1/2\"."
+      ]
+    },
+    {
+      "id": "euro-t-bar-vs-closed-foot-table",
+      "heading": "Overhang & Clearance Comparison: Euro T-Bar vs. Closed-Foot Pulls",
+      "level": 2,
+      "paragraphs": [
+        "Comparing overall length against center-to-center bore spacing reveals why two pulls with identical screw holes behave completely differently in daily kitchen traffic. The table below maps the most common US metric hole centers across open-ended T-bars and closed-foot designs."
+      ],
+      "table": {
+        "headers": [
+          "Hole Center (CC)",
+          "Typical Euro T-Bar OAL",
+          "T-Bar Ear (Per Side)",
+          "Closed-Foot OAL (e.g., Stature)",
+          "Closed-Foot End Flare",
+          "Snag Risk in 40\" Aisle"
+        ],
+        "rows": [
+          [
+            "3-3/4\" (96mm)",
+            "6\" (152mm)",
+            "1-1/8\" (28mm) open hook",
+            "4-7/16\" (113mm)",
+            "11/32\" (8.5mm) solid",
+            "High on T-Bar / Negligible on Closed"
+          ],
+          [
+            "5-1/16\" (128mm)",
+            "7-3/8\" (187mm)",
+            "1-3/16\" (29.5mm) open hook",
+            "5-13/16\" (148mm)",
+            "3/8\" (10mm) solid",
+            "High on T-Bar / Negligible on Closed"
+          ],
+          [
+            "6-5/16\" (160mm)",
+            "8-3/4\" (222mm)",
+            "1-7/32\" (31mm) open hook",
+            "7-1/16\" (179mm)",
+            "3/8\" (9.5mm) solid",
+            "Very High on T-Bar / Negligible on Closed"
+          ],
+          [
+            "7-9/16\" (192mm)",
+            "10\" (254mm)",
+            "1-7/32\" (31mm) open hook",
+            "8-3/8\" (213mm)",
+            "13/32\" (10.5mm) solid",
+            "Severe on T-Bar / Low on Closed"
+          ],
+          [
+            "10-1/16\" (256mm)",
+            "12-1/2\" (318mm)",
+            "1-7/32\" (31mm) open hook",
+            "10-7/8\" (276mm)",
+            "13/32\" (10mm) solid",
+            "Severe on T-Bar / Low on Closed"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stile-clearance-and-hinge-math",
+      "heading": "Checking Door Stiles, Overlay & 35mm Hinge Cup Clearance",
+      "level": 2,
+      "paragraphs": [
+        "Swapping from an open T-bar to a closed-foot pull changes your visual footprint even though the drill holes stay put. On 3/4\" thick Shaker doors with 2-1/4\" stiles, center the pull vertically on the stile—typically 1-1/8\" from the outer edge—or align the lower screw 1-1/2\" to 2\" up from the bottom rail.",
+        "Before drilling fresh doors, confirm you will not intersect the concealed Euro hinge boring on the opposite stile or interfere with adjacent drawers on 1/2\" vs. 1-1/4\" overlay frames. Standard 35mm hinge cups sit at a 3mm to 6mm K-tab setback and 12–13mm bore depth on the hinge side, while pulls mount on the strike side; however, narrow 12\" pantry pullouts and lazy-Susan bi-fold doors demand careful clearance checks so a closed-foot pull's 1-3/8\" projection does not bind against an adjacent appliance panel."
+      ],
+      "callout": {
+        "label": "Shop Floor Rule",
+        "text": "Watch the 3-3/4\" (96mm) vs. 4\" (101.6mm) trap when replacing builder-grade hardware. Many older US T-bars were drilled at exactly 4\" imperial centers, whereas modern closed-foot lines run 96mm (3-3/4\"). That 5.6mm (7/32\") mismatch will not thread without elongated slotted backplates or wood-filler patching and re-boring."
+      }
+    },
+    {
+      "id": "drawer-proportion-and-screw-math",
+      "heading": "Applying the 1/3 Drawer Rule & Fastener Length Math",
+      "level": 2,
+      "paragraphs": [
+        "When you drop from a 10\" overall T-bar to an 8-3/8\" closed-foot pull on the same 7-9/16\" (192mm) holes, the drawer front immediately looks cleaner and better proportioned. Aim to keep total pull length close to one-third of the drawer width: a 24\" bank drawer pairs naturally with a 6-5/16\" (160mm) or 7-9/16\" (192mm) closed-foot handle, while a 30\" to 36\" pot drawer handles an 8-13/16\" (224mm) or 10-1/16\" (256mm) span without visual overhang.",
+        "Always check fastener length before tossing out your old T-bar screws. Most Euro T-bars use metric M4 x 0.7 machine screws, whereas US brands like Amerock ship #8-32 UNC truss-head screws. Do not force a #8-32 screw into an M4 tapped post or vice versa—thread pitch mismatch strips soft zinc threads within two turns. For standard 3/4\" slab or Shaker doors, use 1\" screws; for double-front drawers (3/4\" false front screwed onto a 5/8\" or 3/4\" drawer box), step up to 1-1/2\" or 1-3/4\" #8-32 breakaway machine screws so at least 5/16\" of full thread engages the pull post."
+      ]
+    },
+    {
+      "id": "retrofit-checklist-without-redrilling",
+      "heading": "5-Minute Retrofit Checklist to Eliminate Snags Without Re-Drilling",
+      "level": 2,
+      "paragraphs": [
+        "If your existing Euro T-bars are already catching apron pockets and belt loops, you rarely need new cabinet doors to solve the problem. Measure your exact screw-to-screw distance with a steel rule (never eyeball overall bar length), verify thread diameter, and confirm base footprint coverage."
+      ],
+      "bullets": [
+        "Measure center-to-center directly between the screw heads on the inside of the door—confirm 76.2mm (3\"), 96mm (3-3/4\"), 128mm (5-1/16\"), 160mm (6-5/16\"), or 192mm (7-9/16\").",
+        "Check standoff marks on painted maple or thermofoil: choose a closed-foot pull with at least a 1/2\" to 9/16\" foot width to conceal slight finish compression rings left by 12mm T-bar washers.",
+        "Verify side-mount vs. undermount drawer clearance if swapping fasteners: on Blum TANDEM 563H (5/8\" max box side) or 563F (3/4\" max) setups, keep low-profile truss screw heads flush inside the drawer box front so they never snag pullout dividers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I saw off the overhanging ears on my existing Euro T-bar pulls?",
+      "answer": "Usually not without ruining the finish and exposing sharp raw metal. Most affordable Euro T-bars are hollow stainless tubes with pressed end caps; cutting the ends opens the hollow tube and strips the brushed grain. Swapping to closed-foot pulls on the same CC spacing is cleaner and faster."
+    },
+    {
+      "question": "Do closed-foot pulls have less finger clearance than Euro T-bars?",
+      "answer": "No—many closed-foot pulls match or beat standard T-bar clearance. A standard 12mm T-bar projects 1-1/4\" (32mm) overall with roughly 7/8\" of usable finger gap, whereas an Amerock Stature closed-foot pull projects 1-3/8\" (35mm) overall, leaving comfortable knuckle clearance even with gloved hands."
+    },
+    {
+      "question": "Why are Euro T-bar pulls especially bad near dishwashers and trash pullouts?",
+      "answer": "High-frequency pivot zones force you to stand close to the cabinet face while loading dishes or scraping prep boards. Vertical T-bars on sink base doors sit right at pocket level, while horizontal T-bars on top trash drawers snag belt loops and apron ties whenever you step laterally along the counter."
+    },
+    {
+      "question": "Will M4 screws from my old T-bars fit Amerock or Franklin Brass closed-foot pulls?",
+      "answer": "No. Imported Euro stainless T-bars almost always tap M4 x 0.7 metric threads, while Amerock, Hickory Hardware, and Franklin Brass cast #8-32 UNC imperial threads. Always install the #8-32 screws supplied with your new closed-foot pulls to prevent cross-threading."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "best-solid-brass-cabinet-pulls"
+  ]
+}

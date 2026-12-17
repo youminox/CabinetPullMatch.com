@@ -1,0 +1,208 @@
+{
+  "id": 94,
+  "slug": "ikea-sektion-pax-hardware-specs",
+  "type": "informational",
+  "cluster": "knobs-finishes-and-styles",
+  "title": "IKEA SEKTION & PAX Hardware & M4 Screw Guide",
+  "metaDescription": "Navigate IKEA's 5/8\"–3/4\" particleboard doors, 5mm pre-drilled holes, metric M4 screw lengths, and aftermarket 128mm/160mm pull upgrades.",
+  "primaryKeyword": "ikea sektion cabinet hardware guide",
+  "secondaryKeywords": [
+    "ikea sektion cabinet hardware guide",
+    "knobs finishes and styles guide",
+    "Asidrama 128mm Pulls specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"ikea sektion cabinet hardware guide\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Asidrama 128mm Pulls",
+    "M4 Screw Kit"
+  ],
+  "specBadge": {
+    "holeCenter": "128mm (5-1/16\") / 160mm (6-5/16\") / 224mm (8-13/16\")",
+    "screwThread": "M4 x 0.7mm Metric (Not #8-32 UNC)",
+    "material": "16mm (5/8\")–19mm (3/4\") Particleboard / MDF Doors",
+    "overlayOrLoad": "35mm Cup Bore (12–13mm Depth) / 5mm System 32 Holes",
+    "bestFit": "IKEA SEKTION Kitchens & PAX Wardrobes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min read",
+  "wordCount": 1755,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "IKEA SEKTION kitchen fronts and PAX wardrobe doors measure either 16mm (5/8\") or 19mm (3/4\") thick and rely on M4 x 0.7mm metric machine screws through 5mm clearance holes. Standard doors take 22mm to 25mm M4 screws, while double-front MAXIMERA drawers require 40mm to 45mm M4 screws and true metric 128mm (5-1/16\") or 160mm (6-5/16\") pulls.",
+  "products": [
+    {
+      "name": "Asidrama 128mm (5-1/16\") Zinc Alloy Cabinet Pulls (10-Pack)",
+      "badge": "Best Metric Drop-In Fit",
+      "bestFor": "IKEA SEKTION 15\"–24\" doors, MAXIMERA drawers, and PAX 19-1/2\" doors",
+      "centerToCenter": "128mm (5-1/16\")",
+      "material": "Solid Zinc Alloy",
+      "finish": "Champagne Bronze / Matte Black / Brushed Brass",
+      "priceRange": "$22–$32",
+      "keySpecs": [
+        "True 128mm (5-1/16\") metric center-to-center spacing",
+        "M4 x 0.7mm tapped pull posts",
+        "Includes both 25mm (1\") and 45mm (1-3/4\") M4 breakaway screws",
+        "1-1/4\" (32mm) projection clears raised shaker rails comfortably"
+      ],
+      "pros": [
+        "True 128mm spacing prevents the 1mm bind caused by US 5\" (127mm) pulls",
+        "Bundled 45mm M4 breakaway screws span double-front MAXIMERA inner drawers"
+      ],
+      "cons": [
+        "25mm fixed screws can bottom out on 16mm (5/8\") VEDDINGE doors without a #8 nylon washer"
+      ],
+      "analysis": "Most big-box US pulls ship with #8-32 UNC screws and 5-inch (127mm) centers that fight IKEA's European System 32 cabinetry. Asidrama's 128mm pulls tap their bosses to metric M4 x 0.7mm and maintain an exact 5-1/16-inch (128mm) bore pitch, which matches IKEA's own FIXA drill template and eliminates cross-threading or post racking. Every individually bagged handle arrives with both standard 1-inch (25mm) M4 screws for 3/4-inch AXSTAD or FORSAND doors and 1-3/4-inch (45mm) notched breakaway M4 screws that shear cleanly with wire strippers for 16mm slabs or stacked drawer fronts.",
+      "queryUS": "Asidrama 128mm cabinet pulls M4 screws",
+      "queryES": "Asidrama tiradores cocina 128mm tornillos M4"
+    },
+    {
+      "name": "M4 x 0.7mm Breakaway & Fixed Cabinet Screw Assortment Kit",
+      "badge": "Essential Hardware Backup",
+      "bestFor": "Mixing 16mm slab doors, 19mm shaker doors, and 35mm–38mm double drawer fronts",
+      "centerToCenter": "Universal M4 x 0.7mm Metric Thread",
+      "material": "304 Stainless Steel / Zinc-Plated Carbon Steel",
+      "finish": "Silver Zinc / Stainless",
+      "priceRange": "$10–$16",
+      "keySpecs": [
+        "Lengths spanning 16mm, 20mm, 22mm, 25mm, 30mm, 35mm, and 45mm breakaway",
+        "Truss head geometry spreads clamping load across particleboard cores",
+        "M4 x 0.7mm pitch fits IKEA and European aftermarket hardware"
+      ],
+      "pros": [
+        "Prevents crushing hollow-core or melamine-skinned particleboard with wide truss heads",
+        "Covers thin 6–8mm recessed center panels and thick double-drawer stacks in one tray"
+      ],
+      "cons": [
+        "Won't thread into legacy US #8-32 UNC pulls without re-tapping"
+      ],
+      "analysis": "A multi-length M4 truss-head kit solves the single biggest headache in an IKEA remodel: screw bottoming and pull-through in low-density particleboard. Flat-head countersunk screws chew into melamine backing and split the board around 5mm clearance holes, whereas wide truss-head M4 screws distribute torque evenly. Having 22mm screws on hand keeps 16mm VEDDINGE doors tight without bottoming inside shallow blind-tapped knobs, while 35mm and 40mm fasteners anchor pulls cleanly through stacked MAXIMERA inner drawer fronts.",
+      "queryUS": "M4 cabinet screw assortment kit truss head breakaway",
+      "queryES": "kit tornillos M4 muebles cocina cabeza ancha"
+    }
+  ],
+  "sections": [
+    {
+      "id": "door-thickness-particleboard-reality",
+      "heading": "SEKTION & PAX Door Thicknesses: 16mm (5/8\") vs. 19mm (3/4\")",
+      "level": 2,
+      "paragraphs": [
+        "Not every IKEA cabinet front shares the same thickness, even within a single kitchen line. Smooth foil-wrapped or lacquered slab doors such as VEDDINGE and ASKERSUND measure 16mm (5/8\") thick over a medium-density particleboard or fiberboard core. By contrast, beveled and shaker-style fronts—including AXSTAD, BODBYN, GRIMSLÖV, and PAX hinged doors like FORSAND and BERGSBO—step up to 19mm (3/4\") along their outer perimeter stiles and rails.",
+        "That 3mm (1/8\") difference matters immediately when tightening hardware. A 25mm (1\") M4 screw installed through a 16mm slab door leaves 9mm of exposed thread protruding into the handle boss. Many decorative knobs and slim bar pulls are blind-tapped only 7mm to 8mm deep; tightening a 25mm screw bottoms out the tip inside the metal post before the screw head seats against the door back, leaving the knob spinning loosely on the particleboard.",
+        "Shaker doors add a second wrinkle if you mount a knob on the recessed center panel instead of the 2-3/4\" to 3\" outer rail. While AXSTAD and BODBYN rails are a full 19mm thick, the recessed center panel drops to roughly 6mm to 8mm. Installing hardware through that thin core requires a 14mm or 16mm M4 screw plus a wide fender washer on the inside face so the fastener never pulls through the thin hardboard or MDF skin."
+      ],
+      "callout": {
+        "label": "Shop Rule",
+        "text": "Always measure the blind-tap depth inside your aftermarket pull with a toothpick or digital caliper before driving screws. Subtract your door thickness from 25mm: if more than 8mm of thread sticks out, step down to a 22mm M4 screw or slip a 2mm nylon washer under the screw head."
+      }
+    },
+    {
+      "id": "system-32-5mm-holes-explained",
+      "heading": "Decoding IKEA's Pre-Drilled 5mm Holes and 35mm Hinge Bores",
+      "level": 2,
+      "paragraphs": [
+        "Homeowners often mistake IKEA's factory-drilled holes for handle pilot holes, which leads to costly mistakes on brand-new door panels. Inside SEKTION and PAX cabinet carcasses, the two vertical columns of 5mm holes spaced precisely 32mm apart belong to the European System 32 grid. Those 5mm bores accept shelf pins, UTRUSTA and KOMPLEMENT hinge mounting plates, and MAXIMERA drawer runners—not decorative pull screws.",
+        "IKEA ships SEKTION and PAX door fronts completely undrilled on the show face so buyers can orient doors left or right and position knobs at any height. On the concealed back face, doors arrive pre-bored with 35mm hinge cups (12mm to 13mm deep) flanked by 5mm or 8mm dowel locator holes tailored to Blum-manufactured UTRUSTA hinges. When you drill your own handle holes using an IKEA FIXA template or cabinet jig, drill a clean 5mm (3/16\") through-hole rather than a tight 4mm bore. That extra 1mm of clearance gives M4 bolts slight wiggle room to align square with multi-post pulls without cracking the melamine skin.",
+        "Because particleboard fibers blow out violently on the exit side, always clamp a sacrificial scrap block firmly against the show face (or tape and drill from the painted front inward toward a backing block) using a brad-point 5mm wood bit at high RPM with light feed pressure."
+      ]
+    },
+    {
+      "id": "m4-screw-length-and-thread-table",
+      "heading": "M4 Screw Length & Thread Compatibility Reference",
+      "level": 2,
+      "paragraphs": [
+        "Thread mismatch ruins more cabinet hardware installations than crooked drilling. IKEA handles and European-sourced pulls are tapped M4 x 0.7mm (4.0mm major diameter, 0.7mm thread pitch). Most traditional American hardware brands—including Liberty, Amerock, and Top Knobs—are tapped #8-32 UNC (4.17mm major diameter, 0.79mm pitch). While an M4 screw will rattle loosely inside a #8-32 pull, forcing a #8-32 screw into an M4 pull shears the soft zinc-alloy threads after two turns and locks the bolt permanently halfway in.",
+        "Before ordering bulk fasteners, confirm your pull's thread standard by hand-threading a known IKEA M4 screw three full turns with zero resistance. Once thread pitch is verified, use the matrix below to match exact screw length to every SEKTION and PAX front configuration."
+      ],
+      "table": {
+        "headers": [
+          "IKEA Cabinet Front Configuration",
+          "Actual Thickness",
+          "Recommended M4 Screw Length",
+          "Washer / Shear Note"
+        ],
+        "rows": [
+          [
+            "SEKTION Slab Door (VEDDINGE, ASKERSUND)",
+            "16mm (5/8\")",
+            "22mm (7/8\") M4 Truss Head",
+            "Use 2mm washer if only 25mm screws are supplied"
+          ],
+          [
+            "SEKTION Shaker Stile / PAX Door (AXSTAD, FORSAND)",
+            "19mm (3/4\")",
+            "25mm (1\") M4 Truss Head",
+            "Standard 1\" M4 gives 6mm clean thread engagement"
+          ],
+          [
+            "Recessed Shaker Center Panel (Custom Knob Placement)",
+            "6mm–8mm (1/4\"–5/16\")",
+            "14mm–16mm (5/8\") M4 Truss Head",
+            "Add 18mm OD fender washer to prevent pull-through"
+          ],
+          [
+            "MAXIMERA Double Drawer Front (2x 16mm–19mm Coupled)",
+            "32mm–38mm (1-1/4\"–1-1/2\")",
+            "40mm–45mm (1-5/8\"–1-3/4\") Breakaway M4",
+            "Snap 45mm breakaway screw at 40mm notch for flush seat"
+          ],
+          [
+            "High-Front Drawer + Inner Pull-Out UTRUSTA Bracket",
+            "25mm–30mm (1\"–1-3/16\")",
+            "30mm–35mm (1-3/16\"–1-3/8\") M4",
+            "Check bracket clearance behind pull screw heads"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metric-cc-sizing-and-one-third-rule",
+      "heading": "Matching 128mm, 160mm & 224mm Pulls to IKEA Frame Widths",
+      "level": 2,
+      "paragraphs": [
+        "US shoppers frequently confuse 5-inch (127mm) American center-to-center pulls with 128mm (5-1/16\") metric pulls. If you are replacing existing IKEA handles—such as BAGGANÄS, ENERYDA, or KALLRÖR—on pre-drilled 128mm or 160mm holes, installing a 5-inch (127mm) US pull leaves a 1mm offset across the posts. On rigid cast-brass or stainless bars, even a 1mm discrepancy binds the bolts sideways and risks chipping laminate faces unless you ream one 5mm hole slightly oval.",
+        "For brand-new undrilled SEKTION drawers and PAX wardrobes, follow the classic 1/3 proportion rule converted into true metric multiples of 32mm. Standard SEKTION base cabinets run 15\", 18\", 24\", 30\", and 36\" wide (actual door widths run 1/8\" narrower for 3mm reveal gaps). Pairing a 30\" wide MAXIMERA pot drawer with a single 128mm pull looks undersized and causes the wide drawer glides to rack if pulled off-center; stepping up to a 224mm (8-13/16\") or 256mm (10-1/16\") pull balances visual weight and keeps linear ball-bearing slides tracking squarely.",
+        "On tall PAX 50cm (19-1/2\") and SEKTION 80\"–90\" pantry doors, avoid mounting tiny 96mm pulls that force heavy 7/8\" hinges to fight leverage. A vertical 160mm (6-5/16\") or 224mm (8-13/16\") pull mounted along the 2-3/4\" stile provides comfortable hand grip at standing height without looking lost on an 80-inch vertical slab."
+      ]
+    },
+    {
+      "id": "upgrading-hardware-without-stripping-particleboard",
+      "heading": "Preventing Spin-Out & Tear-Out in Particleboard Cores",
+      "level": 2,
+      "paragraphs": [
+        "Unlike solid maple or oak stiles, IKEA particleboard relies entirely on mechanical clamping between the rear screw head and the front pull base—the wood core itself holds zero thread bite. Over-torquing with an impact driver crushes the porous inner chips, causing the pull to wobble within weeks of daily kitchen use.",
+        "Always drive M4 pull bolts by hand with a #2 Phillips screwdriver until snug, then give one-quarter turn. On heavy 30\" and 36\" wide trash pull-outs or integrated dishwasher panels where users yank hard daily, dab a tiny drop of blue removable threadlocker (Loctite 242 or 243) onto the M4 tip before seating, and slip a 5mm ID stainless flat washer under the truss screw head. The washer prevents the steel head from boring deeper into the melamine film over years of thermal expansion and cabinet vibration."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use standard US #8-32 cabinet screws on IKEA doors and pulls?",
+      "answer": "You can pass a #8-32 screw through a 5mm (3/16\") hole in an IKEA door if your aftermarket pull is an American brand tapped to #8-32 UNC. However, you cannot thread a #8-32 screw into IKEA handles or European M4 pulls—doing so strips the softer M4 threads inside the handle."
+    },
+    {
+      "question": "Are IKEA SEKTION and PAX doors pre-drilled for handles and knobs?",
+      "answer": "No. IKEA SEKTION kitchen doors and PAX wardrobe doors arrive pre-bored on the back only for 35mm hinge cups and mounting dowels. The front faces are completely undrilled so you can choose left or right swing and customize knob or 128mm/160mm pull placement."
+    },
+    {
+      "question": "What size drill bit should I use for IKEA cabinet pull holes?",
+      "answer": "Use a sharp 5mm (or 3/16\", which is 4.76mm) brad-point wood bit. A 5mm hole gives M4 screws roughly 1mm of radial clearance to square up two-post pulls cleanly without binding or cracking the foil/lacquer finish."
+    },
+    {
+      "question": "Why are my 1-inch M4 screws still loose on VEDDINGE doors?",
+      "answer": "VEDDINGE doors are 16mm (5/8\") thick rather than 19mm (3/4\"). A 1-inch (25mm) screw leaves 9mm of thread exposed, which often bottoms out inside shallow 7mm–8mm pull bosses before clamping the door. Switch to 22mm M4 screws or place a 2mm washer behind each screw head."
+    }
+  ],
+  "relatedSlugs": [
+    "best-champagne-bronze-hardware-sets",
+    "best-knurled-industrial-pulls-knobs",
+    "best-matte-black-hardware-multi-packs",
+    "unlacquered-vs-lacquered-pvd-brass"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 108,
+  "slug": "add-roll-out-shelves-behind-doors",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "Add Roll-Out Shelves Behind Face-Frame Doors",
+  "metaDescription": "Calculate hinge-barrel clearance and wooden shim thicknesses so sliding pot trays never scrape your open cabinet door.",
+  "primaryKeyword": "install pull out shelves face frame",
+  "secondaryKeywords": [
+    "install pull out shelves face frame",
+    "drawer slides and glides guide",
+    "Lynk Professional specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"install pull out shelves face frame\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Lynk Professional",
+    "Blum 155° Hinge"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Zero-Protrusion / Side-Mount",
+    "screwThread": "#8 x 5/8\" & #8 x 1-1/4\" Wood Screws",
+    "material": "Hardwood Blocking & Cold-Rolled Steel",
+    "overlayOrLoad": "1/2\"–1-1/4\" Overlay / 100 lb Slide Cap",
+    "bestFit": "US Face-Frame Kitchen Base & Pantry Cabinets"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min read",
+  "wordCount": 1527,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To install pull-out shelves behind face-frame doors without scraping, measure the stile overhang behind the frame plus the door and 35mm hinge protrusion at a 90° swing (typically 3/8\" to 5/8\"). Build wooden side shims equal to overhang plus clearance, or use bottom-mounted Lynk Professional racks paired with Blum 155° zero-protrusion hinges.",
+  "products": [
+    {
+      "name": "Lynk Professional Pull Out Cabinet Organizer",
+      "badge": "Best No-Shim Retrofit",
+      "bestFor": "Fast floor-mounted pot and pan trays without building side-wall spacers",
+      "centerToCenter": "Bottom deck mount (11\", 14\", 17\", and 20\" tray widths)",
+      "material": "Chrome-Plated Steel Wire & ProGlide Ball-Bearing Tracks",
+      "finish": "Chrome",
+      "priceRange": "$55–$95",
+      "keySpecs": [
+        "ProGlide commercial ball-bearing tracks mount directly to cabinet bottom deck",
+        "14\" model fits 15\" minimum opening; 17\" model fits 18\" minimum opening",
+        "Easy Mount alignment guide installs with 4 floor screws"
+      ],
+      "pros": [
+        "Bypasses the 3/4\" interior face-frame step completely since nothing attaches to the side walls",
+        "Leaves full clear height above the shelf for tall stockpots and stand mixers"
+      ],
+      "cons": [
+        "Only mounts at floor or fixed full-shelf level—cannot hang mid-height in empty cabinets",
+        "Still requires subtracting door/hinge intrusion when choosing tray width"
+      ],
+      "analysis": "For lower base cabinets with a solid 3/4\" plywood or particleboard floor, the Lynk Professional organizer skips the hardest part of face-frame carpentry: ripping and anchoring side-wall furring strips. Because its ProGlide ball-bearing tracks sit directly underneath the wire basket, you center the unit inside the stile-to-stile opening using the snap-in Easy Mount guide and drive four screws straight into the cabinet bottom. That bottom-mount geometry preserves nearly every millimeter of interior depth while avoiding thin 1/2\" box sides that split under heavy cookware loads. Just obey the clearance gap: a 14-inch Lynk tray needs at least 15 inches of clear opening after accounting for your open door's back edge, and an 17-inch tray needs 18 inches.",
+      "queryUS": "Lynk Professional pull out cabinet organizer",
+      "queryES": "Lynk Professional organizador extraible cocina"
+    },
+    {
+      "name": "Blum CLIP top 155° Zero Protrusion Hinge",
+      "badge": "Best Clearance Upgrade",
+      "bestFor": "Eliminating door-edge and hinge-arm intrusion on tight single-door cabinets",
+      "centerToCenter": "35mm cup bore (11.7mm cup depth, 3–8mm K tab)",
+      "material": "Nickel-Plated Stamped Steel",
+      "finish": "Nickel",
+      "priceRange": "$18–$28 (Pair with Plates)",
+      "keySpecs": [
+        "155° wide swing delivers -2.3mm negative door protrusion at 90° on 0mm plate",
+        "Tool-free 3-way adjustment: Height ±3mm, Side ±2mm, Depth +3/-2mm",
+        "Supports doors up to 24mm (15/16\") thick; optional 110°/92° restriction clips"
+      ],
+      "pros": [
+        "Reclaims 1\" to 1-1/2\" of usable pull-out drawer width in narrow 15\" or 18\" cabinets",
+        "Snaps on BLUMOTION adapters or 92° angle clips if a wall sits next to the hinge"
+      ],
+      "cons": [
+        "Designed as a frameless hinge—face-frame boxes need flush blocking or adapter plates",
+        "Wide 155° swing can bump adjacent appliances unless you snap in a 92° clip"
+      ],
+      "analysis": "If your pantry or base cabinet is only 15 inches wide, losing 5/8\" on each side to thick wooden spacers shrinks a roll-out tray down to a skinny spice rack. Swapping standard 105° compact hinges for Blum CLIP top 155° Zero Protrusion hinges (part 71T7550) pulls the entire door edge out of the cabinet opening—producing -2.3mm of negative protrusion at a 90° swing on a 0mm mounting plate. The 35mm hinge cup requires an 11.7mm bore depth and a 3mm to 8mm boring tab from the door edge. Because Blum engineered this arm for frameless European boxes, you will need a 3/4\" flush wood build-out strip inside your face-frame stile (or a dedicated face-frame adapter plate) so the mounting plate sits coplanar with the frame's inner edge.",
+      "queryUS": "Blum 155 degree zero protrusion hinge 71T7550",
+      "queryES": "Blum 155 bisagra protrusión cero"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-doors-block-trays",
+      "heading": "Why Face-Frame Doors and Hinge Barrels Cause Scraping",
+      "level": 2,
+      "paragraphs": [
+        "Open almost any builder-grade US kitchen cabinet and you will see two hidden obstacles behind the door. First, the solid-wood face frame—typically 1-1/2\" wide by 3/4\" thick—hangs inward past a recessed 1/2\" side panel, leaving a 3/4\" to 1\" dead-space step along both interior walls. You cannot screw a side-mount drawer slide straight to that recessed wall without filling the step first.",
+        "Second, standard 1/2\" overlay and 1-1/4\" full-overlay concealed hinges pivot the door inward when opened to 90 degrees. Even when the door feels wide open, the rear edge of a 3/4\" shaker door and the stamped steel hinge arm protrude 3/8\" to 5/8\" into the clear frame opening. If your wooden pull-out tray sits flush with the stile opening, the tray box will gouge the inside paint of your door on the very first pull."
+      ],
+      "callout": {
+        "label": "90-Degree Square Check",
+        "text": "Hold a framing square against the front face frame while swinging the door to 90°. Measure from the inside edge of the stile to the furthest protruding point of the hinge arm or door heel—use that exact number, not a catalog guess, to size your shims."
+      }
+    },
+    {
+      "id": "shim-thickness-math",
+      "heading": "Exact Wooden Shim Math and Clearance Table",
+      "level": 2,
+      "paragraphs": [
+        "Calculating your wooden spacer thickness takes two tape-measure readings per side. Measure the stile overhang (the step from the inner cabinet wall out to the inside face-frame edge), then measure the hinge-side door protrusion at a 90-degree swing. Add a 1/8\" safety margin so seasonal humidity swell never causes rubbing.",
+        "For a single-door cabinet, only the hinge side needs extra protrusion clearance; the latch side only needs a shim equal to the stile overhang so both slides sit parallel and square. On a double-door base cabinet with hinges on both left and right stiles, build identical thick shims on both walls so your sliding tray clears both open doors evenly."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Setup (3/4\" Overhang)",
+          "Hinge Intrusion @ 90°",
+          "Hinge-Side Shim",
+          "Latch-Side Shim",
+          "Resulting Tray Width (1/2\" Slides)"
+        ],
+        "rows": [
+          [
+            "Single Door, 1/2\" Overlay Hinge",
+            "3/8\"",
+            "1-1/4\" (3/4\" + 3/8\" + 1/8\")",
+            "3/4\" (flush to stile)",
+            "Opening − 1-1/2\" (1/2\" gap + 1\" slides)"
+          ],
+          [
+            "Single Door, 1-1/4\" Full Overlay",
+            "9/16\"",
+            "1-7/16\" (3/4\" + 9/16\" + 1/8\")",
+            "3/4\" (flush to stile)",
+            "Opening − 1-11/16\""
+          ],
+          [
+            "Double Door, Standard 105° Hinges",
+            "1/2\" each side",
+            "1-3/8\" each side",
+            "N/A (both hinged)",
+            "Opening − 2-1/4\" (1-1/4\" gaps + 1\" slides)"
+          ],
+          [
+            "Blum 155° Zero-Protrusion Upgrade",
+            "0\" (-2.3mm)",
+            "7/8\" (3/4\" + 1/8\" safety)",
+            "7/8\" (if double)",
+            "Opening − 1-1/4\" max width"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cutting-installing-spacers",
+      "heading": "Building and Anchoring Solid Spacer Blocks Safely",
+      "level": 3,
+      "paragraphs": [
+        "Rip your spacer strips from kiln-dried maple, birch plywood, or straight poplar to 2-1/2\" tall and roughly 21\" to 22\" deep (matching the 22\" drawer slide length inside a standard 24\"-deep base cabinet). Never use soft pine furring strips if you plan to store cast-iron Dutch ovens; dense hardwood holds #8 slide screws far tighter under a 75- to 100-lb dynamic load.",
+        "Pay close attention to fastener length if you have builder-grade 1/2\" side walls. Adding a 1-1/4\" spacer block onto a 1/2\" side wall gives you 1-3/4\" of total thickness—use 1-1/2\" screws from the inside of the block so tips never poke through a finished exposed end panel. Alternatively, attach a 24\" × 2-1/2\" mounting cleat only at the front face frame and rear cabinet back using L-brackets or rear slide sockets, which eliminates side-wall penetration altogether."
+      ],
+      "bullets": [
+        "Pre-drill all screw holes in hardwood spacer blocks with a 7/64\" bit before driving #8 pan-head screws so the rail does not split.",
+        "Check cabinet plumb with a 24\" level from front stile to back wall; thin 1/8\" cardboard shims behind the rear of the block prevent binding if the box is racked.",
+        "On 1/2\" side-mount ball-bearing slides, set the front bracket back 1/4\" behind the face-frame door bumpers so closed doors never strike the tray front."
+      ]
+    },
+    {
+      "id": "side-mount-vs-undermount-vs-bottom",
+      "heading": "Side-Mount vs. Undermount (563H/563F) vs. Bottom-Mount Tracks",
+      "level": 2,
+      "paragraphs": [
+        "Side-mount 100-lb ball-bearing slides are the easiest DIY option because they tolerate 1/16\" of width variance and screw directly onto your wooden shims. When mounting trays mid-cabinet without a middle shelf, attach a vertical L-shaped plywood pilaster strip along the side wall so you can relocate trays up or down later as appliance heights change.",
+        "If you want hidden hardware on custom dovetail boxes, concealed undermount glides like the Blum TANDEM series require strict box-wall thickness matching: spec the 563H model for 1/2\" to 5/8\" drawer sides or the 563F model for 3/4\" solid-wood sides, and add plastic rear sockets (295.3750.01) to anchor the slide backs to the cabinet back wall. Keep in mind that undermount slides still need front side-clearance shims—or Blum 155° hinges—so the sliding box clears the open door's inner heel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much clearance do I need past a face-frame hinge for a pull-out shelf?",
+      "answer": "Plan on 3/8\" to 5/8\" of clearance past the inside edge of the face-frame stile on standard 105°–110° concealed hinges. Always swing the door to 90° and measure the furthest inward point of the hinge arm and door edge, then add 1/8\" for safe travel."
+    },
+    {
+      "question": "Can I use rear-mounting brackets instead of full wooden side shims?",
+      "answer": "Yes—if your cabinet has a solid 3/4\" face frame and a rigid plywood back, rear plastic brackets let side-mount slides span across the recessed side wall without long spacer blocks. However, you still must offset the front of the slide inward using a 1/2\" to 5/8\" spacer block behind the face frame so the tray clears the open hinge."
+    },
+    {
+      "question": "Do Blum TANDEM 563H or 563F undermount slides work behind hinged doors?",
+      "answer": "Yes, both work with face-frame rear sockets, provided your roll-out tray width is narrowed enough to clear the open door's rear edge and hinge cup. Use 563H for 1/2\" to 5/8\" drawer box sides and 563F for 3/4\" box sides."
+    },
+    {
+      "question": "Will a bottom-mount rack like Lynk Professional fit over a raised center stile?",
+      "answer": "On double-door cabinets with a fixed center mullion stile, a single wide tray cannot span the center post. Install two narrower bottom-mount racks—one behind each door—sized to clear both the center mullion and the outer hinge intrusion."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "blum-tandem-563h-vs-563f-review"
+  ]
+}

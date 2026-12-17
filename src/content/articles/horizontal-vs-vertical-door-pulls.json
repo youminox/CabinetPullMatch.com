@@ -1,0 +1,227 @@
+{
+  "id": 98,
+  "slug": "horizontal-vs-vertical-door-pulls",
+  "type": "informational",
+  "cluster": "measurement-placement-and-budget",
+  "title": "Horizontal vs Vertical Pulls on Cabinet Doors",
+  "metaDescription": "Understand when horizontal door pulls work in ultra-modern slab kitchens vs why vertical pulls remain standard on Shaker cabinets.",
+  "primaryKeyword": "horizontal or vertical cabinet pulls",
+  "secondaryKeywords": [
+    "horizontal or vertical cabinet pulls",
+    "measurement placement and budget guide",
+    "Asidrama 128mm Pulls specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"horizontal or vertical cabinet pulls\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Asidrama 128mm Pulls"
+  ],
+  "specBadge": {
+    "holeCenter": "128mm (5-1/16\") – 160mm (6-5/16\")",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "Zinc Alloy or 304 Stainless Steel",
+    "overlayOrLoad": "3/4\" Door Thick (1\" Machine Screw)",
+    "bestFit": "Shaker Stiles (Vertical) & Frameless Slabs (Horizontal)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "10 min read",
+  "wordCount": 1984,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mount cabinet door pulls vertically on Shaker, raised-panel, and traditional framed doors so both #8-32 machine screws anchor cleanly into the solid 2-1/4\" to 3\" outer stile. Reserve horizontal door pulls for frameless flat-slab kitchens, top-hinged AVENTOS lift-up uppers, integrated dishwasher panels, and pull-out trash fronts where the door operates like a drawer.",
+  "products": [
+    {
+      "name": "Asidrama 128mm Pulls",
+      "badge": "Best All-Orientation Bar Pull",
+      "bestFor": "Mixed vertical Shaker doors and horizontal slab drawers on a single uniform 5-1/16\" hole center",
+      "centerToCenter": "128mm (5-1/16\")",
+      "material": "Zinc Alloy",
+      "finish": "Matte Black / Champagne Bronze / Brushed Brass",
+      "priceRange": "$18–$34 (10-pack)",
+      "keySpecs": [
+        "128mm (5-1/16\") center-to-center; 140mm (5-1/2\") overall length",
+        "1/2\" (12.7mm) square-chamfered bar width fits narrow 2-1/4\" stiles",
+        "Includes both 1\" and 1-3/4\" #8-32 UNC breakaway machine screws",
+        "1-1/8\" (28.5mm) projection clears gloved or wet knuckles"
+      ],
+      "pros": [
+        "Consistent chamfered square foot sits flush against narrow Shaker stiles without overhanging the inside bevel",
+        "Breakaway 1-3/4\" screws handle both 3/4\" doors and 1-1/2\" double-front drawer boxes out of the box"
+      ],
+      "cons": [
+        "Sharp 90-degree return corners require careful jig alignment so vertical pulls do not visually lean"
+      ],
+      "analysis": "The Asidrama 128mm Pull is a versatile workhorse when a kitchen pairs vertical pulls on upper and base doors with horizontal pulls on drawer banks. Its 1/2-inch foot width centers cleanly on a standard 2-1/4-inch or 2-1/2-inch Shaker stile without crowding the inner 3/8-inch cope-and-stick profile, while the 5-1/16-inch (128mm) bore keeps the visual footprint proportional on 30-inch wall doors and 18-inch to 24-inch wide slab drawers alike. Because the kit packs both 1-inch and 1-3/4-inch #8-32 UNC machine screws, installers do not need a separate hardware run when moving from a 3/4-inch stile to a slab drawer box with a 3/4-inch sub-front. In daily use, the solid-feeling zinc alloy casting resists the flex common in hollow tubular stainless pulls when pulled sideways on a horizontal slab door.",
+      "queryUS": "Asidrama 128mm Cabinet Pulls 10 Pack",
+      "queryES": "Asidrama tiradores cocina 128mm"
+    },
+    {
+      "name": "Ravinte 5-1/16 Inch (128mm) Stainless Steel Cabinet Pulls",
+      "badge": "Best for Minimalist Slab Kitchens",
+      "bestFor": "Ultra-modern horizontal slab doors, lift-up upper cabinets, and wide pantry fronts",
+      "centerToCenter": "128mm (5-1/16\")",
+      "material": "Hollow 304 Stainless Steel Tube",
+      "finish": "Matte Black / Brushed Nickel",
+      "priceRange": "$15–$29 (10-pack)",
+      "keySpecs": [
+        "128mm (5-1/16\") CC; 7-3/8\" (188mm) overall bar length with overhanging ends",
+        "1/2\" (12mm) cylindrical barrel with 1-1/4\" (32mm) projection",
+        "M4 x 0.7 metric threads with 1\" (25mm) and 1-3/4\" (45mm) screws",
+        "Lightweight tubular construction minimizes hinge sag on tall doors"
+      ],
+      "pros": [
+        "Overhanging bar ends create strong horizontal sightlines across frameless slab cabinetry",
+        "304 stainless steel base resists corrosion around sink bases and steam-prone dishwashers"
+      ],
+      "cons": [
+        "Extended bar tails can snag pockets or aprons if mounted vertically near narrow walkways"
+      ],
+      "analysis": "Euro-style bar pulls with overhanging ends—such as the Ravinte 128mm tubular series—are specifically engineered for horizontal runs on flat-slab cabinetry. Extending roughly 1-1/16 inches past each M4 mounting post, the 7-3/8-inch overall span visually elongates narrow 15-inch and 18-inch slab doors while still using compact 5-1/16-inch (128mm) center-to-center drilling. On top-hinged lift-up doors, the cylindrical 1/2-inch barrel distributes upward wrist pressure evenly without digging into your fingers. Note that Ravinte ships M4 x 0.7 metric machine screws rather than US #8-32 UNC threads, so keep spare M4 breakaway bolts on hand if you encounter thick 7/8-inch custom veneer panels.",
+      "queryUS": "Ravinte 5 inch 128mm stainless cabinet pulls",
+      "queryES": "Ravinte tiradores acero inoxidable 128mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rail-and-stile-geometry",
+      "heading": "Why Shaker Rail-and-Stile Joinery Locks Doors Into Vertical Pulls",
+      "level": 2,
+      "paragraphs": [
+        "Shaker and raised-panel cabinet doors are not solid planks; they are perimeter frames built from vertical stiles and horizontal rails joined with 3/8-inch cope-and-stick tenons that capture a floating 1/4-inch center panel. On standard American face-frame and frameless Shaker doors, the stiles measure 2-1/4 inches to 3 inches wide. Mounting a 5-1/16-inch (128mm) or 6-5/16-inch (160mm) pull horizontally across a bottom rail forces one screw into the solid stile-and-rail tenon joint and the second screw either near the fragile 1/4-inch panel groove or past the top edge of the bottom rail into thin veneer.",
+        "Vertical orientation solves both structural and visual problems at once. Centering both mounting holes down the longitudinal midline of the vertical stile—typically 1-1/8 inches to 1-1/2 inches from the outer edge of a 2-1/2-inch stile—places 100 percent of the clamping load through solid 3/4-inch hardwood or high-density rail stock. Visually, aligning the pull vertically echoes the long stile line and keeps the bottom screw positioned cleanly 2-1/2 inches to 3 inches above the bottom door corner (or 2-1/2 inches to 3 inches down from the top corner on wall cabinets) without crossing the horizontal rail seam."
+      ],
+      "bullets": [
+        "Standard 2-1/4\" Shaker stiles leave only 1-1/8\" from the outer edge to the stile center; keep pull feet at 5/8\" wide or narrower so the hardware base never overhangs the inside chamfer.",
+        "Never straddle the stile-to-rail glue line with a diagonal or horizontal pull mount—seasonal humidity expansion in solid wood center panels can loosen the inner fastener.",
+        "Keep base cabinet door pulls aligned with the top corner of the door opposite the 35mm concealed hinges, and upper cabinet door pulls aligned with the bottom corner opposite the hinges."
+      ]
+    },
+    {
+      "id": "frameless-slab-and-lift-up-exceptions",
+      "heading": "When Horizontal Door Pulls Make Mechanical and Visual Sense",
+      "level": 2,
+      "paragraphs": [
+        "Flat-panel slab doors—common in European frameless kitchens built from 3/4-inch rift-cut oak, matte acrylic, or thermofoil MDF—eliminate the rail-and-stile frame entirely. Because the entire door face is uniform 3/4-inch sheet stock with no floating center panel, you can bore #8-32 or M4 through-holes horizontally along the upper edge of base doors or lower edge of wall doors without hitting a thin groove. Designers favor horizontal door pulls in ultra-modern galley kitchens because every handle across adjacent drawer stacks and base doors forms an unbroken horizontal datum line.",
+        "Beyond minimalist aesthetics, three functional cabinet zones actively perform better with horizontal pulls regardless of door style: lift-up upper cabinets on Blum AVENTOS HF or HK stays, integrated dishwasher and undercounter beverage panels, and pull-out trash/recycling bins disguised behind full-height false doors. Pulling downward on a lift-up door or outward against a 35-pound dishwasher latch spring puts natural pronated wrist leverage onto a horizontal bar, whereas a vertical handle twists your forearm awkwardly during the opening arc."
+      ],
+      "callout": {
+        "label": "Pro Tip: Hinge Torque Check",
+        "text": "When mounting a horizontal pull on a standard side-swinging slab door (such as an 18\" or 24\" base cabinet), position the pull close to the latch-side edge—typically 1-1/4\" to 1-1/2\" from the opening corner—rather than centering it in the middle of the door. Centering a horizontal pull near the middle shortens your lever arm and puts heavy lateral racking stress on standard 110-degree 35mm cup hinges (3–6mm K tab, 12–13mm cup depth)."
+      }
+    },
+    {
+      "id": "orientation-and-placement-matrix",
+      "heading": "Door Pull Orientation and Drilling Matrix by Cabinet Zone",
+      "level": 2,
+      "paragraphs": [
+        "Mixing pull directions intentionally—rather than guessing door by door—prevents ergonomic friction and misaligned sightlines. Use the workshop matrix below to match door construction, pull center-to-center (CC) span, and exact hole setbacks before touching a drill."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet & Door Type",
+          "Recommended Orientation",
+          "Typical CC Size",
+          "Edge Setback & Offset",
+          "Mechanical Reason"
+        ],
+        "rows": [
+          [
+            "Shaker Base Door (12\"–21\" wide)",
+            "Vertical",
+            "5-1/16\" (128mm) or 6-5/16\" (160mm)",
+            "Center of stile (1-1/8\"–1-1/2\" from edge); top hole 2-1/2\" from top",
+            "Anchors both bolts in solid 3/4\" stile stock away from 1/4\" panel groove"
+          ],
+          [
+            "Shaker Wall Upper (30\"–42\" tall)",
+            "Vertical",
+            "5-1/16\" (128mm) to 7-9/16\" (192mm)",
+            "Center of stile; bottom hole 2-1/2\"–3\" up from bottom rail edge",
+            "Comfortable downward reach without climbing or straining wrist"
+          ],
+          [
+            "Frameless Flat Slab Base Door",
+            "Horizontal or Vertical",
+            "5-1/16\" (128mm) or 6-5/16\" (160mm)",
+            "1-1/4\"–1-1/2\" from opening edge; 2\" down from top edge",
+            "Uniform 3/4\" MDF/plywood core allows clean horizontal sightlines"
+          ],
+          [
+            "AVENTOS / Gas-Strut Lift-Up Upper",
+            "Horizontal (Centered)",
+            "6-5/16\" (160mm) to 8-13/16\" (224mm)",
+            "Centered horizontally on door; 2\"–2-1/2\" up from bottom edge",
+            "Matches upward/outward lift vector and balances dual lift arms"
+          ],
+          [
+            "Pull-Out Trash / Recycle Front",
+            "Horizontal (Centered)",
+            "6-5/16\" (160mm) to 7-9/16\" (192mm)",
+            "Centered horizontally; 2-1/2\"–3\" down from top edge",
+            "Signals slide-out motion and keeps leverage centered on undermount runners"
+          ],
+          [
+            "Integrated Dishwasher Panel",
+            "Horizontal (Centered)",
+            "7-9/16\" (192mm) to 12\" (305mm) appliance pull",
+            "Centered horizontally; 3\"–4\" down from top edge",
+            "Overcomes 25–35 lb door-latch spring force cleanly with two hands"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sizing-and-screw-math",
+      "heading": "Sizing Proportions, Metric vs Imperial CC, and Screw Length Math",
+      "level": 2,
+      "paragraphs": [
+        "Orientation affects how large a pull looks on the door face. On drawers, the classic 1/3 rule dictates choosing a pull roughly one-third the width of the drawer face (for example, a 7-9/16\" [192mm] pull on a 24-inch drawer). On vertical doors, applying that 1/3 rule to door height gives a clean proportion too: a 30-inch base door looks balanced with a 5-1/16\" (128mm) to 6-5/16\" (160mm) vertical pull, while 42-inch upper pantry doors can carry a 7-9/16\" (192mm) or 8-13/16\" (224mm) vertical bar without looking stubby.",
+        "If you choose horizontal pulls on slab base doors, switch to width math rather than height math so the handle never looks oversized on a narrow 15-inch cabinet. Also watch out for the classic replacement trap when retrofitting older American kitchens: many vintage US pulls use 3-3/4\" (95.25mm / 96mm) or 3-1/2\" (89mm) centers rather than true 4\" (101.6mm). Always measure center-to-center in both inches and millimeters before ordering bulk packs, and verify thread pitch (#8-32 UNC vs M4 x 0.7) alongside screw length—1-inch machine screws fit standard 3/4-inch doors, whereas slab pull-out drawers mounted over a 3/4-inch sub-front require 1-1/2-inch to 1-3/4-inch screws."
+      ],
+      "bullets": [
+        "Common metric-to-imperial CC equivalents: 3-3/4\" = 96mm, 5-1/16\" = 128mm, 6-5/16\" = 160mm, 7-9/16\" = 192mm, 8-13/16\" = 224mm, 10-1/16\" = 256mm, and 12\" = 305mm.",
+        "Standard 3/4\" door thickness + 1/4\" thread engagement inside the pull boss = 1\" machine screw length.",
+        "Double-front drawer or pull-out trash cabinet (3/4\" decorative face + 3/4\" box sub-front) = 1-3/4\" breakaway machine screw."
+      ]
+    },
+    {
+      "id": "drilling-and-jig-workflow",
+      "heading": "Drilling Technique: Keeping Horizontal and Vertical Pulls Dead Level",
+      "level": 2,
+      "paragraphs": [
+        "A horizontal pull angled just 1.5 degrees off level is immediately obvious against a countertop reveal, and a vertical pull skewed across a narrow Shaker stile will fight the door edge visually from across the room. Lock a dedicated aluminum cabinet hardware jig (such as a True Position or Kreg jig) for all vertical door stiles first, flipping only the left/right stop collar between hinged-left and hinged-right doors. Then re-index the jig for horizontal slab doors or drawer faces as a separate batch.",
+        "Bore every hole with a sharp 3/16-inch (4.8mm) or 5mm brad-point wood bit rather than a standard metal twist bit, which wanders on open-grain oak or ash. Clamp a scrap MDF backer block tightly behind the exit face of the door before drilling through—this eliminates blowout splinters around the screw head on lacquered maple and laminated particleboard slabs. Finally, run #8-32 or M4 screws down by hand with a #2 Phillips screwdriver rather than an impact driver; over-torquing crushes soft MDF cores and strips soft zinc-alloy boss threads."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put vertical pulls on cabinet doors and horizontal pulls on drawers in the same kitchen?",
+      "answer": "Yes—that is the industry-standard layout for Shaker and traditional kitchens. Mounting pulls vertically on swinging doors and horizontally on pull-out drawers follows the mechanical direction each panel moves while letting every door fastener anchor solidly into the 2-1/4\" to 3\" vertical stile."
+    },
+    {
+      "question": "Where exactly should a horizontal pull go on a flat slab cabinet door?",
+      "answer": "Place a horizontal pull near the opening corner rather than in the horizontal center of the door. Set the outer mounting hole 1-1/4\" to 1-1/2\" in from the latch-side edge and 1-3/4\" to 2\" from the top edge on base doors (or bottom edge on wall doors) so you maintain strong leverage against the hinges."
+    },
+    {
+      "question": "Does a 5-1/16\" (128mm) pull look too big horizontally on a 15-inch cabinet door?",
+      "answer": "No, a 5-1/16\" (128mm) center-to-center pull fits a 15-inch slab door cleanly because it represents roughly one-third of the 15-inch width. Avoid stepping up to 7-9/16\" (192mm) or wider horizontally on narrow 12-inch to 15-inch doors unless you are intentionally creating a continuous edge-to-edge architectural bar."
+    },
+    {
+      "question": "How do I switch existing horizontal pulls to vertical pulls without visible holes?",
+      "answer": "Because vertical and horizontal mounting only share one pivot hole at best, switching orientation leaves an exposed 3/16\" bore in the door face. On painted doors, fill the orphaned hole with two-part epoxy wood filler, sand flush, and spot-prime before repainting; on stained wood or thermofoil slabs, switching orientation cleanly usually requires replacing the door or covering the corner with a wide backplate."
+    }
+  ],
+  "relatedSlugs": [
+    "best-kitchen-hardware-kits-under-100",
+    "best-mixed-knob-and-pull-bundles",
+    "best-rental-flipper-bulk-hardware",
+    "salvage-vs-replace-old-hinges-slides"
+  ]
+}

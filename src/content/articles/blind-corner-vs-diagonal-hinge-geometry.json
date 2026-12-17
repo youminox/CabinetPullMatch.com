@@ -1,0 +1,212 @@
+{
+  "id": 204,
+  "slug": "blind-corner-vs-diagonal-hinge-geometry",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "45° Diagonal vs 90° Blind-Corner Hinge Geometry",
+  "metaDescription": "Identify the exact hinge angle needed for pie-cut, lazy-Susan, diagonal wall corner, and recessed blind-corner base cabinets.",
+  "primaryKeyword": "45 degree vs blind corner hinge",
+  "secondaryKeywords": [
+    "45 degree vs blind corner hinge",
+    "cabinet hinges and overlays guide",
+    "Blum 45° & 95° Hinges specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"45 degree vs blind corner hinge\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum 45° & 95° Hinges"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup / 45mm Pattern",
+    "screwThread": "5mm Euro / #6 Wood Screw",
+    "material": "Nickel-Plated Steel & Die-Cast Zinc",
+    "overlayOrLoad": "+45° Diagonal / 90° Blind Corner",
+    "bestFit": "Corner Wall, Pie-Cut & Base Cabinets"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min read",
+  "wordCount": 1295,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A 45° diagonal hinge mounts a single door onto an angled corner frame where the cabinet side meets the front at 135°, swinging open 110°. A 90° blind-corner hinge mounts an inset or flush door parallel to a perpendicular fixed blind panel—without a center post—limiting swing to 95° so the door edge clears adjacent cabinetry.",
+  "products": [
+    {
+      "name": "Blum CLIP top BLUMOTION 45° Angled Hinge (79B3558)",
+      "badge": "Best for Diagonal Cabinets",
+      "bestFor": "Diagonal wall corner cabinets and 45° angled base sink fronts",
+      "centerToCenter": "35mm cup / 45mm pattern",
+      "material": "Nickel-plated steel & zinc",
+      "finish": "Nickel",
+      "priceRange": "$12–$18 per hinge",
+      "keySpecs": [
+        "+45° Type II angled arm for 135° interior corners",
+        "110° opening angle with integrated BLUMOTION soft-close",
+        "35mm cup bore at 12.6mm depth; 3mm–6mm K-tab"
+      ],
+      "pros": [
+        "Soft-close switch disables damping on narrow doors",
+        "3-way cam adjustment (+/-2mm) aligns mitered reveals"
+      ],
+      "cons": [
+        "Cruciform mounting plate sold separately",
+        "Requires matching Type I, II, or III overlay chart"
+      ],
+      "analysis": "On a 24-inch diagonal wall cabinet or 36-inch corner sink base, the 3/4-inch (19mm) side gable meets the front frame at an obtuse 135° angle. Standard straight hinges bind against that chamfered edge. Blum's 79B3558 (+45° Type II) cranks the cup geometry forward by 45 degrees while preserving a 110° swing and integrated BLUMOTION damping. It fits a 35mm bore drilled 12.6mm deep with a 3mm to 6mm K-tab setback on a 45mm screw pattern (or tool-free INSERTA dowels on the 79B3598). Type II covers standard beveled overlay doors with a 0mm plate set at 37mm from the front edge.",
+      "queryUS": "Blum 79B3558 45 degree cabinet hinge soft close",
+      "queryES": "bisagra Blum 79B3558 45 grados"
+    },
+    {
+      "name": "Blum CLIP top BLUMOTION 95° Blind Corner Hinge (79B9550)",
+      "badge": "Best for Blind Corners",
+      "bestFor": "Frameless or recessed L-shaped blind-corner cabinets",
+      "centerToCenter": "35mm cup / 45mm pattern",
+      "material": "Nickel-plated steel & zinc",
+      "finish": "Nickel",
+      "priceRange": "$13–$19 per hinge",
+      "keySpecs": [
+        "95° opening arc for perpendicular blind-panel clearances",
+        "Inset arm geometry clears return panels without a post",
+        "Integrated BLUMOTION soft-close; 35mm bore (13mm depth)"
+      ],
+      "pros": [
+        "Stops door-edge collision against perpendicular filler strips",
+        "Pairs with 0mm or 3mm CLIP plates at 37mm setback"
+      ],
+      "cons": [
+        "Incompatible with 45° diagonal or 60° bi-fold doors",
+        "Requires verifying door thickness before cup boring"
+      ],
+      "analysis": "Blind-corner cabinets tuck half of the box behind an adjacent cabinet run, leaving a fixed blind panel and one active door at a 90-degree intersection. Because the mounting plate fastens to the perpendicular blind panel rather than a parallel box side, a conventional overlay hinge binds immediately. The Blum 79B9550 uses a 95° pivot engineered for inset blind-corner layouts with no center post. Pair it with a 0mm cam-adjustable plate like the 175H3100 at the standard 37mm setback—calculating your cup-to-edge offset so a 3/4-inch door clears the adjacent filler strip cleanly.",
+      "queryUS": "Blum 79B9550 95 degree blind corner cabinet hinge",
+      "queryES": "bisagra Blum 79B9550 rincon ciego 95 grados"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometric-difference-45-vs-90-corners",
+      "heading": "Why 45° Diagonal and 90° Blind-Corner Hinges Never Interchange",
+      "level": 2,
+      "paragraphs": [
+        "Installers frequently order the wrong corner hinge because catalogs label angles differently depending on whether they reference the cabinet bevel or the door's swing arc. On a diagonal wall or base cabinet, the face cuts across the corner at a 45° chamfer. Inside the box, the 3/4-inch side gable meets that angled frame at 135° (+45° past a standard 90° box side), so the hinge arm must crank forward to reach the door while still allowing a 110° swing.",
+        "By contrast, a 90° blind-corner cabinet has no chamfer. Its door sits in the same plane as the adjacent cabinet run, hinged off a perpendicular blind panel or narrow face-frame stile. The hinge pivots around a 90° intersection and caps the opening arc at 95° (or 83° on restricted models) so the hinge-side edge never crushes against the neighboring cabinet or pull."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Hold a framing square against the inside corner where the plate screws to the box. If the plate sits on a gable angled at 135° to the closed door, order a +45° angled hinge. If it sits at 90° behind the door, order a blind-corner hinge."
+      }
+    },
+    {
+      "id": "corner-cabinet-hinge-matrix",
+      "heading": "Corner Cabinet Geometry & Hinge Matching Matrix",
+      "level": 2,
+      "paragraphs": [
+        "Every L-shaped or corner cabinet falls into one of four structural geometries. Matching the wrong cranking or opening angle causes binding, uneven 1/8-inch (3mm) reveals, or collisions with neighboring drawer pulls. Check the specification matrix below before boring 35mm cups."
+      ],
+      "table": {
+        "headers": [
+          "Corner Cabinet Type",
+          "Box-to-Door Angle",
+          "Required Hinge Angle",
+          "Opening Arc",
+          "Plate Placement"
+        ],
+        "rows": [
+          [
+            "Diagonal Wall / Base Sink",
+            "135° obtuse (+45° chamfer)",
+            "+45° Angled (Type I, II, III)",
+            "110°",
+            "Angled gable, 37mm setback"
+          ],
+          [
+            "Frameless Blind Corner",
+            "90° perpendicular blind panel",
+            "95° Blind-Corner (79B9550)",
+            "95°",
+            "Perpendicular blind panel, 0mm plate"
+          ],
+          [
+            "Face-Frame Blind Corner",
+            "90° to blind stile",
+            "95° Blind or COMPACT 1/2\" Overlay",
+            "95°–105°",
+            "Face stile or 1-1/2\" blind stile"
+          ],
+          [
+            "Pie-Cut Lazy Susan",
+            "90° L-cut with two linked doors",
+            "155°/170° Box + 60° Bi-Fold",
+            "155° + 60°",
+            "Box side wall + door-to-door"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pie-cut-lazy-susan-exception",
+      "heading": "The Pie-Cut Lazy Susan Exception: 155°/170° Plus 60° Bi-Fold Math",
+      "level": 2,
+      "paragraphs": [
+        "Homeowners often confuse pie-cut lazy-Susan cabinets with 45° diagonal boxes, yet neither a +45° hinge nor a 95° blind-corner hinge fits a pie-cut opening. A pie-cut corner uses two narrow doors meeting at an inside 90° L-corner that fold inward together to clear spinning turntable shelves.",
+        "This layout pairs two different hinges. Door 1 attaches to the 3/4-inch cabinet side wall with a zero-protrusion 155° or 170° wide-angle hinge, while Door 2 attaches to the back face of Door 1 with a 60° bi-fold hinge (such as the Blum 79T8500)."
+      ],
+      "bullets": [
+        "Verify door thickness: Blum 79T8500 bi-fold hinges adjust for 15mm to 23mm doors, preset for 19mm (3/4-inch) stock.",
+        "Install three wide-angle hinges on tall 30-inch-plus base doors to prevent sag from the cantilevered second panel.",
+        "Include a 2-inch to 3-inch filler strip on adjacent drawer banks so folded pulls clear neighboring drawer fronts."
+      ]
+    },
+    {
+      "id": "drilling-k-tab-plate-setback-math",
+      "heading": "35mm Cup Boring, K-Tab Distance & Plate Setback Math",
+      "level": 2,
+      "paragraphs": [
+        "Corner hardware amplifies small boring errors. Standard 35mm cups require a flat-bottom Forstner bore 12mm to 13mm deep—leaving roughly 6mm of wood behind a 3/4-inch door—with a K-tab distance (door edge to hole edge) of 3mm to 6mm.",
+        "On a +45° diagonal cabinet, check whether your box uses Type I (mitered overlay), Type II (beveled overlay), or Type III (inset) geometry before ordering plates. Standard Blum plates (173L6100 or cam-adjustable 175H3100) mount 37mm back from the panel's front edge; if a custom frame sits at 42° or 47°, add a +5° angled wedge spacer (171A5500)."
+      ],
+      "callout": {
+        "label": "Clearance Check",
+        "text": "On 90° blind-corner cabinets adjacent to a range handle or 3/4-inch drawer front, leave at least a 3-inch blind filler strip so the 95° door swing clears projecting pulls."
+      }
+    },
+    {
+      "id": "face-frame-vs-frameless-blind-corners",
+      "heading": "Face-Frame vs. 32mm Frameless Blind-Corner Constraints",
+      "level": 2,
+      "paragraphs": [
+        "In 32mm frameless cabinetry, the active door closes directly against a recessed vertical partition, making the 95° Blum 79B9550 with a 0mm plate the standard match. In traditional US face-frame cabinets, however, a 1-1/2-inch hardwood stile often frames the doorway.",
+        "If the hinge fastens directly to the front edge of that blind stile rather than an interior perpendicular partition, use a 1/2-inch overlay face-frame hinge (such as a Blum COMPACT) or a dedicated face-frame blind-corner hinge so the reveal matches adjacent doors."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use a 45-degree hinge on a 90-degree blind corner cabinet?",
+      "answer": "No. A +45° diagonal hinge is built for a cabinet whose side gable meets the door at a 135° chamfered corner. Mounting it inside a square 90° blind-corner cabinet tilts the door 45 degrees off the frame."
+    },
+    {
+      "question": "What is the difference between Blum 79B3558 Type I, II, and III +45° hinges?",
+      "answer": "All three use +45° angled cups, but cranking varies: Type I fits full-overlay mitered joints, Type II fits standard beveled overlay frames at 110° swing, and Type III fits inset or thick-frame doors."
+    },
+    {
+      "question": "Do Blum 79B3558 and 79B9550 hinges include mounting plates?",
+      "answer": "Usually no—Blum sells hinge arms and CLIP mounting plates separately unless bundled by a seller. Pair them with a compatible 0mm or 3mm plate like the 173L6100 or 175H3100."
+    },
+    {
+      "question": "Why does my blind-corner door hit the adjacent drawer pull when opening?",
+      "answer": "Either the blind filler strip is too narrow for your pull projection, or a standard 110° hinge was installed instead of a 95° (or 83° restricted) blind-corner hinge."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-1-2-inch-inset-partial-wrap-hinges"
+  ]
+}

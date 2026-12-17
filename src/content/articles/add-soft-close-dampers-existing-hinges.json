@@ -1,0 +1,227 @@
+{
+  "id": 184,
+  "slug": "add-soft-close-dampers-existing-hinges",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Add Soft-Close Dampers to Non-Soft-Close Hinges",
+  "metaDescription": "Should you use 1 or 2 clip-on Blum 973A dampers per door? Compare clip-on vs corner-frame dampers for light uppers and tall pantries.",
+  "primaryKeyword": "add soft close to existing cabinets",
+  "secondaryKeywords": [
+    "add soft close to existing cabinets",
+    "cabinet hinges and overlays guide",
+    "Blum BLUMOTION 973A specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"add soft close to existing cabinets\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum BLUMOTION 973A"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup / Clip-On & Frame",
+    "screwThread": "#6 x 5/8\" Wood / Tool-Free",
+    "material": "Zinc Die-Cast & Steel",
+    "overlayOrLoad": "1/2\" to 1-1/4\" Overlay / Inset",
+    "bestFit": "Self-Closing Euro & Compact"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min read",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To add soft close to existing cabinets without replacing hinges, match the damper to your hinge style: clip one Blum BLUMOTION 973A onto one hinge arm for standard 12-inch to 36-inch doors, or use two dampers on tall pantry doors. For non-Blum or COMPACT face-frame hinges, screw a Blum 971A9700 damper directly onto the cabinet stile.",
+  "products": [
+    {
+      "name": "Blum BLUMOTION 973A0500 Clip-On Damper",
+      "badge": "Best for Euro Hinges",
+      "bestFor": "Frameless or face-frame Blum CLIP and CLIP top straight-arm hinges",
+      "centerToCenter": "Tool-free snap onto 35mm hinge arm",
+      "material": "Zinc die-cast housing with fluid cylinder",
+      "finish": "Nickel-Plated",
+      "priceRange": "$45–$65 (10-Pack)",
+      "keySpecs": [
+        "Fits Blum CLIP & CLIP top 107°, 110°, 120° straight-arm hinges",
+        "Self-adjusting fluid-displacement braking",
+        "Zero drilling or cabinet stile screws required"
+      ],
+      "pros": [
+        "Installs in five seconds by snapping onto the hinge arm slot",
+        "Automatically adapts resistance to door closing velocity"
+      ],
+      "cons": [
+        "Incompatible with Blum COMPACT face-frame or third-party knockoff hinges",
+        "Requires functional self-closing hinge springs to finish pulling the door shut"
+      ],
+      "analysis": "The Blum 973A0500 is the cleanest retrofit available if your cabinets already run Blum CLIP or CLIP top straight-arm full-overlay hinges. Rather than adding plastic bumpers to your face frame, the die-cast unit snaps directly into the rectangular aperture on the steel hinge arm and engages the cup knuckle during the final 30 degrees of swing. Its internal fluid chamber automatically scales resistance when someone slams a heavy 3/4-inch maple door versus nudging a narrow upper spice cabinet closed.",
+      "queryUS": "Blum BLUMOTION 973A0500 clip on soft close",
+      "queryES": "Blum BLUMOTION 973A0500 amortiguador bisagra"
+    },
+    {
+      "name": "Blum BLUMOTION 971A9700 Face-Frame Damper",
+      "badge": "Best for Face-Frame Cabinets",
+      "bestFor": "US face-frame cabinets using Blum COMPACT or generic cup hinges",
+      "centerToCenter": "Single-screw stile mount (+5mm / -5mm cam)",
+      "material": "Nickel-plated zinc housing with nylon bumper",
+      "finish": "Nickel / Brushed",
+      "priceRange": "$38–$55 (10-Pack)",
+      "keySpecs": [
+        "Mounts independently to hinge-side face-frame stile",
+        "+5mm / -5mm manual adjustment screw for stroke tuning",
+        "Accepts 971A9709 spacer plate for 1/2-inch partial overlays"
+      ],
+      "pros": [
+        "Works alongside almost any self-closing 35mm face-frame hinge brand",
+        "Manual screw dial lets you fine-tune closing speed on light vs. heavy doors"
+      ],
+      "cons": [
+        "Visible hardware block attached to the inside edge of the cabinet frame",
+        "Half-overlay doors require ordering the separate 971A9709 spacer block"
+      ],
+      "analysis": "When your kitchen uses US-style Blum COMPACT hinges, Grass face-frame hinges, or builder-grade non-Blum cups without a clip-on slot, the 971A9700 takes over braking duty right on the cabinet frame. Mounted inside the hinge-side stile with a single #6 x 5/8-inch screw, its spring-loaded piston intercepts the back of the door roughly 1-1/4 inches before contact. Turning the rear adjustment screw shifts the contact point by plus or minus 5mm so light thermofoil uppers do not stall halfway shut.",
+      "queryUS": "Blum BLUMOTION 971A9700 face frame soft close damper",
+      "queryES": "Blum 971A9700 amortiguador puerta mueble"
+    }
+  ],
+  "sections": [
+    {
+      "id": "self-closing-requirement-and-damper-types",
+      "heading": "Why Self-Closing Springs Are Mandatory Before Adding Dampers",
+      "level": 2,
+      "paragraphs": [
+        "A soft-close damper never pulls a cabinet door shut on its own; it only adds controlled hydraulic resistance during the final 25 to 30 degrees of swing. For a retrofit damper to leave a door flush against the cabinet box, your existing 35mm cup hinges must already contain healthy self-closing coil or torsion springs.",
+        "Test every door before ordering hardware. Open the door to roughly 20 degrees and let go—if the hinge snaps the door firmly into the frame without sagging or stopping an inch short, a damper retrofit will work reliably. Free-swinging hinges, worn-out 1990s springs, or decorative exposed knife hinges lack closing torque and will stall mid-travel against a damper plunger."
+      ],
+      "bullets": [
+        "Clip-on hinge dampers (such as Blum 973A) snap directly onto European hinge arms with zero drilling and hide neatly in the shadow line.",
+        "Frame-mounted corner dampers (such as Blum 971A9700 or piston-style corner buffers) screw directly onto the wood face frame or frameless side panel and work across mixed hinge brands."
+      ],
+      "callout": {
+        "label": "Shop Check",
+        "text": "Pop one hinge off or inspect the underside of the hinge cup for the stamped manufacturer logo and angle number (107°, 110°, or 120°). A Blum 973A clip will not lock onto a Salice, Grass, or generic store-brand hinge arm."
+      }
+    },
+    {
+      "id": "one-vs-two-dampers-per-door",
+      "heading": "1 vs. 2 Blum 973A Dampers per Door: Exact Weight and Height Rules",
+      "level": 2,
+      "paragraphs": [
+        "The single biggest mistake homeowners make when upgrading a kitchen with Blum 973A clips is snapping one damper onto every single hinge on the door. Installing two dampers on a lightweight 15-by-30-inch upper door doubles the fluid resistance against a small spring budget, causing the door to creep agonizingly slow or stop 1/4 inch shy of the bumper.",
+        "For standard upper and base cabinet doors up to 36 inches tall and under roughly 15 pounds—which covers nearly all 2-hinge kitchen doors—install exactly one 973A damper on the top hinge. Mounting the sole damper on the top hinge keeps the braking force near eye-level hand leverage and prevents racking on wide doors."
+      ],
+      "bullets": [
+        "Doors 12\" to 36\" tall (2 hinges, under 15 lbs): Use 1 damper on the upper hinge only.",
+        "Doors 36\" to 48\" tall or solid-core 5-piece hardwood (3 hinges, 15 to 25 lbs): Use 2 dampers—one on the top hinge and one on the bottom hinge—leaving the center hinge un-damped.",
+        "Tall 60\" to 84\" pantry doors (4 to 5 hinges, 25+ lbs): Start with 2 dampers on the top and bottom hinges; add a third only if heavy slamming causes the center rail to bounce."
+      ]
+    },
+    {
+      "id": "clip-on-vs-frame-damper-comparison",
+      "heading": "Clip-On vs. Corner-Frame Dampers: Part Numbers and Fitment Matrix",
+      "level": 2,
+      "paragraphs": [
+        "Even within the Blum 973A family, choosing the wrong crank offset ruins door alignment or prevents the housing from snapping flat onto the hinge arm. Check how much of the cabinet edge your closed door covers—half-inch overlay, full 1-1/4-inch overlay, or flush inset—and match the hinge arm geometry before buying a bulk 10-pack."
+      ],
+      "table": {
+        "headers": [
+          "Damper Model",
+          "Hinge & Overlay Match",
+          "Mount Style",
+          "Tuning Method",
+          "Dampers per Standard Door"
+        ],
+        "rows": [
+          [
+            "Blum 973A0500",
+            "Straight arm (Full overlay, 107°/110°/120° CLIP top)",
+            "Tool-free clip on hinge arm",
+            "Automatic fluid displacement",
+            "1 damper (2 if >36\" or >15 lbs)"
+          ],
+          [
+            "Blum 973A0600",
+            "Half-cranked arm (Half/dual overlay CLIP top)",
+            "Tool-free clip on hinge arm",
+            "Automatic fluid displacement",
+            "1 damper (2 on tall doors)"
+          ],
+          [
+            "Blum 973A0700",
+            "Full-cranked arm (Inset CLIP top)",
+            "Tool-free clip on hinge arm",
+            "Automatic fluid displacement",
+            "1 damper (2 on tall doors)"
+          ],
+          [
+            "Blum 973A6000",
+            "170° wide-angle lazy-Susan or pantry CLIP top",
+            "Tool-free clip on wide arm",
+            "Automatic fluid displacement",
+            "1 to 2 dampers per leaf"
+          ],
+          [
+            "Blum 971A9700",
+            "COMPACT face-frame or mixed 35mm hinges (with 971A9709 spacer for 1/2\" overlay)",
+            "#6 x 5/8\" screw on cabinet stile",
+            "Manual +5mm / -5mm screw cam",
+            "1 centered (2 on pantry doors)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "face-frame-corner-damper-mounting-math",
+      "heading": "Cabinet Installation Math for Corner and Stile-Mounted Dampers",
+      "level": 2,
+      "paragraphs": [
+        "When your hinges lack clip-on slots—common on builder-grade 1/2-inch overlay face-frame cabinets with compact 35mm cups bored 12mm to 13mm deep at a 3mm to 5mm K-tab setback—frame-mounted dampers go onto the inside edge of the hinge-side stile. Placement along that vertical stile determines whether the door catches squarely or twists on its hinges.",
+        "Never mount a single stile damper in the middle of the latch-side stile opposite the handle. Putting resistance on the latch side turns the entire door panel into a lever arm, bowing thin 3/4-inch rails and popping 35mm hinge cup screws loose over time. Always install frame dampers on the hinge side, either centered halfway between the top and bottom hinges on a single-damper setup, or positioned 1-1/2 to 2 inches below the top hinge and above the bottom hinge when running two units."
+      ],
+      "bullets": [
+        "Overlay spacer rule: Full-overlay face-frame doors (1-1/4\" to 1-3/8\" overlay) allow the Blum 971A9700 to mount flush on the face frame; partial 1/2\" overlay doors leave a larger step-back and require snapping the 971A9709 spacer behind the body.",
+        "Screw depth check: Standard 3/4\" solid-wood face-frame stiles safely accept a #6 x 5/8\" wood screw after pre-drilling a 3/32\" pilot hole so hardwood maple or oak stiles do not split."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "If a retrofitted 1/2-inch overlay door sits 1/16 inch proud after installing a frame damper, back out the rear +5mm/-5mm adjustment screw two turns—or add a 1.5mm felt bumper on the latch corners so the resting reveal matches adjacent doors."
+      }
+    },
+    {
+      "id": "troubleshooting-retrofit-soft-close",
+      "heading": "Fixing Lazy Closing, Door Bounce, and Cup Misalignment",
+      "level": 2,
+      "paragraphs": [
+        "After clipping on a 973A or driving a stile damper, cycle the door ten times at both gentle and brisk closing speeds. Fluid chambers inside new dampers often hold a tiny air pocket straight out of the box that equalizes after three or four full strokes.",
+        "If the door still hangs open by 1/8 inch, verify that the hinge cup bore depth reaches at least 12mm and that the 35mm cup sits dead-square in its mortise—a tilted hinge cup creates side friction that steals spring torque. On doors with lazy springs that predate soft-close hardware, swapping both hinges for integrated soft-close replacements such as Blum CLIP top BLUMOTION 110° or Blum COMPACT 38N/39C hinges restores full closing tension while eliminating add-on clips altogether."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a Blum 973A damper on non-Blum hinges?",
+      "answer": "No. The Blum 973A0500, 973A0600, and 973A0700 clip-on dampers lock into a proprietary rectangular slot stamped into Blum CLIP and CLIP top hinge arms. If your cabinets have Salice, Grass, Amerock, or unlabeled store-brand hinges, use a screw-on stile damper like the Blum 971A9700 or swap to integrated soft-close hinges."
+    },
+    {
+      "question": "Should I install one or two Blum 973A dampers on a 30-inch upper cabinet door?",
+      "answer": "Use one 973A damper clipped onto the top hinge. A standard 12-to-18-inch wide, 30-inch tall upper door weighs roughly 7 to 12 pounds, and two dampers create excessive hydraulic drag that can stop the door from latching flush."
+    },
+    {
+      "question": "How do I know whether to buy 973A0500, 973A0600, or 973A0700?",
+      "answer": "Look at the steel hinge arm between the cup and the mounting plate. A completely flat, straight arm (full overlay) takes 973A0500; an arm with a slight middle step or bend (half overlay) takes 973A0600; and a deeply curved cranked arm (inset doors) takes 973A0700."
+    },
+    {
+      "question": "Why does my door still slam slightly with a corner-frame damper installed?",
+      "answer": "Either the damper is mounted too close to the hinge pivot point—reducing leverage—or the +5mm/-5mm adjustment screw is dialed too far inward for a heavy door. Back the adjustment screw out 1 to 2 turns so the plunger meets the door earlier in its swing, or add a second damper near the bottom hinge on doors over 36 inches tall."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "convert-exposed-hinges-to-hidden"
+  ]
+}

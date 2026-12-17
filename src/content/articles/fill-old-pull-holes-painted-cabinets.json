@@ -1,0 +1,215 @@
+{
+  "id": 38,
+  "slug": "fill-old-pull-holes-painted-cabinets",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "Plug & Fill Old Cabinet Holes Invisibly (Painted)",
+  "metaDescription": "Glue hardwood dowels, skim with two-part Bondo wood filler, sand flush to 220 grit, and prime with shellac so old bores never shrink back.",
+  "primaryKeyword": "how to fill old cabinet pull holes",
+  "secondaryKeywords": [
+    "how to fill old cabinet pull holes",
+    "drilling jigs and tools guide",
+    "Bondo Wood Filler specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to fill old cabinet pull holes\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Bondo Wood Filler"
+  ],
+  "specBadge": {
+    "holeCenter": "3/16\" (4.8mm) to 5/16\" (7.9mm) repair bore",
+    "screwThread": "#8-32 UNC / M4 x 0.7 clearance",
+    "material": "Fluted birch dowel + 2-part polyester filler",
+    "overlayOrLoad": "Safe for adjacent redrilling ≥ 3/8\" away",
+    "bestFit": "Painted Shaker stiles, rails & MDF fronts"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "8 min read",
+  "wordCount": 1610,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To fill old cabinet pull holes invisibly on painted doors, bore the worn 3/16\" hole cleanly to 1/4\", glue a fluted hardwood dowel 1/32\" below both faces, and skim flush with two-part Bondo Wood Filler. Block-sand 120–220 grit, seal with pigmented shellac primer, and feather two thin urethane enamel coats so rings never shrink back.",
+  "products": [
+    {
+      "name": "3M Bondo Wood Filler (12 oz with Cream Hardener)",
+      "badge": "Best Filler",
+      "bestFor": "Zero-shrinkage skim coats over recessed dowels on painted cabinet doors",
+      "centerToCenter": "Fills 3/16\"–5/16\" bores & countersinks",
+      "material": "Two-part cross-linked polyester resin",
+      "finish": "Tan cured matrix, paintable & stainable",
+      "priceRange": "$16–$24",
+      "keySpecs": [
+        "15-minute sandable cure window",
+        "Zero solvent-evaporation shrinkage",
+        "Water-resistant cross-linked bond"
+      ],
+      "pros": [
+        "Cures rock-hard without telegraphing ghost rings under semi-gloss paint",
+        "Feathers cleanly to zero edge at 180 and 220 grit"
+      ],
+      "cons": [
+        "Short 3–5 minute working pot life once hardener is mixed",
+        "Strong styrene odor requires garage or cross-ventilated workspace"
+      ],
+      "analysis": "Standard water-based wood putties and wall spackles dry by evaporation, losing 10% to 15% of their volume as moisture escapes. Over three to six weeks, that contraction creates a sunken dimple that catches angled kitchen light through satin or semi-gloss cabinet enamel. 3M Bondo Wood Filler cures via a chemical reaction triggered by its benzoyl peroxide cream hardener rather than drying by air, locking its exact volume in place permanently. On 3/4\" painted maple or MDF cabinet doors, pressing a freshly mixed batch into a recessed 1/32\" dowel pocket drives out trapped air and cures hard enough to block-sand flat in 15 to 20 minutes. Its cured hardness closely matches dense domestic hardwoods like hard maple and birch, meaning your sanding block cuts the filler and surrounding stile at an even rate instead of dishing out a soft center.",
+      "queryUS": "Bondo Wood Filler 12 oz",
+      "queryES": "Bondo masilla madera dos componentes"
+    },
+    {
+      "name": "Zinsser B-I-N Shellac-Base Primer (Quart)",
+      "badge": "Essential Seal Coat",
+      "bestFor": "Preventing filler flashing and sealing exposed MDF or end-grain halos",
+      "centerToCenter": "Universal spot-priming over polyester & wood",
+      "material": "Alcohol-based pigmented shellac",
+      "finish": "Flat white sandable primer",
+      "priceRange": "$22–$30",
+      "keySpecs": [
+        "45-minute recoat time",
+        "Blocks polyester-to-enamel sheen flashing",
+        "Locks down fuzzy MDF fibers around bore edges"
+      ],
+      "pros": [
+        "Sands powdery smooth at 320 grit without gumming sandpaper",
+        "Adheres directly to factory conversion varnish when scuffed"
+      ],
+      "cons": [
+        "Requires denatured alcohol or ammonia-water for brush cleanup",
+        "Thin viscosity drips easily on vertical doors if laid flat is skipped"
+      ],
+      "analysis": "Even a glassy-smooth polyester patch leaves a subtle porosity difference compared to surrounding factory-lacquered maple or catalyzed urethane paint. Rolling waterborne trim enamel directly over bare Bondo causes localized sheen flashing—a dull circular halo visible whenever sunlight rakes across the door face. Zinsser B-I-N pigmented shellac seals both the polyester repair and any exposed wood fibers around the perimeter in one thin pass, eliminating absorption differences before topcoating. Because shellac dries in under 45 minutes via alcohol flash-off, it also locks down fuzzy MDF edges on routed Shaker center panels without raising wood grain, giving you a uniform powder-sandable surface at 320 grit.",
+      "queryUS": "Zinsser BIN shellac primer quart",
+      "queryES": "Zinsser BIN imprimacion goma laca"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-putty-fails-painted-doors",
+      "heading": "Why Single-Part Putty Fails on Painted Cabinet Stiles",
+      "level": 2,
+      "paragraphs": [
+        "Hardware upgrades rarely match old bore spacing. Switching from a legacy 3\" (76.2mm) center-to-center pull to a modern 3-3/4\" (96mm) or 5-1/16\" (128mm) bar leaves one or both original 3/16\" (4.8mm) holes exposed right on the front stile. Jamming water-based wood filler or drywall spackle straight into an open bore is the fastest way to ruin a repaint job.",
+        "Single-part fillers rely on water or solvent evaporation to stiffen. Inside a 3/4\" deep hole, the outer skin dries first while moisture remains trapped in the core. Over the next month, that core shrinks inward, pulling the surface skin down into a shallow crater—a defect cabinet finishers call witness ringing or telegraphing. Worse, seasonal humidity swings move solid poplar and maple stiles cross-grain, popping rigid one-part plugs loose right around the perimeter."
+      ],
+      "callout": {
+        "label": "Finish Carpenter Rule",
+        "text": "Never fill a full 3/4\" through-hole with filler alone. Use a glued hardwood dowel for structural depth and a thin 1/32\" two-part polyester skim coat strictly for surface leveling."
+      }
+    },
+    {
+      "id": "step-by-step-dowel-bondo-repair",
+      "heading": "Step-by-Step: Dowel Plugging and Polyester Skimming",
+      "level": 2,
+      "paragraphs": [
+        "Remove the doors and drawer fronts from their hinges and lay them flat on padded sawhorses. Work horizontally so gravity never pulls wet primer or filler into drips, and label hinge-cup bores on the back with painter's tape so every door returns to its exact cabinet box."
+      ],
+      "bullets": [
+        "Clean and step up the bore: Old #8-32 UNC or M4 x 0.7 machine screws chew ragged threads into the bore wall. Drill cleanly through the old hole with a sharp 1/4\" (6.35mm) brad-point bit clamped against a scrap backer board to prevent rear tear-out. Lightly touch both faces with an 82-degree countersink bit (about 1/32\" deep) to create a mechanical chamfer.",
+        "Recess a fluted hardwood dowel: Cut 1/4\" fluted birch or maple dowels to 11/16\" long for standard 3/4\" doors—1/16\" shorter than the door thickness. Coat the bore wall and dowel flutes with PVA wood glue (such as Titebond II), tap the dowel home with a flush-set punch, and stop when both ends sit 1/32\" below the face. Never sand a hardwood dowel flush to the paint line; end-grain swells differently than face-grain stiles under humidity.",
+        "Mix and press two-part filler: Dispense a golf-ball-sized mound of Bondo Wood Filler onto a clean scrap tile and add a 1\" ribbon of benzoyl peroxide hardener (roughly a 50:1 ratio). Fold—never whip—for 45 seconds until uniform in color with no streaks. Press the paste firmly into both 1/32\" recessed pockets using a flexible 2\" steel putty knife to collapse air voids, leaving a whisper-thin 1/64\" crown.",
+        "Shave green and block-sand flat: Around minute 8 to 10, while the polyester feels like firm cheddar cheese, slice off high proud peaks with a sharp wide chisel or fresh razor blade held flat. Once fully cured at 20 minutes, wrap 120-grit aluminum oxide sandpaper around a rigid cork or hard rubber block—never bare fingertips, which dish out softer wood around the patch—and level until the feather edge disappears. Step through 180-grit and finish at 220-grit across the full stile width."
+      ]
+    },
+    {
+      "id": "filler-comparison-table",
+      "heading": "Cabinet Hole Repair Compounds Compared",
+      "level": 2,
+      "paragraphs": [
+        "Choosing the right chemistry depends on whether you are patching solid maple, routed MDF, or drilling a new 3/16\" hardware hole within 3/8\" of the repaired bore."
+      ],
+      "table": {
+        "headers": [
+          "Repair Method",
+          "Volumetric Shrinkage",
+          "Sandable Cure Time",
+          "Adjacent Redrill Strength",
+          "Best Cabinet Application"
+        ],
+        "rows": [
+          [
+            "1/4\" Fluted Dowel + Bondo Wood Filler",
+            "Near 0% (chemical cure)",
+            "15–20 minutes",
+            "High (solid wood core)",
+            "Painted solid wood & MDF stiles"
+          ],
+          [
+            "Two-Part Epoxy Putty (e.g., PC-Woody)",
+            "0% (cross-linked)",
+            "4–12 hours",
+            "Moderate-High",
+            "Deep chipped edges & miter repairs"
+          ],
+          [
+            "Solvent Putty (e.g., DAP Plastic Wood)",
+            "5%–10% on deep fills",
+            "2–6 hours",
+            "Low (brittle under bit torque)",
+            "Shallow nail holes < 1/8\" deep"
+          ],
+          [
+            "Water-Based Latex Wood Filler",
+            "10%–15% evaporation",
+            "1–3 hours",
+            "Very Low (crumbles)",
+            "Quick trim pin-holes only"
+          ],
+          [
+            "Wood Dowel Alone (Sand Flush)",
+            "0%, but swells seasonally",
+            "1–2 hours glue dry",
+            "High",
+            "Clear-coated stain-grade oak/walnut"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "drilling-near-filled-holes",
+      "heading": "Handling New Holes Within 3/8\" of an Old Bore",
+      "level": 2,
+      "paragraphs": [
+        "Moving from 3\" (76.2mm) pulls to 3-3/4\" (96mm) pulls or shifting a knob 1/2\" upward frequently places one new 3/16\" hole right beside an old one. If you rely on polyester or epoxy filler alone, the brad-point spur catches the seam between softer poplar and rock-hard resin, causing the bit to skate off your layout mark.",
+        "A glued maple dowel completely eliminates bit wander because the bit enters continuous wood fiber. Wait at least two hours for PVA glue to cure before clamping your hardware drilling jig over the patched zone. If the new bore overlaps the edge of the dowel, use a sharp 3/16\" brad-point bit at high RPM (1,500–1,800 RPM) with light feed pressure and a firm sacrificial backer clamped behind the stile."
+      ]
+    },
+    {
+      "id": "priming-and-blending-paint",
+      "heading": "Spot-Priming and Feathering Paint Without Sheen Halos",
+      "level": 2,
+      "paragraphs": [
+        "Scuff the entire stile or drawer face—never just the two-inch patch—with a 220-grit sanding sponge so your touch-up paint bonds mechanically to existing conversion varnish or lacquer. Vacuum the dust thoroughly and wipe once with a tack cloth.",
+        "Mist or brush a thin coat of pigmented shellac primer over the repaired area, extending roughly 2\" past the patch perimeter. Once dry in 45 minutes, lightly knock down any brush ridges with 320-grit paper until the surface feels uniformly smooth to the back of your knuckles. Apply two light coats of catalyzed urethane trim enamel (or matching cabinet touch-up paint) using a high-density foam roller or HVLP sprayer, feathering from rail joint to rail joint across the full stile rather than stopping mid-board."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use regular Bondo Body Filler instead of Bondo Wood Filler?",
+      "answer": "Yes, chemically both use the same two-part polyester resin and benzoyl peroxide hardener. Bondo Wood Filler is tinted light tan so it takes light cabinet paints with fewer primer coats than gray automotive body filler, and it sands slightly easier on softwoods like alder or pine."
+    },
+    {
+      "question": "Why did a faint ring appear around my filled hole a month after painting?",
+      "answer": "Ring telegraphing comes from either using a single-part water-based filler that shrank as trapped moisture evaporated, or sanding a solid wood dowel flush to the surface where seasonal humidity causes end-grain swelling. Recessing a glued dowel 1/32\" and skimming with two-part polyester eliminates both defects."
+    },
+    {
+      "question": "How long do I wait after gluing a dowel before sanding Bondo over it?",
+      "answer": "Wait 30 to 45 minutes for PVA wood glue to grab securely if the dowel is a snug press fit, or 2 hours if the hole was slightly oversized. Applying polyester filler over wet glue can trap moisture underneath and lift the skim coat."
+    },
+    {
+      "question": "Should I repair holes on the inside face of the cabinet door too?",
+      "answer": "Always fill both faces. Even if the inside face rarely shows, leaving an open rear cavity allows kitchen steam and grease to wick into the unsealed wood core behind your front patch. Press Bondo into the rear 1/32\" dowel recess, sand flush at 180 grit, and spot-prime before hanging."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "kreg-khi-pull-vs-khi-pull-pro"
+  ]
+}

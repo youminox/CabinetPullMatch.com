@@ -1,0 +1,221 @@
+{
+  "id": 56,
+  "slug": "upper-vs-lower-hardware-symmetry-rules",
+  "type": "informational",
+  "cluster": "measurement-placement-and-budget",
+  "title": "Upper vs Lower Cabinet Hardware Symmetry Rules",
+  "metaDescription": "Line up lower door pulls with adjacent top-drawer pulls or align with the Shaker rail corner? Visual comparison and ergonomic rules.",
+  "primaryKeyword": "upper vs lower cabinet pull placement",
+  "secondaryKeywords": [
+    "upper vs lower cabinet pull placement",
+    "measurement placement and budget guide",
+    "Amerock Blackrock specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"upper vs lower cabinet pull placement\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock Blackrock"
+  ],
+  "specBadge": {
+    "holeCenter": "3-3/4\" (96mm) to 10-1/16\" (256mm) CC",
+    "screwThread": "#8-32 UNC (1\" Doors / 1-1/2\" Drawers)",
+    "material": "Shaker Wood, Painted Maple, or Thermofoil",
+    "overlayOrLoad": "1/2\" vs 1-1/4\" Full Overlay Reveal",
+    "bestFit": "30\"–42\" Upper Doors & 24\"–36\" Lower Base Banks"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "9 min read",
+  "wordCount": 1784,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Upper cabinet pulls mount vertically on the latch stile with the bottom screw 1\" to 1-1/2\" above the door's bottom edge, or with the pull base aligned to the inner Shaker rail corner. On full-height lower base doors next to drawer stacks, align the top of the door pull horizontally with the adjacent top-drawer pull center (roughly 3\" below the countertop edge) for unbroken kitchen sightlines.",
+  "products": [
+    {
+      "name": "Amerock Blackrock 5-1/16\" (128mm) Cabinet Pull",
+      "badge": "Best All-Door Symmetry Pull",
+      "bestFor": "30\"–36\" upper doors, 24\" lower base doors, and 15\"–18\" narrow drawers",
+      "centerToCenter": "5-1/16\" (128mm)",
+      "material": "Solid die-cast zinc",
+      "finish": "Black Bronze, Champagne Bronze, Satin Nickel, Gunmetal",
+      "priceRange": "$7–$10 per pull",
+      "keySpecs": [
+        "1-3/8\" projection gives ample knuckle clearance on 3/4\" recessed Shaker panels",
+        "Flat stepped foot base sits square against 2-1/4\" to 3\" vertical door stiles",
+        "Includes #8-32 UNC mounting screws for standard 3/4\" cabinet doors"
+      ],
+      "pros": [
+        "Available across 7 graduated center-to-center sizes from 3\" to 12-5/8\" for exact 1/3 scaling",
+        "Crisp rectangular foot edges make vertical rail-corner alignment visually obvious"
+      ],
+      "cons": [
+        "Requires separate 1-1/2\" to 1-3/4\" truss-head screws for double-front base drawers"
+      ],
+      "analysis": "When keeping visual symmetry between upper wall cabinets and lower base doors, the Amerock Blackrock 5-1/16\" (128mm) pull solves the hardest sizing transition in the room. Its stepped rectangular feet seat cleanly on a standard 2-1/4\" Shaker stile without overhanging into the center panel bevel, while its 1-3/8\" projection prevents fingernails from scraping painted maple. Better still, the Blackrock family spans 3\" (76mm), 3-3/4\" (96mm), 5-1/16\" (128mm), 6-5/16\" (160mm), 8\" (203mm), 10-1/16\" (256mm), and 12-5/8\" (320mm) in identical finish tones—letting you match 128mm vertical door pulls to 256mm wide pan-drawer pulls without finish drift.",
+      "queryUS": "Amerock Blackrock 5-1/16 128mm cabinet pull",
+      "queryES": "Amerock Blackrock tirador cocina 128mm"
+    },
+    {
+      "name": "Amerock Blackrock 1-3/16\" (30mm) Square Cabinet Knob",
+      "badge": "Best Upper-Door Contrast Option",
+      "bestFor": "Traditional kitchens pairing upper door knobs with lower drawer bar pulls",
+      "centerToCenter": "Single-post mount (1-3/16\" / 30mm square)",
+      "material": "Solid die-cast zinc with anti-rotation pin",
+      "finish": "Black Bronze, Champagne Bronze, Satin Nickel, Polished Nickel",
+      "priceRange": "$5–$7 per knob",
+      "keySpecs": [
+        "30mm square face centers evenly on 2-1/4\" to 3\" Shaker stiles",
+        "1-1/16\" projection balances recessed-panel upper doors without feeling stubby",
+        "Anti-twist mounting spur keeps square edges parallel to the stile"
+      ],
+      "pros": [
+        "Eliminates multi-size vertical pull guesswork across staggered upper cabinet heights",
+        "Matches Blackrock base drawer pulls in identical Champagne Bronze and Black Bronze finishes"
+      ],
+      "cons": [
+        "Needs a sharp 1/8\" brad-point pilot hole or anti-rotation pin alignment on dense maple"
+      ],
+      "analysis": "If staggered 30\", 36\", and 42\" upper cabinets make vertical bar pulls feel visually busy, switching upper doors to the Amerock Blackrock 1-3/16\" (30mm) Square Knob restores immediate balance while keeping lower drawers on horizontal pulls. Mounted centered horizontally on the latch stile and aligned vertically with the inside edge of the bottom rail (usually 2-1/4\" to 2-3/4\" from the door bottom), the square profile echoes the straight lines of Shaker framing without competing with crown molding.",
+      "queryUS": "Amerock Blackrock 1-3/16 square cabinet knob",
+      "queryES": "Amerock Blackrock pomo cuadrado cocina 30mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "upper-cabinet-vertical-rules",
+      "heading": "Upper Cabinet Pull Placement: Rail-Corner Alignment vs. Fixed Setback",
+      "level": 2,
+      "paragraphs": [
+        "Upper wall cabinets sit at eye level, which means any vertical drift between neighboring doors is obvious from across the kitchen. On a classic five-piece Shaker door with 2-1/4\" or 2-1/2\" stiles and rails, installers choose between two proven vertical reference points: Rail-Corner Alignment or Fixed Screw Setback.",
+        "With Rail-Corner Alignment, the bottom tip of the pull (not the lower screw hole) lines up flush with the horizontal seam where the bottom rail meets the vertical stile—typically 2-1/4\" to 2-1/2\" up from the door's bottom edge. With Fixed Screw Setback, the bottom mounting screw sits 1\" to 1-1/2\" up from the bottom edge of the door, shifting the pull slightly lower for shorter homeowners who want easier reach on 36\" and 42\" uppers. Whichever datum you pick, center the screw line horizontally across the vertical stile width (1-1/8\" in from the outer edge on a 2-1/4\" stile) and hold that exact measurement across every upper door."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Always mount upper pulls on the opening (latch) stile—never the hinge stile. Keeping screws centered on a 2-1/4\" stile also ensures a safe margin away from 35mm European hinge cup bores (which sit at a 3–6mm K tab and 12–13mm bore depth on the opposite stile)."
+      }
+    },
+    {
+      "id": "lower-base-door-vs-drawer-symmetry",
+      "heading": "Lower Base Doors: Match the Adjacent Top Drawer or the Shaker Rail?",
+      "level": 2,
+      "paragraphs": [
+        "The single biggest symmetry question in kitchen layout happens where a full-height base cabinet door—such as a 24\" sink base or blind-corner door—meets an adjacent 3-drawer base stack. If you align the full-height door pull to the Shaker rail seam (2-1/2\" down from the top) while the neighboring 6\" top drawer mounts its horizontal pull at dead center (3\" down from the top), the two pulls sit close enough to look slightly staggered rather than intentional.",
+        "On full-height base doors sitting beside drawer stacks, match the top screw or top edge of the vertical pull horizontally to the centerline of the adjacent top-drawer pull. Most 5-1/2\" to 6\" top drawers have their horizontal pull centered 2-3/4\" to 3\" down from the top edge of the drawer face. Dropping the top edge of a full-height vertical door pull to that same 2-3/4\" to 3\" horizontal datum ties the entire lower run into one crisp architectural line.",
+        "A drawer-over-door base cabinet (one short top drawer directly above one base door) follows a different rule. Because the top drawer already occupies the upper 6\" band, the base door below it starts roughly 6-1/8\" down from the countertop lip. In that configuration, switch back to standard Shaker symmetry: place the door pull's top screw 1-1/4\" to 1-1/2\" below the top edge of the door, or align the top of the pull foot with the inner corner of the door's top Shaker rail."
+      ]
+    },
+    {
+      "id": "ergonomic-and-overlay-clearance",
+      "heading": "Overlay Reveals, Hinge Swing Clearance, and Screw Length Math",
+      "level": 3,
+      "paragraphs": [
+        "Symmetry on paper still fails if a pull collides with an adjacent cabinet or refrigerator door at 90 degrees. On traditional face-frame cabinets with a 1/2\" overlay, doors sit separated by a wide 1\" frame stile, giving pulls plenty of swing room. On frameless Euro-style boxes or full-overlay face frames (1-1/4\" overlay), adjacent doors share only a 1/8\" reveal gap—so oversized 1-5/8\" projection pulls mounted too close to an inside corner wall or appliance return can dent casing or bind at 85 degrees.",
+        "Fastener length also shifts between upper doors and lower drawers. Standard 3/4\" thick upper and lower doors take 1\" #8-32 UNC or M4 x 0.7 truss-head machine screws. Lower drawers almost always bolt a 3/4\" decorative Shaker face onto a 5/8\" or 3/4\" dovetail drawer box (1-3/8\" to 1-1/2\" total stack), demanding 1-1/2\" to 1-3/4\" machine screws so threads engage at least four full turns inside the pull post."
+      ]
+    },
+    {
+      "id": "symmetry-reference-matrix",
+      "heading": "Upper vs. Lower Hardware Placement and Sizing Matrix",
+      "level": 2,
+      "paragraphs": [
+        "Use the baseline dimensions below to lock consistent center-to-center proportions (following the 1/3 drawer width rule) and repeatable stile setbacks across standard North American kitchen cabinets."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Zone",
+          "Typical Front Size",
+          "Pull / Knob Orientation & Setback",
+          "Recommended CC Size",
+          "Screw Length"
+        ],
+        "rows": [
+          [
+            "Upper Wall Doors (Standard)",
+            "15\"–21\" W x 30\"–36\" H",
+            "Vertical on latch stile; bottom screw 1-1/4\" up (or rail-corner flush)",
+            "3-3/4\" (96mm) or 5-1/16\" (128mm)",
+            "1\" (#8-32 or M4)"
+          ],
+          [
+            "Upper Tall / Pantry Doors",
+            "18\"–24\" W x 42\"–84\" H",
+            "Vertical on latch stile; bottom screw 1-1/2\" to 2\" up from rail",
+            "6-5/16\" (160mm) to 8-13/16\" (224mm)",
+            "1\" (#8-32 or M4)"
+          ],
+          [
+            "Lower Base Door (Under Drawer)",
+            "15\"–21\" W x 24\" H",
+            "Vertical on latch stile; top screw 1-1/4\" down (or top rail-corner flush)",
+            "5-1/16\" (128mm)",
+            "1\" (#8-32 or M4)"
+          ],
+          [
+            "Full-Height Base Door (Next to Drawers)",
+            "15\"–24\" W x 30\" H",
+            "Vertical on latch stile; pull top aligned to adjacent top-drawer centerline (~3\" down)",
+            "5-1/16\" (128mm) or 6-5/16\" (160mm)",
+            "1\" (#8-32 or M4)"
+          ],
+          [
+            "Top Utility / Spice Drawers",
+            "15\"–24\" W x 5\"–6\" H",
+            "Horizontal, dead-centered vertically and horizontally on drawer front",
+            "5-1/16\" (128mm) to 7-9/16\" (192mm)",
+            "1-1/2\" to 1-3/4\" (double front)"
+          ],
+          [
+            "Wide Lower Pot & Pan Drawers",
+            "30\"–36\" W x 10\"–12\" H",
+            "Horizontal, centered vertically (or upper rail-center for deep 12\"+ fronts)",
+            "10-1/16\" (256mm) or 12\" (305mm)",
+            "1-1/2\" to 1-3/4\" (double front)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slab-vs-shaker-exceptions",
+      "heading": "Slab Fronts and Tall Pantry Exceptions That Break the Rule",
+      "level": 2,
+      "paragraphs": [
+        "Slab-front European doors have no inner Shaker rail seam, which eliminates rail-corner alignment completely. On slab uppers and lowers, establish a single fixed edge offset—most commonly 1-1/4\" in from the latch edge and 1-1/2\" to 2\" from the top or bottom edge—and stick to metric center-to-center sizes like 128mm (5-1/16\") or 160mm (6-5/16\") across every door.",
+        "Deep 10\" to 12\" lower pot drawers on Shaker kitchens also allow one deliberate ergonomic tweak: if a drawer sits at ankle height, mounting the horizontal pull centered on the upper Shaker rail (roughly 1-1/4\" from the top edge) rather than dead center on the recessed panel keeps homeowners from bending as low and eliminates back-blocking spacers behind thin 1/4\" veneer center panels."
+      ],
+      "bullets": [
+        "Never mix 3-3/4\" (96mm) and 4\" (101.6mm) pulls in the same room unless replacing existing holes—pick one standard before drilling.",
+        "On double-door 30\" or 36\" sink bases with false drawer fronts, mount dummy tilt-out latches cleanly or leave false fronts hardware-free if pulls sit vertically on the doors below.",
+        "On 18\" wide slab fronts or deep 12\" Shaker drawers over 30\" wide, use a single longer pull (10-1/16\" or 12\") rather than twin small pulls whenever possible so one-handed opening does not rack undermount slides like Blum TANDEM 563H (5/8\" drawer box max) or 563F (3/4\" max)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should lower cabinet door pulls line up with the top drawer pull or the Shaker rail?",
+      "answer": "If a full-height base door sits directly next to a 3-drawer stack, aligning the top of the vertical door pull with the horizontal centerline of the adjacent top drawer pull (about 3\" below the countertop edge) looks cleaner. On a door underneath a top drawer, align the pull with the door's own top Shaker rail seam or 1-1/4\" to 1-1/2\" down from the door top."
+    },
+    {
+      "question": "Should upper and lower cabinet doors use the exact same pull length?",
+      "answer": "Yes, in most kitchens using a 5-1/16\" (128mm) pull on both 30\"–36\" upper doors and 24\"–30\" lower base doors creates strong vertical consistency. Only scale up to 6-5/16\" (160mm) or 7-9/16\" (192mm) on tall 42\" uppers and pantry doors, while scaling drawers wider using the 1/3 drawer width rule."
+    },
+    {
+      "question": "Can I put knobs on upper doors and pulls on lower cabinets?",
+      "answer": "Yes—knobs on upper doors paired with horizontal bar pulls on lower drawers (and either knobs or matching vertical pulls on lower doors) is a classic, balanced layout. Just match the exact brand and finish code, such as pairing Amerock Blackrock square knobs with Blackrock pulls, and keep upper knobs centered on the stile at the bottom rail corner."
+    },
+    {
+      "question": "How far from the door edge should vertical pulls sit on Shaker cabinets?",
+      "answer": "Center the pull horizontally on the vertical Shaker stile. On a standard 2-1/4\" stile, the drill centerline sits 1-1/8\" from the outer edge of the door; on a 2-1/2\" stile, it sits 1-1/4\" in; on a wider 3\" stile, it sits 1-1/2\" in."
+    }
+  ],
+  "relatedSlugs": [
+    "best-kitchen-hardware-kits-under-100",
+    "best-mixed-knob-and-pull-bundles",
+    "best-rental-flipper-bulk-hardware",
+    "cabinet-pull-placement-diagram-shaker"
+  ]
+}

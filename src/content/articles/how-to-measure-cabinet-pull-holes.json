@@ -1,0 +1,241 @@
+{
+  "id": 48,
+  "slug": "how-to-measure-cabinet-pull-holes",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "How to Measure Cabinet Pull Holes Center-to-Center",
+  "metaDescription": "Learn the exact center-to-center (CC) method to measure existing cabinet pull holes in inches and millimeters—avoiding costly overall-length mistakes.",
+  "primaryKeyword": "how to measure cabinet pull holes",
+  "secondaryKeywords": [
+    "how to measure cabinet pull holes",
+    "pulls and hole centers guide",
+    "Digital Caliper / Tape Measure specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to measure cabinet pull holes\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Digital Caliper / Tape Measure",
+    "Amerock 5\" (128mm) Pull"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2mm) to 12\" (305mm) CC",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "304 Stainless / Zinc Alloy / Brass",
+    "overlayOrLoad": "3/4\" Doors & 1-1/2\" Drawer Stacks",
+    "bestFit": "Existing Bore Retrofits & New Jigs"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "6 min read",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To measure cabinet pull holes, remove the existing handle and measure from the exact center of the left screw bore to the exact center of the right screw bore (center-to-center, or CC). Read the span in both inches and millimeters—ignoring overall bar length—because a 1/16-inch or 3mm discrepancy will prevent replacement screws from threading cleanly.",
+  "products": [
+    {
+      "name": "NEIKO 01407A 6-Inch Stainless Steel Digital Caliper",
+      "badge": "Best Measuring Tool",
+      "bestFor": "Pinpointing 96mm vs 4-inch and 128mm vs 5-inch hole centers without tape-hook play",
+      "centerToCenter": "0–150mm (0–6\") Range",
+      "material": "Hardened Stainless Steel",
+      "finish": "Brushed Satin Stainless",
+      "priceRange": "$22–$30",
+      "keySpecs": [
+        "0.01mm / 0.0005\" resolution with instant inch/fraction/mm toggle",
+        "±0.02mm (±0.001\") accuracy across 0–6\" jaws",
+        "Inside jaws verify edge-to-edge bore spacing cleanly"
+      ],
+      "pros": [
+        "Converts 3-3/4\" (96mm) and 5-1/16\" (128mm) on one LCD readout",
+        "Eliminates framing-tape hook slop and visual parallax"
+      ],
+      "cons": [
+        "6\" reach stops short of 192mm and 305mm appliance pulls"
+      ],
+      "analysis": "A riveted framing-tape hook shifts by up to 1/32\" to compensate for inside and outside readings, which easily skews a cabinet bore check. The NEIKO 01407A removes that guesswork with hardened stainless inside jaws and one-button conversion between fractions (to 1/128\"), decimal inches, and millimeters. When checking older kitchens where 3-3/4\" (96mm) pulls mimic 4\" (101.6mm) spacing, seeing the exact millimeter value prevents a wasted batch order. Zeroing the jaws across a #8-32 screw shank (0.164\" / 4.17mm) lets you measure directly between installed posts up to 150mm, though 192mm and 305mm bar pulls still require a rigid steel rule.",
+      "queryUS": "NEIKO 01407A 6 inch digital caliper stainless steel",
+      "queryES": "NEIKO 01407A calibre digital acero inoxidable 150mm"
+    },
+    {
+      "name": "Amerock Candler 5-1/16\" (128mm) Center-to-Center Cabinet Pull",
+      "badge": "Best Replacement Fit",
+      "bestFor": "Retrofitting standard 128mm (nominal 5-inch) cabinet bores cleanly",
+      "centerToCenter": "5-1/16\" (128mm) CC",
+      "material": "Solid Zinc Die-Cast",
+      "finish": "Satin Nickel / Matte Black / Champagne Bronze",
+      "priceRange": "$7–$11",
+      "keySpecs": [
+        "128mm (5-1/16\") CC with 6-3/8\" overall length",
+        "1-1/4\" (32mm) projection for knuckle clearance",
+        "Includes #8-32 x 1\" and 1-1/2\" machine screws"
+      ],
+      "pros": [
+        "Flared rectangular feet cover paint rings from old handles",
+        "Dual-length #8-32 screws fit 3/4\" doors and double-front drawers"
+      ],
+      "cons": [
+        "Does not drop into legacy 5\" exact (127mm) custom bores without easing"
+      ],
+      "analysis": "Once you confirm an existing 5-1/16\" (128mm) bore pattern, the Amerock Candler offers a dependable retrofit fit. Many listings label 128mm pulls simply as \"5-inch,\" hiding the 1mm difference from true 127mm custom hardware. Amerock specifies both metric and imperial CC dimensions clearly and builds the Candler with an 11/16\" wide pedestal foot that conceals lacquer ridges and minor tear-out around 3/16\" bores. Its 1-1/4\" projection clears raised-panel drawers comfortably, and shipping with both 1\" and 1-1/2\" #8-32 UNC screws covers 3/4\" doors and stacked drawer fronts without an extra hardware-store run.",
+      "queryUS": "Amerock Candler 5-1/16 inch 128mm cabinet pull",
+      "queryES": "Amerock Candler tirador mueble 128mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "center-to-center-vs-overall-length",
+      "heading": "Center-to-Center vs. Overall Length: Why Hardware Orders Fail",
+      "level": 2,
+      "paragraphs": [
+        "Every two-post cabinet pull is sized by its center-to-center (CC) measurement—the exact straight-line distance from the center axis of one threaded post to the center axis of the other. Overall length includes decorative overhangs or bar extensions past the posts and changes from style to style.",
+        "A 128mm (5-1/16\") European bar pull typically measures 6-1/4\" to 7-1/2\" overall, whereas an arched cup pull on the exact same 128mm bore might span only 5-3/4\" end to end. Buying replacements by overall length causes misaligned screws that force dowel-plug patching and touch-up paint."
+      ],
+      "callout": {
+        "label": "Field Rule",
+        "text": "Never measure an installed pull from outside post edge to outside post edge without subtracting one post diameter. Measure the bare 3/16\" bores on the inside of the door instead."
+      }
+    },
+    {
+      "id": "step-by-step-measurement-method",
+      "heading": "How to Measure Existing Cabinet Pull Holes Accurately",
+      "level": 2,
+      "paragraphs": [
+        "Unscrewing one handle takes thirty seconds and eliminates parallax error from beveled posts. Standard US cabinetry uses a 3/16\" (4.8mm) or 13/64\" (5mm) through-bore so #8-32 or M4 screws seat with minimal slop. Because eyeballing the dead center of an empty hole invites a 1/16\" drift, use an edge-to-edge reference instead."
+      ],
+      "bullets": [
+        "Burn-an-inch tape method: Align the 1\" mark of a rigid tape on the left edge of hole one, read the left edge of hole two, and subtract 1\". Left-edge to left-edge equals exact center-to-center.",
+        "Digital caliper method: Measure between the inside edges of both bores and add one bore diameter (typically 4.8mm or 3/16\"), or zero the caliper on a matching drill shank first.",
+        "Installed-pull backup: If a stripped screw blocks removal, measure the gap between the inner post faces and add one post width."
+      ]
+    },
+    {
+      "id": "imperial-metric-conversion-chart",
+      "heading": "Standard US Imperial & Metric Pull Hole Center Chart",
+      "level": 2,
+      "paragraphs": [
+        "Pre-2000 American kitchens largely used fractional inch centers (3\" and 3-1/2\"), while modern frameless and semi-custom lines follow 32mm European increments (96mm, 128mm, 160mm, 192mm). Rounded retail box labels often obscure critical millimeter offsets."
+      ],
+      "table": {
+        "headers": [
+          "Metric CC",
+          "Exact Inch Equivalent",
+          "US Retail Label",
+          "Typical Cabinet Application"
+        ],
+        "rows": [
+          [
+            "76.2mm",
+            "3\"",
+            "3-Inch Pull",
+            "Legacy face-frame doors & 12\"–15\" drawers"
+          ],
+          [
+            "88.9mm",
+            "3-1/2\"",
+            "3-1/2-Inch Pull",
+            "Vintage inset doors & utility drawers"
+          ],
+          [
+            "96mm",
+            "3-3/4\" (3.78\")",
+            "3-3/4\" or 96mm (NOT 4\")",
+            "15\"–21\" base doors & upper wall doors"
+          ],
+          [
+            "101.6mm",
+            "4\"",
+            "4-Inch Pull",
+            "Transitional US pulls (5.6mm wider than 96mm)"
+          ],
+          [
+            "128mm",
+            "5-1/16\" (5.04\")",
+            "5\" Nominal or 128mm",
+            "21\"–30\" drawers & tall pantry doors"
+          ],
+          [
+            "160mm",
+            "6-5/16\" (6.30\")",
+            "6-1/4\" or 160mm",
+            "24\"–33\" pot-and-pan drawers"
+          ],
+          [
+            "192mm",
+            "7-9/16\" (7.56\")",
+            "7-1/2\" or 192mm",
+            "30\"–36\" deep drawers & tall pantry slabs"
+          ],
+          [
+            "224mm",
+            "8-13/16\" (8.82\")",
+            "8-3/4\" or 224mm",
+            "36\"–42\" island drawers"
+          ],
+          [
+            "256mm",
+            "10-1/16\" (10.08\")",
+            "10\" Nominal or 256mm",
+            "Wide island banks & pantry towers"
+          ],
+          [
+            "305mm",
+            "12\"",
+            "12-Inch Appliance Pull",
+            "Panel-ready dishwashers & fridge columns"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "96mm-vs-4-inch-and-128mm-traps",
+      "heading": "Avoiding the 96mm vs. 4-Inch and 128mm vs. 5-Inch Traps",
+      "level": 3,
+      "paragraphs": [
+        "The most common hardware return happens when installers measure a 96mm pull hastily and round up to 4 inches. Because 96mm equals 3.78\" (roughly 3-3/4\") and 4\" equals 101.6mm, that 5.6mm gap prevents both screws from threading without mangling the wood.",
+        "A tighter trap sits at 5 inches: 128mm equals 5-1/16\" (5.039\"), whereas a true 5\" imperial pull is 127mm. That 1mm difference binds machine screws sideways on CNC-bored 3/16\" holes and chips lacquered finishes."
+      ]
+    },
+    {
+      "id": "screw-threads-length-and-stile-math",
+      "heading": "Screw Threads, Drawer Thickness Math, and Hinge Clearance",
+      "level": 2,
+      "paragraphs": [
+        "US brands like Amerock and Liberty typically tap pull posts for #8-32 UNC screws, while European and many Amazon-direct bar pulls use M4 x 0.7 metric threads. Never force an M4 screw into a #8-32 post—the pitch mismatch strips soft zinc castings.",
+        "Calculate screw length by adding cabinet thickness to 1/4\" of thread engagement: 3/4\" doors take 1\" screws, while double-front drawers (5/8\" box plus 3/4\" face) need 1-1/2\" to 1-3/4\" screws. On new Shaker doors, check 35mm hinge cup clearance (3–6mm K tab, 12–13mm bore depth) before drilling narrow stiles."
+      ],
+      "callout": {
+        "label": "Drawer Proportion Rule",
+        "text": "On undrilled cabinetry, follow the 1/3 width rule: pair 24\" drawers with 7-9/16\" (192mm) pulls and 30\"–36\" drawers with 8-13/16\" (224mm) to 10-1/16\" (256mm) pulls."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I replace 3-inch (76mm) cabinet pulls with 3-3/4-inch (96mm) pulls without patching holes?",
+      "answer": "Only if the replacement hardware includes a wide backplate that covers the old 3-inch bores. Standard 96mm pulls sit 20mm wider, leaving original holes visible unless you fill and repaint."
+    },
+    {
+      "question": "What drill bit size eases a 1mm hole mismatch without showing?",
+      "answer": "Standard #8-32 and M4 screws measure roughly 4.1mm across threads inside 3/16\" (4.76mm) factory holes. Stepping up to a 13/64\" (5.16mm) or 7/32\" (5.56mm) bit clears a 1mm offset while staying hidden under 3/8\" pull bases."
+    },
+    {
+      "question": "How do I convert an inch tape reading to millimeters for pull shopping?",
+      "answer": "Measure left-edge to left-edge using the burn-an-inch method, then multiply decimal inches by 25.4. For example, 3-3/4\" (3.75\") × 25.4 = 95.25mm, confirming a standard 96mm pull."
+    },
+    {
+      "question": "Should cabinet doors and drawers use the same pull hole center?",
+      "answer": "Not necessarily. Builders often mount 96mm or 128mm pulls vertically on doors and step up to 160mm, 192mm, or 256mm pulls horizontally on wide drawers to preserve the 1/3 visual proportion."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "best-5-inch-128mm-cabinet-pulls"
+  ]
+}

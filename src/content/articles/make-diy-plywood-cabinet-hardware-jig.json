@@ -1,0 +1,169 @@
+{
+  "id": 178,
+  "slug": "make-diy-plywood-cabinet-hardware-jig",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "How to Make a DIY Plywood Hardware Jig (vs Buying)",
+  "metaDescription": "Build a dead-accurate L-shaped scrap-plywood jig for a 6-door bathroom vanity—and know why 40-door kitchens justify hardened steel bushings.",
+  "primaryKeyword": "diy cabinet hardware jig template",
+  "secondaryKeywords": [
+    "diy cabinet hardware jig template",
+    "drilling jigs and tools guide",
+    "Kreg KHI-PULL specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"diy cabinet hardware jig template\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-PULL"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2mm), 3-3/4\" (96mm), 5-1/16\" (128mm)",
+    "screwThread": "#8-32 UNC / M4 x 0.7 (3/16\" Bore)",
+    "material": "3/4\" Baltic Birch vs. Hardened Steel Bushings",
+    "overlayOrLoad": "1-1/8\"–1-1/4\" Typical Shaker Stile Center",
+    "bestFit": "6-Door Vanities (DIY) vs. 40-Door Kitchens (Bought)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min read",
+  "wordCount": 1336,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To build an accurate DIY cabinet hardware jig, glue and brad-nail a flat 3/4-inch Baltic birch face plate at 90 degrees to a 1-1/2-inch alignment fence, then bore 3/16-inch guide holes on a drill press. A shop-made plywood template handles a 6-door bathroom vanity cleanly, whereas a 40-door kitchen wears out wooden bore walls and justifies hardened steel bushings like the Kreg KHI-PULL.",
+  "products": [
+    {
+      "name": "Kreg KHI-PULL Cabinet Hardware Jig",
+      "badge": "Best Hardened-Steel Upgrade",
+      "bestFor": "Whole-kitchen remodels with 20+ doors and mixed center-to-center pull sizes",
+      "centerToCenter": "Single Knob, 2-1/2\", 3\", 3-1/2\", 4\", 4-1/2\", 5\" / 64mm, 96mm, 128mm",
+      "material": "Glass-Reinforced Polycarbonate/ABS with Hardened Steel Drill Guides",
+      "finish": "Kreg Blue / Knurled Steel Bushings",
+      "priceRange": "$28–$35",
+      "keySpecs": [
+        "Two movable 3/16\" (4.5mm–5mm) hardened-steel drill guides resist bit flute wear",
+        "Edge guide indexes from 1\" to 5\" (25mm to 127mm) with built-in imperial and metric scales",
+        "Reversible edge stop flips left-to-right without loosening or re-measuring stile offsets"
+      ],
+      "pros": [
+        "Zero hole wall elongation even after drilling 80+ holes across a 40-door kitchen",
+        "Adjusts in seconds between 96mm upper doors and 128mm base drawers"
+      ],
+      "cons": [
+        "3/16\" drill bit sold separately; maximum 5\" (128mm) span won't cover 160mm or 192mm appliance pulls",
+        "Requires firm hand pressure or a light clamp on slick lacquered finishes"
+      ],
+      "analysis": "When your project grows beyond a single bathroom vanity, the Kreg KHI-PULL quickly pays back its $30 price tag by eliminating the two biggest flaws of scrap plywood templates: oval hole wear and single-size lock-in. Two movable hardened-steel bushings accept a standard 3/16\" brad-point bit, keeping the bit perpendicular to the door stile even on the eightieth hole of a full kitchen install. Dual imperial and metric scales run along the polycarbonate spine, indexing cleanly to 2-1/2\", 3\", 3-1/2\", 4\", 4-1/2\", and 5\" centers alongside 64mm, 96mm, and 128mm metric pulls without math conversions. An adjustable edge stop locks anywhere from 1\" to 5\" off the rail or stile edge, and flipping the jig upside down mirrors left-hand and right-hand doors identically. Note that the KHI-PULL tops out at 5\" (128mm) center-to-center—if your island uses 6-5/16\" (160mm) or 7-9/16\" (192mm) pulls, you will still need to step up to a wider aluminum bar jig or strike a dedicated layout line.",
+      "queryUS": "Kreg KHI-PULL cabinet hardware jig",
+      "queryES": "Kreg KHI-PULL plantilla tiradores armarios"
+    }
+  ],
+  "sections": [
+    {
+      "id": "l-shaped-plywood-jig-anatomy",
+      "heading": "Building a Reversible L-Shaped Scrap Plywood Template",
+      "level": 2,
+      "paragraphs": [
+        "Skip flat cardboard or thin masonite templates—they flex under drill pressure and lack a positive reference shoulder against the door edge. A shop-built L-shaped jig needs just two dead-flat offcuts of 3/4\" void-free Baltic birch or maple plywood: a 4\" x 9\" face plate and a 1-1/2\" x 9\" side fence. Joint both mating edges crisp and square, apply a light bead of PVA wood glue, and lock the fence flush along one long edge of the face plate using 18-gauge brads or #8 x 1-1/4\" screws driven away from your drill zones.",
+        "For symmetrical two-hole pulls on left and right cabinet doors, add a second perpendicular stop block—or simply mark both faces clearly—so the template becomes reversible. On a Shaker door with 2-1/4\" stiles, drilling your first pull hole 2\" up from the bottom edge and the second hole 3-3/4\" (96mm) above it lets you flip the same L-jig onto the opposite door stile, registering against the side and bottom rails identically every single time."
+      ],
+      "callout": {
+        "label": "Shop Tip: Relieve the Inside Corner",
+        "text": "Before gluing your L-fence onto the face plate, run a quick 1/8\" x 1/8\" chamfer along the inside corner of the fence. Sawdust and paint beads accumulate in sharp 90-degree corners and throw your stile registration off by 1/32\" across a row of doors."
+      }
+    },
+    {
+      "id": "center-to-center-layout-math",
+      "heading": "Exact Hole-Center Layout Math and Screw Sizing",
+      "level": 2,
+      "paragraphs": [
+        "Always bore your DIY template holes on a drill press using a sharp 3/16\" (4.8mm) bit—never a handheld drill, which introduces slight angular wander directly into your master guide. Why 3/16\"? Cabinet pulls ship with either #8-32 UNC machine screws (major diameter 0.164\") or metric M4 x 0.7 screws (major diameter 4mm / 0.157\"). Drilling a 3/16\" (0.1875\") clearance hole provides roughly 0.023\" to 0.030\" of forgiving wiggle room so minor wood movement never binds a pull post, while remaining narrow enough to disappear cleanly behind a 5/16\" pull base.",
+        "Watch metric-to-inch rounding errors closely before marking centerlines on your plywood template. A 96mm pull measures 3-3/4\" (actually 3.78\"), not 4\" (101.6mm)—confusing the two leaves a 5.6mm mismatch that forces you to oval out finished cabinet doors with a round file. Similarly, 128mm equals 5-1/16\" (5.04\"), 160mm equals 6-5/16\" (6.30\"), and 192mm equals 7-9/16\" (7.56\"). Verify screw lengths before installation too: standard 3/4\" cabinet doors take 1\" machine screws, whereas drawer fronts screwed through a 3/4\" false front plus a 3/4\" drawer box require 1-1/2\" to 1-3/4\" #8-32 breakaway or truss-head screws."
+      ],
+      "bullets": [
+        "3\" nominal pull = 76.2mm exact center-to-center",
+        "3-3/4\" (96mm) pull = 3.78\" exact — never round up to 4\" (101.6mm)",
+        "5-1/16\" (128mm) pull = 5.04\" exact center-to-center",
+        "6-5/16\" (160mm) pull = 6.30\" exact center-to-center"
+      ]
+    },
+    {
+      "id": "plywood-wear-vs-hardened-steel",
+      "heading": "Why Wood Jigs Drift After 15 Holes (Vanity vs. Full Kitchen)",
+      "level": 2,
+      "paragraphs": [
+        "A freshly bored Baltic birch jig is dead-accurate on hole one and stays tight through all twelve holes of a 6-door bathroom vanity. Push that same unbushed wooden jig into a 40-door, 18-drawer kitchen remodel, however, and spinning twist-bit flutes gradually wallow out the 3/16\" plywood bores into slight ovals. By door twenty-five, a 1/16\" drift in the jig wall shows up visually whenever two adjacent upper cabinet pulls sit side by side across a 1/8\" center reveal.",
+        "If you want to keep a shop-built wooden template accurate long-term, press cheap 3/16\" ID steel drill bushings into oversized 3/8\" bores with CA glue—or step straight into a purpose-built tool like the Kreg KHI-PULL when tackling whole-room millwork."
+      ],
+      "table": {
+        "headers": [
+          "Template Option",
+          "Guide Bore Material",
+          "Accuracy Drift Point",
+          "Max Pull Span",
+          "Best Project Fit"
+        ],
+        "rows": [
+          [
+            "DIY 3/4\" Baltic Birch L-Jig",
+            "Unlined Plywood",
+            "15–20 Holes",
+            "Custom (Single Size)",
+            "4–6 Door Bathroom Vanity"
+          ],
+          [
+            "DIY Plywood + Steel Bushings",
+            "Pressed 3/16\" Steel",
+            "100+ Holes",
+            "Custom (Single Size)",
+            "1-Size Production Runs"
+          ],
+          [
+            "Kreg KHI-PULL Jig",
+            "Hardened Steel Guides",
+            "1,000+ Holes",
+            "5\" (128mm)",
+            "40-Door Mixed-Size Kitchen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "drilling-technique-prevent-tearout",
+      "heading": "Zero-Blowout Drilling Sequence on Painted Doors",
+      "level": 2,
+      "paragraphs": [
+        "Even the straightest jig cannot prevent veneer tearout on the exit side if you punch a dull twist bit through a painted maple rail unsupported. Clamp your plywood jig—or hold a Kreg KHI-PULL firmly against its non-slip pads—against the show face of the door while pressing a scrap pine or MDF backer block tightly behind the exit point. Always drill from the painted front face inward toward the backer block rather than drilling blind from the inside out.",
+        "Swap standard split-point metal twist bits for a sharp 3/16\" brad-point wood bit. Its outer spurs shear wood fibers cleanly before the center point exits, leaving a crisp entry and exit rim without chipping factory catalyzed lacquer or lifting thermofoil edges."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What size drill bit should I bore into a DIY cabinet hardware jig?",
+      "answer": "Bore your template guide holes with a sharp 3/16\" (4.8mm) bit on a drill press. Standard #8-32 UNC (0.164\") and M4 (0.157\") cabinet screws pass easily through a 3/16\" hole with just enough clearance to align pull posts without shifting visibly."
+    },
+    {
+      "question": "How many doors can a plywood hardware jig drill before losing accuracy?",
+      "answer": "An unlined 3/4\" Baltic birch jig holds clean tolerances for roughly 15 to 20 holes—more than enough for a 6-door bathroom vanity. Beyond 20 holes, bit flutes widen the wood bore walls unless you glue in steel drill bushings or switch to a hardened-guide jig like the Kreg KHI-PULL."
+    },
+    {
+      "question": "Where should pulls sit on five-piece Shaker cabinet doors?",
+      "answer": "Center the pull horizontally across the vertical stile width (for example, 1-1/8\" in on a 2-1/4\" stile) and align the bottom screw hole flush with the inside edge of the bottom horizontal rail, or set 1\" to 1-1/4\" above the door's bottom edge for comfortable grip clearance."
+    },
+    {
+      "question": "Why shouldn't I use 4-inch jig spacing for 96mm cabinet pulls?",
+      "answer": "96mm converts to 3.78 inches (roughly 3-3/4\"), whereas 4 inches equals 101.6mm. Drilling 4-inch centers for a 96mm pull leaves the holes 5.6mm (nearly 1/4\") too far apart, forcing you to ream finished doors sideways to thread the screws."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "kreg-khi-slide-drawer-jig-review"
+  ]
+}

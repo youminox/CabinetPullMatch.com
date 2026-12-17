@@ -1,0 +1,216 @@
+{
+  "id": 148,
+  "slug": "lazy-susan-corner-hinge-troubleshooting",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Fix Drooping Lazy-Susan Corner Cabinet Doors",
+  "metaDescription": "Understand the two-hinge timing system (170° cabinet hinge + 60° center bi-fold hinge) and adjust gap symmetry without pinching fingers.",
+  "primaryKeyword": "adjust lazy susan cabinet door hinges",
+  "secondaryKeywords": [
+    "adjust lazy susan cabinet door hinges",
+    "cabinet hinges and overlays guide",
+    "Blum 170° + 60° Hinge Kit specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"adjust lazy susan cabinet door hinges\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum 170° + 60° Hinge Kit"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup / 45mm Screw Pattern",
+    "screwThread": "#6 x 5/8\" Wood / 5mm Euro",
+    "material": "Nickel-Plated Stamped Steel",
+    "overlayOrLoad": "170° Primary + 60° Bi-Fold",
+    "bestFit": "90° L-Shaped Corner Lazy Susans"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "8 min read",
+  "wordCount": 1734,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To adjust lazy susan cabinet door hinges without causing finger-pinching gaps, always tune the two-hinge system in strict order. First, level and plumb the anchor door (Door 1) using the height and side cams on the 170-degree cabinet hinges. Second, use the height, lateral, and depth screws on the 60-degree center bi-fold hinges to square Door 2 and set an even 3mm (1/8-inch) center seam.",
+  "products": [
+    {
+      "name": "Blum 170° + 60° Hinge Kit (CLIP top 71T6550 + 79T8500.10)",
+      "badge": "OEM Replacement Kit",
+      "bestFor": "Rebuilding sagging 90-degree L-shaped lazy-susan bi-fold doors",
+      "centerToCenter": "35mm cup bore / 45mm flange screw centers",
+      "material": "Nickel-plated zinc and stamped steel",
+      "finish": "Nickel",
+      "priceRange": "$28–$42",
+      "keySpecs": [
+        "Two 170° CLIP top cabinet hinges + two 60° center bi-fold hinges",
+        "Includes 0mm cam mounting plates for frameless or face-frame blocks",
+        "Independent 3-way cam adjustment on both hinge pairs"
+      ],
+      "pros": [
+        "Zero-protrusion 170° opening clears adjacent drawer pulls cleanly",
+        "Snap-on CLIP mechanism lets you lift both joined doors off in 10 seconds"
+      ],
+      "cons": [
+        "Standard 71T6550 and 79T8500.10 kits are self-closing without integrated soft-close",
+        "Requires 12.6mm minimum cup depth; check 5/8-inch doors carefully"
+      ],
+      "analysis": "The Blum 170° + 60° Hinge Kit is the benchmark hardware set found inside most mid-to-high-end US kitchen corner cabinets. The pair of 71T6550 170-degree cabinet hinges anchors the first leaf to the box while swinging past 90 degrees so the inner lazy-susan trays can spin unobstructed. Between the two leaves, the 79T8500.10 60-degree bi-fold hinges hold the doors at a crisp 90-degree right angle when shut and fold them flat when open. Both hinge sets feature ±2mm vertical cam plates and precision eccentric side and depth screws, which eliminates the trial-and-error loosening of mounting plates that causes stripped screw holes.",
+      "queryUS": "Blum 170 60 lazy susan corner cabinet hinge kit",
+      "queryES": "bisagra rinconera Blum 170 60 grados"
+    },
+    {
+      "name": "Blum CLIP top BLUMOTION 155° + 60° Soft-Close Corner Hinge Set",
+      "badge": "Soft-Close Upgrade",
+      "bestFor": "Eliminating door slam and finger-trap snap on busy corner cabinets",
+      "centerToCenter": "35mm cup bore / 45mm flange screw centers",
+      "material": "Nickel-plated steel with integrated fluid damper",
+      "finish": "Nickel",
+      "priceRange": "$45–$62",
+      "keySpecs": [
+        "155° zero-protrusion BLUMOTION hinges + 60° center bi-fold hinges",
+        "Built-in deactivation switch for lighter or smaller corner doors",
+        "Fits 16mm to 22mm (5/8\" to 7/8\") door thickness"
+      ],
+      "pros": [
+        "Slows the final 30 degrees of travel so the center seam cannot snap onto fingers",
+        "Zero-protrusion cup geometry fits tight pull-out trays without side clearance loss"
+      ],
+      "cons": [
+        "Slightly tighter 155° swing than 170° on thick adjacent appliances or deep pulls",
+        "Costs roughly 50% more than non-damped kits"
+      ],
+      "analysis": "If standard spring-loaded lazy-susan doors slam violently against the center frame or pinch knuckles during the last two inches of closure, upgrading the box-side hinges to Blum's 155-degree BLUMOTION zero-protrusion model solves the issue cleanly. The integrated fluid damper slows the combined momentum of both leaves before the 60-degree center hinge snaps the inner leaf into place. Note that 155-degree hinges require verifying adjacent cabinet pull projection; if neighboring drawers use 1-1/2-inch tall bar pulls right next to the corner stile, stick with the wider 170-degree arm.",
+      "queryUS": "Blum 155 degree soft close lazy susan hinge kit",
+      "queryES": "bisagra Blumotion 155 grados mueble esquinero"
+    }
+  ],
+  "sections": [
+    {
+      "id": "two-hinge-kinematics",
+      "heading": "Why Lazy-Susan Doors Need a Two-Hinge Timing System",
+      "level": 2,
+      "paragraphs": [
+        "A 36-inch by 36-inch L-shaped corner base cabinet creates a unique mechanical problem: two separate door leaves—typically 10-1/2 to 12 inches wide each—must lock together at a 90-degree inside corner when closed, yet fold completely out of the opening so kidney-shaped or pie-cut rotating trays can clear the doorway. Standard 110-degree European hinges cannot do either job.",
+        "Instead, cabinetmakers pair two distinct hinge geometries that act like a two-stage linkage. First, a wide-angle 170-degree hinge connects Door 1 (the anchor leaf) to the cabinet wall or face-frame block. Because it swings roughly 80 degrees past perpendicular, Door 1 clears the opening entirely. Second, a specialized 60-degree bi-fold hinge joins Door 1 to Door 2 along their vertical meeting stile. Unlike ordinary flat hinges, the 60-degree hinge naturally rests at a 90-degree fold when shut and opens outward toward parallel as you pull Door 2."
+      ],
+      "callout": {
+        "label": "Carpentry Physics",
+        "text": "Door 1's 170-degree hinges carry 100% of the cantilevered load for both doors. On solid-wood 3/4-inch shaker doors (9 to 13 lbs combined), that moment arm pulls straight outward on the top cabinet mounting plate—which is why lazy-susan doors droop faster than any other cabinet in the kitchen."
+      }
+    },
+    {
+      "id": "cup-boring-and-screw-math",
+      "heading": "35mm Cup Boring, K-Tabs, and Screw Depth Specs",
+      "level": 2,
+      "paragraphs": [
+        "Before grabbing a #2 Pozidriv screwdriver, confirm the existing hardware is seated inside proper 35mm bores. Both the 170-degree and 60-degree hinges require a 35mm (1-3/8-inch) cup hole bored 12.5mm to 13mm deep—dangerously close to blowing through a standard 19mm (3/4-inch) stile if the Forstner bit stop collar slips.",
+        "Edge setback (known as the K-tab or boring distance) differs between the two positions. On the 170-degree cabinet hinge, K is normally 3mm to 6mm depending on door overlay. On the 60-degree center bi-fold hinge, K is typically 4mm to 6mm on Door 2, while the mounting plate attaches to the back face of Door 1 at a fixed 37mm centerline from the door edge. For fastening, solid hardwood frames use #6 x 5/8-inch deep-thread screws, while frameless 32mm boxes rely on 5mm Euro system screws or expanding nylon dowels."
+      ]
+    },
+    {
+      "id": "step-by-step-adjustment-sequence",
+      "heading": "5-Step Sequence to Level Doors and Eliminate Finger-Pinch Gaps",
+      "level": 2,
+      "paragraphs": [
+        "Adjusting the center bi-fold hinge before squaring the anchor door guarantees frustration. Every turn on the 170-degree cabinet hinge shifts the position of both leaves simultaneously, so lock Door 1 square to the cabinet first, then tune Door 2 off that baseline."
+      ],
+      "bullets": [
+        "1. Anchor Check & Third-Hinge Rule: Test the top 170-degree mounting plate for wiggle. If 5mm Euro screws spin in stripped particleboard, glue in hardwood toothpicks or install 8mm brass repair inserts. Doors taller than 36 inches or heavier than 14 lbs need a third 170-degree hinge mounted 4 inches below the top hinge.",
+        "2. Set Vertical Height on the 170° Hinges: Turn the eccentric cam screw (or loosen the vertical slot screws) on both 170-degree plates equally until the top rail of Door 1 sits dead level with the adjacent base cabinet door—usually maintaining a 1/8-inch (3mm) reveal below the countertop overhang.",
+        "3. Plumb Door 1 Side-to-Side: Turn the lateral screw (closer to the door edge on most CLIP top arms) on the top 170-degree hinge clockwise or counterclockwise to pull the sagging corner up. Check that the vertical gap between Door 1 and the adjacent drawer bank stays uniform from top to bottom.",
+        "4. Square the Center Bi-Fold Seam on the 60° Hinges: Now move to the middle joint. Use the height cam on the 60-degree plates so the bottom rails of Door 1 and Door 2 align flush. Next, adjust the lateral screw on the 60-degree hinge arm until the center vertical gap measures an even 2.5mm to 3mm (roughly 3/32\" to 1/8\") from top to bottom—narrow enough that fingertips cannot wedge inside during closure.",
+        "5. Fine-Tune Depth (In/Out) for Flush Faces: Use the rear depth cam on both hinge sets to pull the closed doors flush with neighboring cabinet faces without rubbing the face frame or bottom lazy-susan shelf lip."
+      ]
+    },
+    {
+      "id": "symptom-diagnostic-table",
+      "heading": "Lazy-Susan Hinge Symptom and Adjustment Reference Table",
+      "level": 2,
+      "paragraphs": [
+        "Use this diagnostic matrix to match the exact visual misalignment on your corner cabinet to the specific hinge and screw axis that corrects it."
+      ],
+      "table": {
+        "headers": [
+          "Observed Symptom",
+          "Likely Mechanical Cause",
+          "Target Hinge",
+          "Screw Axis & Direction",
+          "Target Spec / Reveal"
+        ],
+        "rows": [
+          [
+            "Outer leaf (Door 2) drags on lower shelf or cabinet rail",
+            "Top 170° mounting plate pulled loose or top lateral cam backed out",
+            "170° Cabinet Hinge (Top)",
+            "Tighten plate anchors; turn lateral screw to pull Door 1 toward hinge side",
+            "2mm–3mm bottom clearance above rail"
+          ],
+          [
+            "V-shaped center gap (wide at top, touching at bottom)",
+            "60° center hinges have uneven side overlay top-to-bottom",
+            "60° Bi-Fold Hinge (Top & Bottom)",
+            "Turn top 60° lateral screw inward to narrow top center seam",
+            "Parallel 2.5mm–3mm (1/8\") center gap"
+          ],
+          [
+            "Fingers get pinched in center seam while closing",
+            "Center depth gap too tight or doors lack soft-close damping",
+            "60° Bi-Fold Hinge",
+            "Back out 60° depth cam 1–1.5mm to prevent leaf-to-leaf edge binding",
+            "3mm uniform gap; consider 155° BLUMOTION"
+          ],
+          [
+            "Door 2 sits 1/4\" lower than Door 1 at center seam",
+            "Vertical height cam slipped on one of the center 60° plates",
+            "60° Bi-Fold Hinge (Both)",
+            "Turn 60° height cams clockwise equally to raise Door 2",
+            "0mm step across top & bottom rails"
+          ],
+          [
+            "Door 2 slams into neighboring cabinet pull when opening",
+            "110° or 120° hinge mistakenly installed instead of 170°",
+            "170° Cabinet Hinge",
+            "Replace box-side hinges with true 170° zero-protrusion units",
+            "Full 165°–170° swing clearance"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pozidriv-vs-phillips",
+      "heading": "Why Using a #2 Phillips Bit Strips European Hinge Cams",
+      "level": 2,
+      "paragraphs": [
+        "Most European concealed hinges—including Blum, Salice, and Grass—machine their adjustment cams with a #2 Pozidriv (PZ2) recess rather than a standard US #2 Phillips (PH2). A Phillips tip tapers sharply and rides up out of a PZ2 recess under torque, chewing up the soft zinc eccentric cams in two or three turns.",
+        "Keep a dedicated PZ2 driver bit in your kitchen tool drawer before adjusting older lazy-susan hardware. If a previous owner already rounded out the lateral cam on a 60-degree hinge, individual replacement hinges snap onto the existing 35mm bore and mounting plate in under five minutes without re-drilling the door."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my lazy-susan cabinet door keep drooping a few weeks after I adjust it?",
+      "answer": "Repeated drooping almost always means the top 170-degree mounting plate screws are shifting inside the cabinet side panel, or the combined door weight exceeds what two hinges can carry. Check whether the 5mm Euro screws wiggle in particleboard; if so, switch to 8mm nylon knock-in dowels or add a third 170-degree hinge roughly 4 inches below the top hinge to split the cantilevered load."
+    },
+    {
+      "question": "Can I replace just the center 60-degree hinges without swapping the 170-degree cabinet hinges?",
+      "answer": "Yes, as long as you match the brand and series so the 35mm cup geometry and mounting plate offsets align. Mixing a Blum 60-degree bi-fold hinge with a generic import 170-degree hinge often shifts the closed angle off 90 degrees or creates uneven reveal spacing."
+    },
+    {
+      "question": "What should the center gap between the two bi-fold lazy-susan doors measure?",
+      "answer": "Aim for a consistent 2.5mm to 3mm (roughly 3/32\" to 1/8\") from top rail to bottom rail. Anything tighter than 2mm risks edge-to-edge wood rubbing during summer humidity swings, while gaps wider than 4mm create a deep wedge that traps fingers when the self-closing springs snap shut."
+    },
+    {
+      "question": "How do I stop lazy-susan doors from slamming and pinching fingers?",
+      "answer": "Standard 170-degree plus 60-degree hinge kits snap shut quickly once they cross the last 25 degrees of travel. You can either swap the box-side hinges for Blum CLIP top BLUMOTION 155-degree soft-close hinges or clip a screw-on cabinet damper adapter onto the 170-degree hinge arm."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-lazy-susan-corner-cabinet-hinges"
+  ]
+}

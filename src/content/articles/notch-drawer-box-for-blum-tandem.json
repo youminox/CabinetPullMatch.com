@@ -1,0 +1,228 @@
+{
+  "id": 34,
+  "slug": "notch-drawer-box-for-blum-tandem",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "How to Notch a Drawer Box for Blum TANDEM Slides",
+  "metaDescription": "Exact rear notch dimensions (33mm × 14mm) and 6mm hook-pin bore location required for concealed undermount soft-close glides.",
+  "primaryKeyword": "how to notch drawer for undermount slides",
+  "secondaryKeywords": [
+    "how to notch drawer for undermount slides",
+    "drawer slides and glides guide",
+    "Blum TANDEM 563H + T51.1901 specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to notch drawer for undermount slides\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum TANDEM 563H + T51.1901"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm (1-3/8\") Wide × 13–14mm (1/2\"–9/16\") High Notch",
+    "screwThread": "#6 × 5/8\" Wood Screws (T51.1901) / Ø6mm × 10mm Rear Bore",
+    "material": "Zinc-Plated Steel Runners + Orange Nylon Locking Clips",
+    "overlayOrLoad": "100-lb Static Load / 1/2\"–5/8\" (13–16mm) Side Thickness",
+    "bestFit": "Inset & Overlay Kitchen Drawers with Recessed Bottoms"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "9 min read",
+  "wordCount": 1789,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To notch a drawer box for Blum TANDEM 563H undermount slides, set the bottom panel recess to 13mm (1/2\") and cut a rear corner notch at least 33mm to 35mm (1-5/16\" to 1-3/8\") wide by 13mm to 14mm (1/2\" to 9/16\") tall. Then bore a Ø6mm × 10mm deep hook-pin hole centered 7mm from the inside drawer wall and 11mm above the notch.",
+  "products": [
+    {
+      "name": "Blum TANDEM 563H Plus BLUMOTION + T51.1901 Locking Devices",
+      "badge": "Shop Standard Undermount",
+      "bestFor": "1/2\" to 5/8\" solid wood or Baltic birch drawer boxes requiring full extension and concealed soft-close.",
+      "centerToCenter": "Length-Matched (9\" to 21\" Nominal) / Inside Width = Opening − 42mm",
+      "material": "Roll-Formed Zinc-Plated Steel with Nylon BLUMOTION Damper",
+      "finish": "Zinc",
+      "priceRange": "$42–$58 per pair",
+      "keySpecs": [
+        "100-lb static load capacity with full-extension synchronized steel rollers",
+        "Supports 1/2\" (13mm) to 5/8\" (16mm) drawer side thickness; use 563F for 3/4\" sides",
+        "Includes T51.1901.20 L/R locking clips offering +3mm height and ±1.5mm side adjustment"
+      ],
+      "pros": [
+        "Completely hidden below the 1/2\" recessed drawer bottom",
+        "Tool-free front locking clips let you pull the drawer out in seconds",
+        "Four-way front adjustment corrects minor cabinet squareness issues"
+      ],
+      "cons": [
+        "Requires exact 42mm inside-width deduction and rear corner notches",
+        "Cannot accommodate 3/4\" thick drawer sides without switching to 563F"
+      ],
+      "analysis": "The Blum TANDEM 563H paired with T51.1901 front locking devices remains the benchmark concealed runner in custom US millwork shops. Unlike side-mount ball-bearing slides that sacrifice a full 1 inch of opening width, the 563H mounts directly under the 13mm (1/2\") bottom recess and keys onto the inside faces of the drawer sides. Once the rear notch and 6mm hook-pin bore are machined accurately, installation takes under five minutes per opening. The orange T51.1901 clips thread onto the underside of the front sub-panel using #6 × 5/8\" screws angled into the front rail or pre-bored with a Blum template, giving you smooth thumb-wheel height (+3mm) and side-to-side (±1.5mm) micro-adjustment after the drawer faces are attached.",
+      "queryUS": "Blum TANDEM 563H BLUMOTION T51.1901 locking devices",
+      "queryES": "Blum TANDEM 563H BLUMOTION T51.1901"
+    },
+    {
+      "name": "Blum T65.1600.01 TANDEM Universal Boring Template",
+      "badge": "Essential Shop Jig",
+      "bestFor": "Repeatable 6mm rear hook-pin boring and angled T51.1901 locking device pilot holes without layout errors.",
+      "centerToCenter": "7mm / 11mm Rear Bore Index + Angled Front Clip Guide",
+      "material": "Hardened Steel Bushings in Molded Nylon Body",
+      "finish": "Blum Orange",
+      "priceRange": "$18–$26",
+      "keySpecs": [
+        "Hardened steel drill guide indexes both left and right rear hook-pin bores",
+        "Built-in stop positions 6mm bit at the exact 7mm × 11mm offset from the notch",
+        "Guides pre-drilling for T51.1901 front locking device mounting screws"
+      ],
+      "pros": [
+        "Eliminates cumulative tape-measure drift across multi-drawer kitchens",
+        "Prevents drill bit wander on dense hard maple or white oak drawer backs"
+      ],
+      "cons": [
+        "Requires a separate 6mm brad-point bit and depth stop collar",
+        "Must be clamped firmly when boring narrow sub-fronts"
+      ],
+      "analysis": "Hand-marking 7mm inward and 11mm upward on twenty drawer backs almost guarantees at least one crooked hook pin that prevents the drawer from seating fully. The Blum T65.1600.01 template references directly off the inside drawer wall and the underside of the drawer bottom, forcing a 6mm brad-point bit dead square into the rear panel. Pair it with a 10mm drill stop collar so you never blow through a 1/2\" maple back.",
+      "queryUS": "Blum T65.1600.01 TANDEM template jig",
+      "queryES": "Blum T65.1600.01 plantilla TANDEM"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-undermount-slides-need-a-rear-notch",
+      "heading": "Why Concealed Undermount Slides Require a Rear Notch and Recess",
+      "level": 2,
+      "paragraphs": [
+        "Side-mount ball-bearing glides ride in the open gap between the drawer box and the cabinet wall, so a flat, flush-bottom box drops right in. Concealed undermount runners like the Blum TANDEM 563H tuck underneath the drawer bottom instead. Because the steel runner chassis sits roughly 12.7mm to 14mm tall directly beneath the floor of the box, the bottom panel must be captured in a dado groove set 13mm (1/2\") up from the bottom edge of the drawer sides.",
+        "Without a rear notch cut into the bottom corners of the drawer back panel, the back of the box collides with the rear housing and tilt-adjustment mechanism of the slide before the drawer can close. Cutting out those two rear corners allows the slide body to pass straight under the drawer floor while the integrated steel locking pin engages the back wall cleanly."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Do not confuse bottom recess height with dado depth. Blum requires a 13mm (1/2\") clearance from the bottom edge of the side wall to the underside of the drawer bottom, with a maximum allowable recess of 14mm (9/16\"). Any deeper than 14mm and the rear hook pin will miss its target."
+      }
+    },
+    {
+      "id": "exact-notch-and-hook-bore-dimensions",
+      "heading": "Exact Rear Notch Dimensions and 6mm Hook-Pin Bore Math",
+      "level": 2,
+      "paragraphs": [
+        "Cabinetmakers often see two slightly different notch specs in online plans: 33mm × 14mm versus 35mm × 13mm. Here is why both appear on shop drawings. Older Blum runner profiles and tight CNC routines specify a 33mm (1-5/16\") minimum width and allow up to a 14mm (9/16\") maximum recess height, whereas current Blum TANDEM 563H and 563F technical sheets specify a 35mm (1-3/8\") minimum width and a 13mm (1/2\") standard recess height.",
+        "Cutting each rear corner notch to 35mm wide by 14mm tall (measured from the inside face of the drawer side and the bottom edge of the drawer back) satisfies both specifications simultaneously without weakening the corner joinery. Because the rear back panel normally stops flush with the underside of the bottom panel on flat-back builds, many shops simply rip the back panel 13mm narrower than the drawer sides, eliminating the need to notch at all—provided the bottom panel sits in a continuous dado and is stapled or screwed from underneath."
+      ],
+      "table": {
+        "headers": [
+          "Machining Feature",
+          "Metric Spec (mm)",
+          "Imperial Equivalent",
+          "Reference Edge",
+          "Tolerance / Limit"
+        ],
+        "rows": [
+          [
+            "Bottom Recess (Side Dado)",
+            "13mm (14mm max)",
+            "1/2\" (9/16\" max)",
+            "Bottom edge of drawer side to underside of bottom",
+            "+1mm / -0mm max"
+          ],
+          [
+            "Rear Corner Notch Width",
+            "33mm min (35mm spec)",
+            "1-5/16\" to 1-3/8\"",
+            "Measured inward from inside face of drawer side",
+            "Cannot be narrower than 33mm"
+          ],
+          [
+            "Rear Corner Notch Height",
+            "13mm to 14mm",
+            "1/2\" to 9/16\"",
+            "Bottom edge of drawer back to underside of bottom",
+            "Flush with bottom underside"
+          ],
+          [
+            "Rear Hook-Pin Bore Diameter",
+            "Ø6mm",
+            "15/64\" (use metric 6mm bit)",
+            "Centered in back panel above each notch",
+            "10mm (3/8\") min bore depth"
+          ],
+          [
+            "Hook-Pin Bore Horizontal Offset",
+            "7mm",
+            "9/32\"",
+            "Inward from inside face of drawer side",
+            "±0.5mm"
+          ],
+          [
+            "Hook-Pin Bore Vertical Offset",
+            "11mm",
+            "7/16\"",
+            "Upward from top of notch (underside of bottom)",
+            "±0.5mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inside-width-formula-before-cutting",
+      "heading": "Check the 42mm Inside-Width Formula Before You Dado",
+      "level": 2,
+      "paragraphs": [
+        "Even a perfectly cut 35mm × 14mm rear notch will fail if the drawer box width is wrong. Unlike side-mount slides that reference the outside of the drawer box, Blum TANDEM 563H and 563F runners index off the inside walls of the drawer box. Blum mandates one universal rule across every side thickness: Inside Drawer Width = Cabinet Opening Width minus 42mm (1-21/32\").",
+        "If you build boxes from 1/2\" (13mm) Baltic birch, subtracting 42mm inside width yields an outside drawer width equal to Opening minus 5/8\" (16mm). Switch to 5/8\" (16mm) hard maple sides and the outside drawer width becomes Opening minus 13/32\" (10mm). For 3/4\" (19mm) drawer sides, you must step up to the 563F runner series, where outside width equals Opening minus 5/32\" (4mm). Never apply a generic 1\" side-mount deduction to an undermount box."
+      ],
+      "bullets": [
+        "1/2\" (13mm) Drawer Sides (563H): Outside Width = Cabinet Opening − 5/8\" (16mm); 8mm clearance per side.",
+        "5/8\" (16mm) Drawer Sides (563H Max): Outside Width = Cabinet Opening − 13/32\" (10mm); 5mm clearance per side.",
+        "3/4\" (19mm) Drawer Sides (Requires 563F): Outside Width = Cabinet Opening − 5/32\" (4mm); 2mm clearance per side."
+      ]
+    },
+    {
+      "id": "step-by-step-shop-notching-workflow",
+      "heading": "Three Shop Methods for Cutting Clean Rear Notches",
+      "level": 2,
+      "paragraphs": [
+        "Batching ten or twenty dovetail or pocket-screw drawer boxes goes fastest when you choose a repeatable stop-block setup rather than freehanding lines with a jigsaw."
+      ],
+      "bullets": [
+        "Table Saw Dado Stack + Miter Gauge: Set a 1/2\" or 5/8\" dado stack to 14mm blade height, clamp a stop block on your miter fence at 35mm plus side thickness from the outside edge of the box, and pass the assembled rear corners vertically over the blade. Use a sacrificial backer board to prevent tear-out on prefinished maple.",
+        "Router Table with 1/2\" Spiral Upcut Bit: Set bit height to 14mm and fence depth to 35mm from the inside drawer wall. Route both rear corners of the back panel before box assembly, or trim assembled boxes using a tall right-angle sled.",
+        "Flush-Bottom Short-Back Shortcut (No Notching): Cut the drawer back panel height 13mm shorter than the sides so its bottom edge rests flush on top of the 1/4\" or 1/2\" drawer bottom panel—or sits flush with the underside of the bottom—leaving a continuous 13mm open recess across the entire rear width. You still drill the two Ø6mm hook-pin bores 7mm from the inside walls and 11mm up from the underside of the bottom."
+      ]
+    },
+    {
+      "id": "boring-the-hook-pin-and-front-clips",
+      "heading": "Boring the 6mm Hook Hole and Mounting T51.1901 Clips",
+      "level": 2,
+      "paragraphs": [
+        "Use a true 6mm brad-point bit rather than a 1/4\" (6.35mm) twist bit. A 1/4\" hole leaves 0.35mm of slop around the steel rear hook pin, allowing the back of a loaded pot-and-pan drawer to rattle vertically during soft-close engagement. Wrap a piece of painter's tape or lock a steel stop collar at 10mm (3/8\") from the spur tip so you do not pierce the exterior face of a 1/2\" back panel.",
+        "At the front of the drawer box, press each T51.1901 locking device tight against the inside corner where the sub-front meets the underside of the drawer bottom. Drive #6 × 5/8\" pan-head screws through the angled mounting bosses into the underside of the front rail, making sure the screw tips do not telegraph through a 1/2\" thick front."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use a 1/4-inch drill bit instead of a 6mm bit for the rear hook bore?",
+      "answer": "You can in an emergency, but a 6mm brad-point bit is strongly preferred. A 1/4-inch bit measures 6.35mm, leaving slight vertical play around the Blum hook pin. A 15/64-inch bit (5.95mm) is actually a closer imperial substitute if you do not have metric bits on the truck."
+    },
+    {
+      "question": "What happens if my drawer bottom recess is 3/4 inch instead of 1/2 inch?",
+      "answer": "If the underside of your drawer bottom sits 3/4 inch (19mm) above the bottom edge of the drawer sides, the Blum TANDEM runner will sit too low to engage the T51.1901 front locking clips and rear hook pins. Either trim 1/4 inch off the bottom edges of the drawer box or shim the runners upward inside the cabinet."
+    },
+    {
+      "question": "Do I still need a rear notch if I make the drawer back shorter?",
+      "answer": "No. If your drawer back terminates flush with the underside of the recessed bottom panel—leaving a continuous 13mm to 14mm open channel across the entire rear width—the runners clear without corner notches. You still must drill the two Ø6mm hook-pin bores 7mm from the inside side walls and 11mm above the underside of the bottom."
+    },
+    {
+      "question": "Are Blum TANDEM 563H notch dimensions identical to 563F dimensions?",
+      "answer": "Yes. Both the 563H (for 1/2\" to 5/8\" sides) and the 563F (for 3/4\" sides) share the exact same 13mm–14mm bottom recess, 33mm–35mm minimum rear notch width, and Ø6mm hook-pin bore measured from the inside drawer wall. Only the outside drawer box width changes."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "drawer-slide-side-clearance-math"
+  ]
+}

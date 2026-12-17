@@ -1,0 +1,235 @@
+{
+  "id": 136,
+  "slug": "stop-cabinet-doors-hitting-adjacent-wall",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Stop Cabinet Doors From Hitting Walls & Appliances",
+  "metaDescription": "When to snap an 86° angle restriction clip into your Blum or Salice hinge—and how to protect drywall and stainless fridge edges.",
+  "primaryKeyword": "cabinet door hits wall fix",
+  "secondaryKeywords": [
+    "cabinet door hits wall fix",
+    "cabinet hinges and overlays guide",
+    "Blum 70T3553 86° Clip specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"cabinet door hits wall fix\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum 70T3553 86° Clip"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm cup bore (3–6mm K tab)",
+    "screwThread": "#6 x 5/8\" wood / 5mm Euro",
+    "material": "Glass-filled nylon limiter clip",
+    "overlayOrLoad": "Restricts 110° swing to 86°",
+    "bestFit": "Corner wall & fridge-adjacent doors"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "9 min read",
+  "wordCount": 1889,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To stop a cabinet door from denting drywall or stainless steel refrigerator panels, snap an 86-degree angle restriction clip—such as the Blum 70T3553 for 110-degree CLIP top hinges or Salice S1E637XY for Silentia hinges—into the hinge arm before remounting the door. Install one clip per hinge so mechanical stop forces distribute evenly without tearing mounting screws from the cabinet side.",
+  "products": [
+    {
+      "name": "Blum 70T3553 86° Angle Restriction Clip (10-Pack)",
+      "badge": "Best Exact-Fit OEM Clip",
+      "bestFor": "Blum CLIP top and CLIP top BLUMOTION 110° and 110°+ hinges",
+      "centerToCenter": "35mm cup bore (45mm screw pattern)",
+      "material": "Reinforced charcoal nylon",
+      "finish": "Dark Gray / Charcoal",
+      "priceRange": "$8–$14",
+      "keySpecs": [
+        "Reduces opening swing from 110° down to 86°",
+        "Fits Blum 71B3550, 71T3550, and IKEA Utrusta/Komplement 110° hinges",
+        "Snap-in tool-free installation on uninstalled hinge arms",
+        "Will NOT fit 107° hinges (use 74.1103) or 155° zero-protrusion hinges"
+      ],
+      "pros": [
+        "Zero-play hard stop prevents knob and bar-pull overhang impact",
+        "Completely hidden inside the hinge knuckle when the door closes",
+        "Drop-in retrofit takes under two minutes per door"
+      ],
+      "cons": [
+        "Incompatible with older Blum 107° and 120° Compact series hinges",
+        "Restricts interior rollout-tray clearance on full-overlay frameless boxes"
+      ],
+      "analysis": "The Blum 70T3553 is the standard field fix for frameless and face-frame kitchens running modern 110-degree Blum CLIP top or CLIP top BLUMOTION hinges, including the majority of IKEA SEKTION doors manufactured over the last decade. Once snapped into the recessed pocket between the hinge arm and cup linkage, the dark nylon bumper intercepts the hinge geometry cleanly at 86 degrees—just shy of perpendicular—holding projecting bar pulls and edge-mounted knobs roughly 3/8 inch to 1 inch clear of adjacent drywall, window casing, or refrigerator doors. Always check the stamped angle inside the hinge arm before ordering: 110-degree hinges take the 70T3553, whereas older 107-degree Blum hinges require the 74.1103 clip instead. On 36-inch or 42-inch wall cabinets carrying three or four hinges, install a clip on every hinge rather than just the top or bottom; loading a single nylon clip with the full lever arm of a solid maple door will twist the arm and eventually loosen the 5mm Euro screws in particleboard.",
+      "queryUS": "Blum 70T3553 86 degree angle restriction clip",
+      "queryES": "Blum 70T3553 limitador apertura 86 grados"
+    },
+    {
+      "name": "Salice S1E637XY 86° Opening Angle Limiter Clip (10-Pack)",
+      "badge": "Best for Salice Silentia Hinges",
+      "bestFor": "Salice Silentia, Silentia+, Series 100, and Series 700 110° hinges",
+      "centerToCenter": "35mm cup bore (48mm or 45mm Salice pattern)",
+      "material": "High-impact acetal polymer",
+      "finish": "Light Gray",
+      "priceRange": "$9–$16",
+      "keySpecs": [
+        "Limits 105°/110° Salice hinges to an 86° maximum opening angle",
+        "Compatible with Salice Series 100, Series 700, and Silentia+ soft-close models",
+        "Note: Older Salice Series 200 hinges require part S2A637XF instead"
+      ],
+      "pros": [
+        "Snaps cleanly behind the Salice cup neck without affecting soft-close damping",
+        "Prevents face-frame stile and adjacent appliance collisions"
+      ],
+      "cons": [
+        "Series-specific fitment—won't interchange with Series 200 or Blum arms"
+      ],
+      "analysis": "If your custom or semi-custom cabinetry uses Salice rather than Blum hardware, forcing a Blum 70T3553 into the linkage will fail or jam the cam. The Salice S1E637XY (cross-referenced on some face-frame CU variants as SUP337XG) is engineered specifically for Silentia, Silentia+, Series 100, and Series 700 110-degree hinges. It seats inside the hinge throat and establishes a firm 86-degree mechanical stop without altering the soft-close piston stroke or the three-way cam adjustments for overlay, height, and depth. Before ordering, pop a hinge off its mounting plate and look for the embossed series number inside the cup or under the cover cap: Series 200 hardware uses the S2A637XF clip, while modern Silentia soft-close hinges take the S1E637XY.",
+      "queryUS": "Salice S1E637XY 86 degree angle restriction clip",
+      "queryES": "Salice limitador apertura 86 grados bisagra"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-110-degree-hinges-slam-pulls-into-walls",
+      "heading": "Why Standard 110° Hinges Smash Knobs Into Drywall & Fridges",
+      "level": 2,
+      "paragraphs": [
+        "Nearly every modern European concealed cup hinge—whether Blum CLIP top BLUMOTION, Salice Silentia, or Grass Tiomos—opens to 105° or 110° out of the box. That extra 15° to 20° past perpendicular makes it easy to load dinner plates, yet the moment a cabinet sits next to a return wall, deep refrigerator box, or protruding window casing, that wide swing turns a T-bar pull or faceted knob into a drywall punch.",
+        "The collision math gets worse as pull projection increases. A flat-edge finger pull only projects 3/4\" from the door face, whereas a standard cylindrical bar pull projects 1-1/4\" to 1-3/8\". On a 3/4\"-thick full-overlay door sitting next to a perpendicular wall with only a 3/4\" scribe filler, swinging the door to 110° drives the pull roughly 1-1/2\" past the cabinet's outer edge plane—crushing painted corner bead or denting a counter-depth stainless refrigerator door."
+      ],
+      "bullets": [
+        "Drywall corner bead impact: Even a 1/2\" scribe strip is not enough when a 1-1/4\"-projection handle opens past 90°.",
+        "Counter-depth and standard-depth fridges: Refrigerator boxes routinely stand 2\" to 5\" proud of adjacent 24\" base cabinets or 12\" upper panels.",
+        "Back-to-back appliance collisions: A wall oven handle or dishwasher pull next to an L-corner cabinet door takes repeated impact without a hard stop."
+      ]
+    },
+    {
+      "id": "angle-restriction-clip-compatibility-matrix",
+      "heading": "OEM Hinge Angle Restriction Clip Compatibility Matrix",
+      "level": 2,
+      "paragraphs": [
+        "Angle restriction clips are not universal across brands or even across generations within the same brand. A Blum 110° hinge uses an entirely different pivot linkage than an older Blum 107° hinge or a Compact 38N face-frame hinge. Use the table below to verify your hinge stamp before buying clips."
+      ],
+      "table": {
+        "headers": [
+          "Brand & Hinge Series",
+          "Default Angle",
+          "Exact Clip Part #",
+          "Restricted Angle",
+          "Rollout Tray Clearance Note"
+        ],
+        "rows": [
+          [
+            "Blum CLIP top / BLUMOTION 110° (71B3550, 71T3550)",
+            "110°",
+            "Blum 70T3553",
+            "86°",
+            "Door edge still intrudes ~1/2\"–3/4\" into opening"
+          ],
+          [
+            "Blum CLIP top 107° (Older Series)",
+            "107°",
+            "Blum 74.1103",
+            "86°",
+            "Door edge intrudes ~5/8\"–3/4\" into opening"
+          ],
+          [
+            "Blum COMPACT BLUMOTION 38N / 39C",
+            "105°–110°",
+            "Built-in or 38C315B3 (86°)",
+            "86° (series-specific)",
+            "Face-frame stile usually clears narrow rollouts"
+          ],
+          [
+            "Salice Silentia / Series 100 / Series 700",
+            "105°–110°",
+            "Salice S1E637XY / SUP337XG",
+            "86°",
+            "Intrudes ~1/2\"+ on full-overlay frameless boxes"
+          ],
+          [
+            "Salice Series 200",
+            "110°",
+            "Salice S2A637XF",
+            "86°",
+            "Verify cup stamp; older non-soft-close geometry"
+          ],
+          [
+            "Grass Tiomos 110°",
+            "110°",
+            "Grass Tiomos 85° Clip (F069135455)",
+            "85°",
+            "Slightly tighter 85° stop gives extra pull margin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-to-install-blum-70t3553-without-breaking-it",
+      "heading": "How to Snap In a Blum 70T3553 Clip Without Snapping the Tabs",
+      "level": 2,
+      "paragraphs": [
+        "Most DIYers crack their first restriction clip by trying to cram it into a mounted hinge while the cabinet door is still hanging open. Blum engineers the 70T3553 to seat into the hinge arm while the hinge is unclipped from the mounting plate and folded into the closed position.",
+        "Follow this sequence to install clips in under five minutes with zero cracked plastic:"
+      ],
+      "bullets": [
+        "1. Unclip the door: Support the bottom edge of the door and release the rear quick-release tab on every hinge arm from top to bottom.",
+        "2. Fold each hinge closed: Lay the door face-down on a padded moving blanket and press each hinge arm down until it sits at 0° (closed position).",
+        "3. Seat the 70T3553 clip: Align the curved twin prongs of the clip with the open pocket on the underside of the hinge arm knuckle and press firmly until it clicks flush.",
+        "4. Install on ALL hinges: Put a clip on every hinge on that door—two clips on standard uppers, three or four on tall pantry doors—so one hinge does not take the entire stopping torque.",
+        "5. Re-hang and test slowly: Snap the hinges back onto the mounting plates, test the stop gently, and fine-tune the lateral overlay cam screw if you need another 1/16\" of reveal margin."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "If you have an older Blum Compact face-frame hinge with no removable clip slot, check whether it has a recessed hex screw or eccentric cam stop on the hinge body, or upgrade to a CLIP top 110° hinge plus a 70T3553 clip."
+      }
+    },
+    {
+      "id": "measuring-filler-vs-86-clip-vs-rollout-clearance",
+      "heading": "When an 86° Clip Solves It—and When It Traps Rollout Trays",
+      "level": 2,
+      "paragraphs": [
+        "An 86° clip stops the door 4° short of a right angle, which saves your wall and appliances—but it creates a hidden headache inside lower pantry cabinets and base cabinets equipped with wooden pull-out drawers. Because a standard 110° hinge uses a fixed pivot path rather than a zero-protrusion linkage, stopping a 3/4\"-thick door at 86° leaves the back edge of the door protruding roughly 1/2\" to 3/4\" across the clear cabinet opening.",
+        "If a full-width dovetail rollout tray is mounted with standard 1/2\" side-mount ball-bearing slides or Blum TANDEM 563H/563F runners right behind that door, the sliding tray will slam straight into the inside edge of the half-open door. To clear rollout trays next to a wall, you have three workable options:"
+      ],
+      "bullets": [
+        "Use a thicker hinge spacer/filler on the pullout side: Blocking the rollout slide inward by 1\" to 1-1/4\" (using a solid hardwood or Baltic birch spacer strip) lets the tray glide cleanly past the 86°-stopped door.",
+        "Install a 1-1/2\" to 2-1/2\" scribe filler between cabinet and wall: If the kitchen is still in layout phase, a 2\" filler lets the door swing past 90° safely so a 155° zero-protrusion hinge (like Blum 71B7550) can swing the door completely out of the rollout path.",
+        "Swap protruding bar pulls for low-profile edge pulls: Reducing knob/pull projection from 1-3/8\" down to 1/2\"–3/4\" often buys enough clearance alongside an 86° clip that even shallow wall gaps stay scuff-free."
+      ]
+    },
+    {
+      "id": "stick-on-bumpers-vs-hinge-restriction-clips",
+      "heading": "Why Stick-On Silicone Bumpers Fail Where Angle Clips Succeed",
+      "level": 2,
+      "paragraphs": [
+        "Temporary clear polyurethane dots or felt pads stuck onto the side of a stainless refrigerator or painted drywall might mute the first few impacts, yet they fail mechanically for two reasons. First, the lever arm of a 24\"-wide door multiplies hand force right at the knob tip, peeling adhesive bumpers off slick stainless steel or ripping latex paint off drywall within months. Second, adhesive pads only work if the door face hits flat; a round knob or angled bar pull strikes at a sharp point contact that slides past small dots.",
+        "An internal hinge restriction clip removes the impact point completely by halting rotation inside the steel hinge linkage itself. Just remember that an 86° clip relies on the holding strength of the hinge plate screws in the cabinet side panel. If your box is 5/8\" particleboard or MDF and someone repeatedly yanks the door hard against the 86° stop, swap short 5/8\" wood screws for 5mm Euro system screws (into 5mm bores) or add a second plate screw in the elongated adjustment slot so the mounting plate never shifts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will the Blum 70T3553 86° clip fit my IKEA kitchen cabinet hinges?",
+      "answer": "Yes, on most modern IKEA SEKTION / UTRUSTA 110° soft-close hinges made by Blum, the 70T3553 snaps right into the hinge arm pocket. Verify by popping off the decorative cover cap and checking that the angle stamped on the metal arm reads 110° (not 125° or 153°/155° wide-angle)."
+    },
+    {
+      "question": "How many 86° restriction clips do I need per cabinet door?",
+      "answer": "Use one clip per hinge on that door. While a single clip physically stops a lightweight upper door, putting a clip on only one hinge concentrates all slamming torque on a single hinge arm and mounting plate, which loosens cup and plate screws over time."
+    },
+    {
+      "question": "Can I restrict a Blum 110° hinge to 90° or 95° instead of 86°?",
+      "answer": "No. Blum only manufactures the 70T3553 at 86° for standard 110° CLIP top hinges. If 86° feels slightly too tight for access, the only way to allow a 90° to 95° swing safely is to install a wider scribe filler strip next to the wall or switch to lower-projection cabinet pulls."
+    },
+    {
+      "question": "Why does my cabinet door still bounce slightly after snapping in the 86° clip?",
+      "answer": "A small 1° to 2° flex is normal when a heavy solid-wood door is pushed firmly against a nylon stop. If the door flexes further, confirm the clip is seated on every hinge on that door and check that the mounting plate screws are tight against the cabinet side wall."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-lazy-susan-corner-cabinet-hinges"
+  ]
+}

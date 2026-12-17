@@ -1,0 +1,252 @@
+{
+  "id": 250,
+  "slug": "overall-length-vs-center-to-center",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Overall Length vs Center-to-Center Pull Specs",
+  "metaDescription": "Decode confusing Amazon product titles so you never confuse 5\" overall length with 5\" (128mm) center-to-center screw hole spacing.",
+  "primaryKeyword": "overall length vs center to center",
+  "secondaryKeywords": [
+    "overall length vs center to center",
+    "pulls and hole centers guide",
+    "Amerock 128mm Stature specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"overall length vs center to center\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock 128mm Stature"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76mm) to 5-1/16\" (128mm)+",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "Zinc Die-Cast / Stainless Steel",
+    "overlayOrLoad": "1\" to 1-3/4\" Screw Length",
+    "bestFit": "Door Retrofits & New Millwork"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min read",
+  "wordCount": 1404,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Center-to-center (CC) is the exact distance between the two mounting screw holes, while overall length (OAL) is the full tip-to-tip span of the handle. On Amazon, a \"5-inch pull\" frequently means 5\" overall length with 3\" (76.2mm) hole spacing, whereas a true 5\" center-to-center pull is 128mm (5-1/16\") between screws and 5-13/16\" to 7-3/8\" tip to tip.",
+  "products": [
+    {
+      "name": "Amerock Stature 128mm Pull (BP36888)",
+      "badge": "Clear Spec Benchmark",
+      "bestFor": "Shaker stiles and 128mm drawer retrofits needing compact end overhang",
+      "centerToCenter": "5-1/16\" (128mm)",
+      "material": "Zinc Die-Cast",
+      "finish": "Champagne Bronze / Satin Nickel / Matte Black",
+      "priceRange": "$7–$12 per pull",
+      "keySpecs": [
+        "Center-to-center: 5-1/16\" (128mm)",
+        "Overall length: 5-13/16\" (148mm) with 1-3/8\" (35mm) projection",
+        "9/16\" (14mm) bar width; includes #8-32 x 1\" and 1-1/2\" screws"
+      ],
+      "pros": [
+        "Exact 10mm overhang per post prevents crowding narrow 2-1/4\" cabinet stiles",
+        "Ships with both 1\" door screws and 1-1/2\" drawer-front machine screws"
+      ],
+      "cons": [
+        "Heavy zinc body costs more per unit than hollow stainless tube pulls"
+      ],
+      "analysis": "Amerock publishes complete architectural drawings for the Stature BP36888, making it a reliable benchmark for comparing overall length against screw center-to-center. Because its tapered posts sit near the bar ends, the 5-1/16\" (128mm) hole spacing grows to 5-13/16\" (148mm) overall—adding just 3/8\" of overhang per side. That compact footprint fits five-piece Shaker doors with 2-1/4\" stiles without crowding frame joints, while the 1-3/8\" projection gives knuckles clean clearance.",
+      "queryUS": "Amerock BP36888 Stature 128mm pull",
+      "queryES": "Amerock Stature 128mm tirador mueble"
+    },
+    {
+      "name": "Ravinte 5-Inch Hole Center (128mm) Euro Bar Pull",
+      "badge": "Title-Trap Example",
+      "bestFor": "Flat-panel slab doors and wide drawers when ordering by hole center",
+      "centerToCenter": "5-1/16\" (128mm) (Sold as 5\" Hole Center)",
+      "material": "Hollow Stainless Steel Tube",
+      "finish": "Matte Black / Brushed Nickel / Brushed Brass",
+      "priceRange": "$18–$32 (10-pack)",
+      "keySpecs": [
+        "Center-to-center: 5\" / 128mm (nominal) vs 3\" / 76mm on their 5\"-overall bar",
+        "Overall length: 7-3/8\" (188mm) with 1-1/4\" (32mm) projection",
+        "1/2\" (12mm) bar diameter; M4 x 0.7 metric machine screws"
+      ],
+      "pros": [
+        "Generous 1-3/16\" end extensions create modern slab-door proportions",
+        "Multi-pack pricing suits full-kitchen hardware swaps on a budget"
+      ],
+      "cons": [
+        "Easily confused with Ravinte's 5\" overall length pull that drills at 3\" (76mm) CC"
+      ],
+      "analysis": "Ravinte's European tubular bar series shows how marketplace titles create sizing errors. Ordering a \"5-inch overall length\" Ravinte T-bar gives you posts spaced 3\" (76mm) apart with a full 1\" of steel extending past each standoff. Choosing the \"5-inch hole center\" (128mm) model instead yields a 7-3/8\" (188mm) overall length—an extra 2-3/8\" of bar that shifts visual scale on 18\" drawers and can crowd adjacent mitered corners.",
+      "queryUS": "Ravinte 5 inch hole center 128mm cabinet pulls",
+      "queryES": "Ravinte tiradores cocina acero inoxidable 128mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-five-inch-listings-cause-returns",
+      "heading": "Why \"5-Inch Pull\" Titles Cause Retrofit Mismatches",
+      "level": 2,
+      "paragraphs": [
+        "When replacing existing hardware, only center-to-center (CC) spacing determines whether mounting bolts drop straight into pre-drilled cabinet doors. Measured between the exact centers of the two threaded bores, CC stays fixed once the wood is drilled. Overall length (OAL) adds the decorative tips, end caps, or flared feet projecting past each post.",
+        "Marketplace sellers often lead titles with OAL because bigger numbers sell better in search. A European T-bar with 3\" (76.2mm) hole centers carries 1\" of overhang past both standoffs, giving it a 5\" overall length. Buyers who measure 5\" between drawer holes and click a \"5-inch pull\" end up two full inches short."
+      ],
+      "bullets": [
+        "Tubular T-bars add 1\" to 1-1/4\" of overhang per side, making OAL 2\" to 2-1/2\" longer than CC.",
+        "Post-and-foot pulls (such as Amerock Stature) add 5/16\" to 1/2\" per side, keeping OAL within 3/4\" of CC.",
+        "Edge pulls and cup pulls frequently place screw bosses inboard by 3/8\" or more."
+      ]
+    },
+    {
+      "id": "imperial-vs-metric-32mm-chart",
+      "heading": "US Fractional Inches vs. Metric 32mm System Math",
+      "level": 2,
+      "paragraphs": [
+        "Almost all modern cabinet hardware sold in North America follows the European 32mm system—meaning standard hole centers advance in multiples of 32 millimeters (96mm, 128mm, 160mm, 192mm, 224mm, 256mm) alongside legacy US imperial sizes like 3\" (76.2mm) and 4\" (101.6mm). Because 128mm equals 5.039 inches, sellers round it to 5\" or 5-1/16\" in product tables, creating another layer of ambiguity against 5\" overall bars."
+      ],
+      "table": {
+        "headers": [
+          "Advertised Size",
+          "Exact CC (Inches)",
+          "Exact CC (mm)",
+          "Typical Footed Pull OAL",
+          "Typical Euro T-Bar OAL"
+        ],
+        "rows": [
+          [
+            "3\" Imperial",
+            "3\"",
+            "76.2mm",
+            "3-1/2\" to 3-7/8\"",
+            "5\" (127mm)"
+          ],
+          [
+            "3-3/4\" Metric",
+            "3-3/4\" (3.78\")",
+            "96mm",
+            "4-1/4\" to 4-11/16\"",
+            "6\" (152mm)"
+          ],
+          [
+            "4\" Imperial (Trap Size)",
+            "4\"",
+            "101.6mm",
+            "4-1/2\" to 4-7/8\"",
+            "6-1/4\" to 6-3/8\""
+          ],
+          [
+            "5\" / 5-1/16\" Metric",
+            "5-1/16\" (5.04\")",
+            "128mm",
+            "5-1/2\" to 5-13/16\"",
+            "7-3/8\" (188mm)"
+          ],
+          [
+            "6-5/16\" Metric",
+            "6-5/16\" (6.30\")",
+            "160mm",
+            "6-7/8\" to 7-1/8\"",
+            "8-3/4\" to 8-7/8\""
+          ],
+          [
+            "7-9/16\" Metric",
+            "7-9/16\" (7.56\")",
+            "192mm",
+            "8-1/8\" to 8-3/8\"",
+            "10\" (254mm)"
+          ],
+          [
+            "8-13/16\" Metric",
+            "8-13/16\" (8.82\")",
+            "224mm",
+            "9-3/8\" to 9-5/8\"",
+            "11-1/4\" to 11-1/2\""
+          ],
+          [
+            "10-1/16\" Metric",
+            "10-1/16\" (10.08\")",
+            "256mm",
+            "10-5/8\" to 11\"",
+            "12-1/2\" to 12-3/4\""
+          ],
+          [
+            "12\" Appliance / Bar",
+            "12\"",
+            "304.8mm",
+            "12-3/4\" to 13-1/2\"",
+            "14\" to 14-1/2\""
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Field Warning: 3-3/4\" (96mm) vs. 4\" (101.6mm)",
+        "text": "Never round a 96mm (3-3/4\") pull up to a 4\" (101.6mm) pull when retrofitting. That 5.6mm (nearly 1/4\") discrepancy makes screws bind diagonally in the wood, and re-drilling right next to the original 3/16\" bore creates a figure-eight slot that collapses under clamping pressure."
+      }
+    },
+    {
+      "id": "clearance-overlay-and-proportion-math",
+      "heading": "Where Overall Length Controls Clearance and 1/3 Drawer Proportions",
+      "level": 2,
+      "paragraphs": [
+        "Center-to-center controls drill bit placement, while overall length governs physical clearance and visual balance. Under the one-third proportion rule, a drawer pull should span roughly one-third of the drawer face width—so a 24\" drawer calls for an 8\" pull. Ordering an 8-13/16\" (224mm) CC Euro T-bar without checking its 11-1/2\" OAL stretches the bar to nearly half the drawer width.",
+        "OAL also protects door edges on 1/2\" overlay face-frame doors and 1-1/4\" full-overlay doors. Leave at least 1/2\" between a vertical pull's top or bottom tip and the door edge to avoid snagging crown molding or drawer boxes. On tall pantry doors, confirm vertical pull layout clears the 35mm concealed hinge cup bores (set 3mm to 6mm from the hinge-side edge at 12mm to 13mm depth)."
+      ]
+    },
+    {
+      "id": "screw-threads-and-drawer-thickness",
+      "heading": "Screw Threads, Drawer Stack Thickness, and Drilling Tolerances",
+      "level": 2,
+      "paragraphs": [
+        "Confirming hole centers solves only half the install; screw pitch and length finish it. Domestic brands like Amerock and Top Knobs tap posts for #8-32 UNC imperial threads, whereas imported multi-packs usually tap for metric M4 x 0.7 threads. Forcing an #8-32 (4.16mm) bolt into an M4 (4.0mm) zinc boss strips soft internal threads.",
+        "Fastener length also shifts between doors and drawers. A 3/4\" door takes a 1\" screw, while a five-piece drawer front backed by a 1/2\" or 5/8\" drawer box reaches 1-1/4\" to 1-3/8\" thick and requires 1-1/2\" to 1-3/4\" machine screws."
+      ],
+      "bullets": [
+        "Measure existing holes from the left edge of hole one to the left edge of hole two for instant center-to-center accuracy.",
+        "Drill with a 3/16\" (5mm) brad-point bit and rigid hardware jig for clean bolt clearance.",
+        "Step up from #8-32 screws to 1/4\"-20 or M6 through-bolts on heavy 12\"+ appliance pulls."
+      ]
+    },
+    {
+      "id": "pre-order-verification-checklist",
+      "heading": "Five-Step Spec Check Before Ordering Online",
+      "level": 2,
+      "paragraphs": [
+        "Before placing a full-kitchen order, skip the product title and inspect the technical line drawing in the image gallery."
+      ],
+      "bullets": [
+        "Verify Center-to-Center in millimeters (96mm, 128mm, 160mm, 192mm) to avoid fractional rounding traps.",
+        "Check Overall Length separately so pulls keep 1/2\"+ clearance from drawer edges and raised-panel profiles.",
+        "Confirm 1-1/4\" to 1-1/2\" projection for comfortable knuckle room.",
+        "Match #8-32 vs. M4 screws and verify 1-1/2\"+ bolts are packed for double-front drawers.",
+        "Buy one sample pull before bulk ordering whenever matching existing 3\" or 4\" bores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "If my old cabinet holes measure 5 inches apart, should I buy a 128mm pull?",
+      "answer": "Yes—128mm converts to 5.039 inches (5-1/16\"), which is only 1mm wider than an exact 5.00-inch tape mark. Using standard 3/16\" (5mm) clearance holes in the wood, a 128mm center-to-center pull drops straight in without re-drilling. Just verify the listing specifies 128mm / 5-1/16\" center-to-center rather than 5\" overall length."
+    },
+    {
+      "question": "How do I measure existing cabinet pull holes accurately without removing every pull?",
+      "answer": "Loosen or remove just one pull on a door, then hook your tape measure or steel rule on the outer left rim of the left hole and read the outer left rim of the right hole. Measuring edge-to-edge matches center-to-center exactly and eliminates parallax error from trying to eyeball the middle of an open 3/16\" bore."
+    },
+    {
+      "question": "Can I switch from a 3-inch (76mm) pull to a 5-inch overall length T-bar without new holes?",
+      "answer": "Yes, provided the T-bar's specification chart confirms a 3\" (76mm) center-to-center spacing. Most European stainless bar pulls with a 5\" overall length use a 3\" hole center because the tube extends 1\" past both posts, making them a direct no-drill upgrade for legacy 3\" center-to-center cabinets."
+    },
+    {
+      "question": "Why did my new 96mm pulls fail to line up with 4-inch existing holes?",
+      "answer": "A 96mm pull measures 3-3/4\" (3.78\") center-to-center, leaving it nearly 1/4\" (5.6mm) narrower than a 4\" (101.6mm) vintage US pull. Because the two holes sit only 1/4\" shy of alignment, you cannot re-drill cleanly without creating an elongated slot unless you cover the old bores with a backplate."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "one-vs-two-pulls-wide-drawers"
+  ]
+}

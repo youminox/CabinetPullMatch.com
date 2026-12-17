@@ -1,0 +1,195 @@
+{
+  "id": 234,
+  "slug": "pulls-to-knobs-door-conversion",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Converting Two-Hole Cabinet Pulls Back to Knobs",
+  "metaDescription": "How to cleanly switch vertical two-hole door pulls back to single-hole knobs on painted Shaker and stained wood doors without visible scars.",
+  "primaryKeyword": "replace two hole pulls with knobs",
+  "secondaryKeywords": [
+    "replace two hole pulls with knobs",
+    "pulls and hole centers guide",
+    "Cosmas Knob Backplates specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"replace two hole pulls with knobs\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Cosmas Knob Backplates"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2mm) to 5-1/16\" (128mm) → Single 3/16\" Bore",
+    "screwThread": "#8-32 UNC / M4 × 0.7",
+    "material": "2-Part Polyester Filler, Face-Grain Plugs, or Zinc Backplate",
+    "overlayOrLoad": "1\" Screw (Bare Door) / 1-1/4\" Screw (With 1/8\" Backplate)",
+    "bestFit": "3/4\" (19mm) Painted Shaker & Stained Hardwood Doors"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min read",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To replace two-hole vertical pulls with single-hole knobs, either conceal both 3/16\" bores behind a 4-3/16\" elongated knob backplate (covers 3\" / 76.2mm and tight 3-3/4\" / 96mm spacing) or reuse the cornermost bore for the knob and patch the abandoned hole using two-part polyester filler on painted Shaker doors or matching face-grain plugs on stained wood.",
+  "products": [
+    {
+      "name": "Cosmas 9467 Series Elongated Knob Backplate",
+      "badge": "Best No-Patch Cover Plate",
+      "bestFor": "Masking 3\" (76.2mm) and 3-3/4\" (96mm) pull scars on Shaker stiles without repainting",
+      "centerToCenter": "Single center hole; 4-3/16\" overall length",
+      "material": "Die-cast zinc alloy",
+      "finish": "Satin Nickel (9467SN), Oil Rubbed Bronze (9467ORB), Flat Black (9467FB), Brushed Brass (9467BB)",
+      "priceRange": "$18–$28 (10-pack)",
+      "keySpecs": [
+        "4-3/16\" overall length × 1\" width × 1/8\" thickness",
+        "Accepts #8-32 UNC or M4 × 0.7 single-post knob screws",
+        "Fits 2-1/4\" to 3\" Shaker door stiles cleanly"
+      ],
+      "pros": [
+        "Spans both 3\" (76.2mm) pull bores with zero putty or touch-up paint",
+        "Protects factory conversion varnish around high-touch door corners"
+      ],
+      "cons": [
+        "Does not span 4\" (101.6mm) or 5-1/16\" (128mm) pull holes",
+        "1/8\" thickness requires stepping up from 1\" to 1-1/4\" screws on 3/4\" doors"
+      ],
+      "analysis": "When swapping dated 3\" (76.2mm) arch pulls for knobs without repainting an entire kitchen, the Cosmas 9467 Series backplate solves hole coverage in minutes. At 4-3/16\" long and 1\" wide, it bridges a 3\" hole pattern cleanly if you bore a centered 3/16\" knob hole—or conceals 3-3/4\" (96mm) bores when offset onto one existing hole. Its 1\" width sits squarely inside 2-1/4\" Shaker stiles without rocking on inner bevels. Because the casting adds 1/8\" (3.2mm) of stack height to 3/4\" doors, swap standard 1\" screws for 1-1/4\" truss-head #8-32 screws to preserve full thread engagement.",
+      "queryUS": "Cosmas 9467 knob backplate elongated",
+      "queryES": "placa trasera pomo gabinete cosmas 9467"
+    },
+    {
+      "name": "3M Bondo Home Solutions Wood Filler (Two-Part Polyester, 12 fl oz)",
+      "badge": "Shop Standard Paint-Grade Patch",
+      "bestFor": "Filling abandoned 3/16\" pull holes on painted MDF and maple Shaker doors",
+      "centerToCenter": "Universal repair for 3/16\" (5mm) bores",
+      "material": "Two-part polyester resin with cream hardener",
+      "finish": "Sandable tan resin (accepts shellac primer and enamel)",
+      "priceRange": "$16–$22",
+      "keySpecs": [
+        "Chemically cures hard in 15–20 minutes with near-zero shrinkage",
+        "Sands flush with 220-grit and 320-grit paper in 25 minutes",
+        "Bonds tightly to raw MDF cores, poplar, and solid maple"
+      ],
+      "pros": [
+        "Will not sink into ghost dimples under satin or semi-gloss enamel",
+        "Cures rigid enough to resist vibration on slammed doors"
+      ],
+      "cons": [
+        "Opaque resin cannot accept penetrating wood stain invisibly",
+        "Strong styrene odor requires ventilation during mixing and sanding"
+      ],
+      "analysis": "Single-part latex wood putties shrink as moisture evaporates, leaving circular shadows on vertical Shaker stiles within sixty days. Two-part polyester resin cures chemically rather than by evaporation, locking flush inside a 3/16\" pull bore. Lightly countersink both sides of the hole, tape the back face, force catalyzed Bondo tightly through with a stiff putty knife, and block-sand flat with 220-grit and 320-grit paper before sealing with shellac primer.",
+      "queryUS": "Bondo wood filler two part 12 oz",
+      "queryES": "masilla poliester dos componentes madera bondo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "door-hole-geometry-math",
+      "heading": "Measuring Existing Pull Spacing Before Removing Hardware",
+      "level": 2,
+      "paragraphs": [
+        "Measure existing vertical door pulls accurately from screw center to screw center rather than overall bar length. US kitchens typically use four center-to-center (CC) spacings: 3\" (76.2mm), 3-3/4\" (96mm), 4\" (101.6mm), and 5-1/16\" (128mm). Mistaking 3-3/4\" for 4\" determines whether a 4-3/16\" backplate hides both holes or leaves a crescent gap.",
+        "If patching one hole, always keep the cornermost bore—the bottom hole on upper doors and the top hole on base doors—because it usually sits 2\" to 2-1/2\" from the rail edge. Reusing the outer bore on an old 5-1/16\" (128mm) pull puts the knob over 7\" up the stile, starving leverage and straining 35mm hinge cups."
+      ],
+      "table": {
+        "headers": [
+          "Existing Pull CC",
+          "Covered by 4-3/16\" Plate?",
+          "Best Conversion Approach",
+          "Screw Length (3/4\" Door)"
+        ],
+        "rows": [
+          [
+            "3\" (76.2mm)",
+            "Yes — centered or offset",
+            "Center new bore behind plate or reuse corner bore",
+            "1\" bare / 1-1/4\" with plate"
+          ],
+          [
+            "3-3/4\" (96mm)",
+            "Tight — only if offset",
+            "Patch outer hole OR confirm plate overhang",
+            "1\" bare / 1-1/4\" with plate"
+          ],
+          [
+            "4\" (101.6mm)",
+            "No — outer rim shows",
+            "Reuse cornermost bore; patch outer 3/16\" hole",
+            "1\" (#8-32 UNC or M4)"
+          ],
+          [
+            "5-1/16\" (128mm)",
+            "No — needs 5-1/2\"+ plate",
+            "Reuse cornermost bore; patch outer 3/16\" hole",
+            "1\" (#8-32 UNC or M4)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "painted-shaker-door-repair",
+      "heading": "Patching Abandoned Bores on Painted Shaker and MDF Doors",
+      "level": 2,
+      "paragraphs": [
+        "Painted Shaker doors—built with maple stiles over MDF panels or one-piece CNC MDF—show even a 0.005\" patch depression under semi-gloss urethane enamel. Clean a 2\" radius with denatured alcohol to remove kitchen grease, then lightly chamfer both faces of the 3/16\" bore with a countersink bit so cured filler locks mechanically inside the stile."
+      ],
+      "bullets": [
+        "Tap a glued 3/16\" birch dowel recessed 1/16\" below both faces on thicker 7/8\" custom stiles, then skim flush with two-part polyester filler.",
+        "Skip vinyl spackle and latex putty; neither holds up to cabinet-door slamming or solvent topcoats.",
+        "Always wrap 220-grit and 320-grit paper on a rigid cork sanding block—finger sanding dishes softer surrounding paint.",
+        "Spot-prime with shellac stain-blocker (Zinsser B-I-N) before spraying or brushing matched cabinet enamel."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "If old pull screws crushed MDF fibers on the inside stile face, slip a #8 stainless flat washer under the new knob screw head. It spans scarred fibers so the knob stays tight without sinking deeper."
+      }
+    },
+    {
+      "id": "stained-hardwood-plug-method",
+      "heading": "Invisible Face-Grain Plugging on Stained Oak, Cherry, and Maple",
+      "level": 2,
+      "paragraphs": [
+        "Opaque wood putty reads like a dead dot on stained oak or cherry because it lacks open wood pores and grain refraction. Instead, cut a face-grain plug from matching wood species—sourced from a toe-kick offcut or hidden valance scrap.",
+        "Drill the abandoned 3/16\" bore cleanly to 1/4\" using a brad-point bit clamped against a sacrificial backer to prevent tear-out. Cut a tapered 1/4\" face-grain plug, align its grain lines vertically with the stile, glue with yellow PVA wood glue, pare flush with a sharp chisel, and sand with 220-grit before matching stain and satin polyurethane."
+      ]
+    },
+    {
+      "id": "backplate-width-and-screw-math",
+      "heading": "Checking Stile Width, Thread Pitch, and Screw Length",
+      "level": 2,
+      "paragraphs": [
+        "Verify flat stile clearance before ordering elongated backplates. A 1\" wide Cosmas 9467 plate leaves 5/8\" margin on a 2-1/4\" Shaker stile, whereas narrow 1-3/4\" beaded stiles can make wide plates rock over inside molding profiles. Also match screw threads carefully: older US pulls use #8-32 UNC while many modern knobs tap to M4 × 0.7 metric.",
+        "On bare 3/4\" (19mm) doors, a 1\" screw engages roughly 1/4\" into the knob boss. Adding a 1/8\"-thick backplate cuts engagement in half—so switch to 1-1/4\" screws on doors and 1-1/2\" to 1-3/4\" screws on double-front drawers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I convert two-hole pulls to knobs without filling the second hole?",
+      "answer": "Only if an elongated knob backplate fully spans both holes with at least 3/16\" of metal overlap past each bore. A 4-3/16\" plate covers 3\" (76.2mm) pulls cleanly, while 4\" (101.6mm) and 5-1/16\" (128mm) pulls require patching one hole."
+    },
+    {
+      "question": "Which hole should I reuse when switching from a vertical pull to a knob?",
+      "answer": "Always reuse the cornermost hole—the bottom bore on upper wall doors and the top bore on lower base doors. That lands 2\" to 2-1/2\" from the rail edge, keeping good leverage away from 35mm hinge cups."
+    },
+    {
+      "question": "Why does standard wood putty shrink inside cabinet pull holes?",
+      "answer": "Water-based and latex wood fillers lose volume as moisture evaporates, pulling the center inward over several weeks. Two-part polyester fillers like Bondo cure chemically with near-zero shrinkage under cabinet enamel."
+    },
+    {
+      "question": "Do I need longer screws if I install a Cosmas knob backplate?",
+      "answer": "Yes. Standard 1\" screws leave only 1/8\" of thread engagement once you add a 1/8\"-thick backplate to a 3/4\" door, risking stripped zinc threads. Step up to 1-1/4\" #8-32 or 30mm M4 screws."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "best-6-5-16-inch-160mm-cabinet-pulls"
+  ]
+}

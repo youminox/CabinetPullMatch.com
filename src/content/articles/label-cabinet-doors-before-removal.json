@@ -1,0 +1,210 @@
+{
+  "id": 194,
+  "slug": "label-cabinet-doors-before-removal",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "How to Label Doors & Hinges Before Repainting",
+  "metaDescription": "Number cabinet doors inside the 35mm hinge cup and bag matching screws before removal so every door returns to its exact opening.",
+  "primaryKeyword": "how to label cabinet doors painting",
+  "secondaryKeywords": [
+    "how to label cabinet doors painting",
+    "drilling jigs and tools guide",
+    "Painter's Tape & Zip Bags specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to label cabinet doors painting\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Painter's Tape & Zip Bags"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Hinge Cup (12–13mm Bore)",
+    "screwThread": "#6 x 5/8\" Wood & #8-32 UNC",
+    "material": "Fine Sharpie + 1.41\" Painter's Tape + 4-Mil Zip Bags",
+    "overlayOrLoad": "1/2\" to 1-1/4\" Overlay Preservation",
+    "bestFit": "Full-Kitchen Repaints & Refinishing"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "9 min read",
+  "wordCount": 1803,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Assign every cabinet opening a clockwise room code—like U1-L for upper unit one, left door—and write it with a fine permanent marker onto low-tack painter's tape pressed inside the 35mm concealed hinge cup bore. Cap the cup with a second tape disc before spraying, bag matching screws per door, and rehang in sequence.",
+  "products": [
+    {
+      "name": "3M ScotchBlue Sharp Lines Painter's Tape (2093, 1.41\" x 60 yd)",
+      "badge": "Best Tape for Cup Masking",
+      "bestFor": "Masking 35mm hinge cup labels without adhesive bleed during multi-day spray schedules",
+      "centerToCenter": "1.41\" (35.8mm) width matches standard 35mm Euro hinge cup diameter",
+      "material": "Polypropylene film backing with low-tack acrylic adhesive",
+      "finish": "Blue UV-resistant film",
+      "priceRange": "$8–$14",
+      "keySpecs": [
+        "1.41\" (35.8mm) width trims cleanly over a 35mm bore",
+        "21-day clean removal rating on raw wood and cured lacquer",
+        "Thin Edge-Lock barrier prevents primer and conversion varnish seepage"
+      ],
+      "pros": [
+        "Width sits almost flush with a 35mm cup perimeter",
+        "Holds Sharpie ink cleanly without feathering or rubbing off"
+      ],
+      "cons": [
+        "Does not stick well to dusty raw MDF until bore dust is vacuumed out"
+      ],
+      "analysis": "Standard 1-inch crepe painter's tape tears into jagged strips when you try to bridge or mask a 35mm (1-3/8-inch) concealed hinge cup, letting HVLP primer mist creep under the edge and lock your label beneath cured paint. ScotchBlue 2093 at 1.41 inches wide matches the 35mm bore nearly millimeter for millimeter. Pressing one label strip onto the bottom of the 12mm to 13mm deep cup, then sealing the rim with a single square of 2093 before cutting around the lip with a utility blade, keeps both the code readable and the cup wall bare so hinges snap back flush.",
+      "queryUS": "ScotchBlue Sharp Lines Painter's Tape 2093 1.41 inch",
+      "queryES": "cinta carrocero 3M ScotchBlue 2093 36mm"
+    },
+    {
+      "name": "Spartan Industrial 4-Mil Reclosable Zip Bags (4\" x 6\", 100-Pack)",
+      "badge": "Best Hardware Bagging System",
+      "bestFor": "Isolating hinges, mounting plates, bumpers, and #8-32 pull screws per door",
+      "centerToCenter": "4\" x 6\" interior fits two 110-degree concealed hinges plus plates",
+      "material": "4-mil virgin LDPE polyethylene",
+      "finish": "Clear with white write-on label block",
+      "priceRange": "$10–$15",
+      "keySpecs": [
+        "4-mil puncture-resistant walls stop #6 screw tips from poking through",
+        "4\" x 6\" footprint accommodates two cup hinges and two pull screws",
+        "Integrated write-on strip accepts permanent marker without smearing"
+      ],
+      "pros": [
+        "Thick 4-mil film resists tearing when stacked in a five-gallon bucket",
+        "Two hinges plus four #6 x 5/8\" screws fit comfortably without cramming"
+      ],
+      "cons": [
+        "Overkill capacity if you only need to store two 1-inch pull screws"
+      ],
+      "analysis": "Standard 2-mil kitchen sandwich bags tear within twenty minutes once sharp #6 x 5/8-inch face-frame screws or 5mm Euro system screws bounce around inside a parts bin. Using 4-mil 4x6-inch industrial zip bags lets you drop both concealed hinges, their face-frame or frameless mounting plates, and the corresponding pull screws for one door into a single sealed pouch. Because the write-on block matches the code inside the 35mm hinge cup, installers never waste time hunting for missing cam-plate shims or mixing 1/2-inch overlay hinges with 1-1/4-inch overlay hardware on adjacent pantry runs.",
+      "queryUS": "4 mil 4x6 reclosable zip bags write on block 100 pack",
+      "queryES": "bolsas zip 4 mil 10x15 cm cierre hermetico"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clockwise-cabinet-numbering-map",
+      "heading": "Why Identical Cabinet Doors Aren't Interchangeable—And How to Map Them",
+      "level": 2,
+      "paragraphs": [
+        "On paper, a kitchen with six 15-inch upper wall cabinets looks like it holds six identical 14-1/2-inch by 29-1/2-inch doors. Once you start rehanging painted doors, reality sets in quickly. Finish carpenters scribe end-cabinet stiles to wavy drywall, countersink 35mm hinge cups with 3mm to 6mm K-tab offsets that vary by a millimeter across older builds, and dial three-way cam screws to compensate for racked boxes.",
+        "Before touching a screwdriver, sketch a quick bird's-eye floor plan on a clipboard and assign every cabinet box a permanent clockwise code starting from the left side of the kitchen entrance. Keep the prefix system dead simple: U for upper wall boxes, B for base cabinets, P for full-height pantry doors, and I for island openings. Pair the number with L or R for hinge swing, and add T or B when a pantry or lazy Susan uses split top and bottom doors.",
+        "Drawer fronts demand the exact same discipline. Label drawer boxes and detachable drawer faces with D1-T (top), D1-M (middle), and D1-B (bottom) from the top rail downward. Even if three drawer boxes share identical 5/8-inch birch sides on Blum TANDEM 563H undermount slides—or 3/4-inch sides on 563F runners—individual drawer faces often carry slight bevel trims on the bottom rail to clear adjacent appliance handles."
+      ],
+      "bullets": [
+        "U1-L / U1-R: Upper cabinet #1, left-hinged and right-hinged doors",
+        "B3-D1 / B3-D2: Base cabinet #3, top drawer front and middle drawer front",
+        "P1-TL / P1-BL: Pantry #1, top-left and bottom-left doors",
+        "I2-R: Island cabinet #2, right-hinged door"
+      ]
+    },
+    {
+      "id": "where-to-mark-doors-without-ruining-paint",
+      "heading": "Where to Place Labels So Primer and Topcoat Never Bury Them",
+      "level": 2,
+      "paragraphs": [
+        "The biggest rookie mistake during a cabinet repaint is writing a door code in pencil on the back rail or sticking tape onto the hinge mounting surface. Sanding scuffs off pencil immediately, and spray primer hides tape markings—or worse, leaves an unpainted square halo once you peel the tape off after two coats of lacquer.",
+        "The cleanest hiding spot on modern concealed-hinge doors is the floor of the upper 35mm hinge cup bore, which sits 12mm to 13mm deep inside the stile. Vacuum any wood dust out of the bore, press a 1-inch strip of tape stamped with your room code flat against the bottom of the cup, and write the same code on a tiny tab placed in the bottom cup as a backup. Then cap the entire 35mm opening with a second disc of low-tack tape trimmed flush with the cup edge so zero primer builds up on the bore walls.",
+        "What if you are refinishing vintage face-frame doors with exposed wrap-around or demountable knife hinges that lack a 35mm cup? Drive a #8-32 UNC machine screw half an inch into one existing pull hole, hang a stamped aluminum or cardboard tag from the screw shank, or write the code on a 3/4-inch tape flag wrapped around the top corner of a sacrificial painting pyramid hook screwed into the top edge."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Never leave painter's tape bridged across the door face or stile edge around a hinge cup. Paint ridges form at the tape seam and chip when pulled. Always cut masking discs flush inside the 35mm cup lip—or punch 35mm adhesive paper dots—so the stile face paints seamlessly right up to the cup bevel."
+      }
+    },
+    {
+      "id": "door-labeling-methods-comparison-table",
+      "heading": "Comparing 4 Cabinet Door & Drawer Labeling Methods",
+      "level": 2,
+      "paragraphs": [
+        "Different door styles and spray setups call for different marking strategies. A door sprayed horizontally on drying racks needs all edges exposed, whereas a door hung vertically from two #6 cup hooks driven into the top edge gives you an effortless place to wire numbered metal tags."
+      ],
+      "table": {
+        "headers": [
+          "Labeling Method",
+          "Best Cabinet Type",
+          "Survives Chemical Stripping?",
+          "Leaves Bare Paint Spot?",
+          "Setup Speed"
+        ],
+        "rows": [
+          [
+            "Tape Inside 35mm Cup + Masking Cap",
+            "Modern Euro concealed-hinge doors",
+            "No (mask after stripping)",
+            "No—cup stays hidden under hinge",
+            "Fast (20 sec/door)"
+          ],
+          [
+            "Stamped Brass/Aluminum Tag on Top Hook",
+            "Vertical spray booths & vintage hinges",
+            "Yes—solvent-proof",
+            "No—pinhole stays on top edge",
+            "Medium (35 sec/door)"
+          ],
+          [
+            "Painter's Tape Flag on #8-32 Pull Screw",
+            "Doors & drawer fronts with pull bores",
+            "No—replace after wash",
+            "No—pull washer covers hole",
+            "Fast (15 sec/door)"
+          ],
+          [
+            "Steel Number Punch on Bottom Rail",
+            "Unpainted hardwood doors (stain-grade)",
+            "Yes—permanent indentation",
+            "No—hidden underneath door",
+            "Slow (45 sec/door)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bagging-hinges-plates-and-screw-threads",
+      "heading": "Bagging Hinges, Mounting Plates, and Pull Screws Without Mixing Overlays",
+      "level": 2,
+      "paragraphs": [
+        "Labeling the wood only solves half the puzzle. A typical kitchen mixes 1/2-inch standard overlay hinges on center stiles with 1-1/4-inch full-overlay plates near refrigerators, plus 165-degree pie-cut hinges on corner cabinets. If you dump forty concealed hinges into one cardboard box, you will burn half a day testing arm cranks and plate heights during reassembly.",
+        "Keep clip-on concealed hinges snapped together with their mounting plates whenever possible, or drop both hinges and all four #6 x 5/8-inch face-frame screws (or 5mm x 13mm Euro system screws) directly into a 4-mil zip bag labeled with the exact door code. Leave the three-way cam screws untouched; if you avoid spinning the depth and side-to-side cams during teardown, each door usually snaps back onto its cabinet box within a millimeter of its original 1/8-inch (3mm) reveal.",
+        "For cabinet pulls and knobs, verify thread standard and screw length before tossing them in the same pouch. Most US pulls use #8-32 UNC machine screws—typically 1 inch long for single 3/4-inch doors, stepping up to 1-1/2 inch or 1-3/4 inch breakaway screws on double-front drawers where a 3/4-inch drawer face attaches over a 3/4-inch box front. Imported European pulls sometimes ship with M4 x 0.7 metric bolts that bind or strip if forced into #8-32 inserts, so keep each door's exact screws with its bag."
+      ]
+    },
+    {
+      "id": "rehanging-order-and-reveal-verification",
+      "heading": "Rehang Sequence & Final Alignment Check",
+      "level": 2,
+      "paragraphs": [
+        "Wait until your final 2K polyurethane or waterborne enamel coat reaches its manufacturer's stacking hardness—often 24 to 72 hours depending on humidity—before peeling the 35mm cup plugs. Use a sharp pick to lift the masking disc from the inside rim so you never nick the fresh film along the back bevel.",
+        "Rehang base cabinets and upper corner cabinets first while working clockwise around your floor map. Before tightening any mounting plate screws into old wood holes, inspect for stripped #6 threads; plugging loose bores with glued bamboo skewers or wooden toothpicks ensures heavy solid-maple doors do not sag a month later. Once every door clicks onto its plates, install fresh 3mm polyurethane bumpers on the top and bottom latch corners, verify consistent 1/8-inch center gaps between paired doors, and thread your #8-32 UNC pull screws snug by hand rather than driving them home with an impact driver."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I write the door number directly on the wood inside the 35mm hinge cup instead of using tape?",
+      "answer": "You can write on bare wood inside the cup with a fine Sharpie, but avoid doing it on raw MDF or open-grain oak where ink bleeds into fibers—and still mask the entire 35mm cup with a 1.41-inch tape plug before spraying. Primer overspray inside the cup wall can tighten tolerances enough that 35mm hinge cups refuse to seat flat."
+    },
+    {
+      "question": "Should I remove the mounting plates from the cabinet face frame before painting?",
+      "answer": "Yes. Always unscrew the mounting plates from the cabinet box before cleaning, sanding, and priming. Painting around plates leaves thick paint ridges that crack when hinges flex, and swapping a hinge later becomes a mess. Put each door's plates into its matching labeled 4-mil zip bag."
+    },
+    {
+      "question": "How do I label drawer fronts that are screwed onto the drawer box from the inside?",
+      "answer": "Remove the four #8 x 1-1/4-inch pan-head mounting screws from inside the drawer box, then stick a labeled piece of painter's tape inside one of the rear #8-32 pull counterbores or across the unexposed center strip where the drawer front meets the box. Mask that tape strip cleanly with a slightly larger patch before spraying the back face."
+    },
+    {
+      "question": "What screw length do I need if my pull screws got mixed up during a repaint?",
+      "answer": "Measure the total wood thickness the #8-32 UNC screw passes through and add 1/4 inch to 3/8 inch for thread engagement inside the pull boss. Standard 3/4-inch doors take 1-inch #8-32 screws, while double-front drawers (1-1/2 inches combined thickness) require 1-1/2-inch or 1-3/4-inch machine screws."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "best-cabinet-door-bumpers-pads"
+  ]
+}

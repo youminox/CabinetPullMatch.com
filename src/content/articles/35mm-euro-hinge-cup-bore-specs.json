@@ -1,0 +1,196 @@
+{
+  "id": 28,
+  "slug": "35mm-euro-hinge-cup-bore-specs",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "35mm European Hinge Cup Bore Specs (Tab & Depth)",
+  "metaDescription": "Understand the K tab distance (3mm–6mm), 12mm–13mm cup depth, and 45mm vs 48mm screw-hole boring patterns before drilling cabinet doors.",
+  "primaryKeyword": "35mm hinge cup bore distance",
+  "secondaryKeywords": [
+    "35mm hinge cup bore distance",
+    "cabinet hinges and overlays guide",
+    "Kreg KHI-HINGE Jig specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"35mm hinge cup bore distance\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-HINGE Jig"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup / 45mm–48mm Screw Pattern",
+    "screwThread": "#6 x 5/8\" Wood or 5mm Euro Dowel",
+    "material": "Carbide Forstner Bit / Nylon Jig",
+    "overlayOrLoad": "3mm–6mm K Tab (11mm–13mm Depth)",
+    "bestFit": "3/4\" (19mm) & 5/8\" (16mm) Cabinet Doors"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "8 min read",
+  "wordCount": 1684,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Standard 35mm European hinges require a 3mm to 6mm K tab distance measured from the door edge to the cup rim, paired with a 12mm to 13mm cup depth (11mm on shallow face-frame compact hinges). Blum uses a 45mm by 9.5mm screw pattern, whereas Salice uses 48mm by 6mm and Hettich uses 52mm by 5.5mm.",
+  "products": [
+    {
+      "name": "Kreg KHI-HINGE Concealed Hinge Jig",
+      "badge": "Shop Standard Boring Jig",
+      "bestFor": "Accurate 35mm cup boring on site or in small cabinet shops without a line-boring press",
+      "centerToCenter": "35mm Cup / 45mm Screw Pattern",
+      "material": "Glass-filled nylon body with 4-cutter carbide-tipped bit",
+      "finish": "Kreg Blue / Precision Machined Steel Bit",
+      "priceRange": "$30–$38",
+      "keySpecs": [
+        "Indexed K-tab cams for 3mm, 4mm, 5mm, and 6mm bore distance",
+        "Custom 4-cutter carbide-tipped 35mm bit with integrated stop collar",
+        "Built-in 1/16\" (1.5mm) screw pilot guides matching Blum 45mm pattern"
+      ],
+      "pros": [
+        "Eliminates drill-press setup when retrofitting kitchen doors on site",
+        "Stop collar locks cup depth cleanly at 12mm–13mm without blowing through 3/4\" stiles"
+      ],
+      "cons": [
+        "Pilot-hole guides align to the 45mm Blum pattern and require manual marking for 48mm Salice cups",
+        "Must be clamped securely on painted Shaker rails to avoid marring the finish"
+      ],
+      "analysis": "For finish carpenters drilling replacement doors or building custom face-frame kitchens with a handheld drill, the Kreg KHI-HINGE Jig turns an error-prone layout task into repeatable production work. Twin indexing cams underneath the glass-filled nylon base snap cleanly to 3mm, 4mm, 5mm, or 6mm K-tab offsets, positioning the 35mm carbide-tipped bit relative to the door edge without manual scribe lines. Because the included 35mm bit incorporates a stepped shoulder and depth-stop collar, setting the bore depth to 12.5mm or 13mm prevents the bit center spur from telegraphing through standard 3/4\" (19mm) MDF or solid maple rails. Two 1/16\" guide bushings flank the main bore at the industry-standard 45mm center-to-center spacing and 9.5mm vertical offset, matching Blum COMPACT and CLIP top cups directly. End-distance stops register 2\" from the top or bottom rail, though sliding the stop out lets you position hinges at 3\" to 4\" centers to clear five-piece Shaker tenons.",
+      "queryUS": "Kreg KHI-HINGE Concealed Hinge Jig 35mm",
+      "queryES": "Kreg KHI-HINGE plantilla bisagra cazoleta 35mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "k-tab-distance-math",
+      "heading": "What the K Tab Distance Controls (3mm to 6mm Explained)",
+      "level": 2,
+      "paragraphs": [
+        "On European hinge spec sheets, the space between the outside edge of the cabinet door and the nearest rim of the 35mm cup bore is labeled the K dimension, tab distance, or boring distance (sometimes written as the C-dimension on Blum face-frame sheets). Note that this measurement is taken from the edge of the door to the perimeter of the hole—not to the center point of the 35mm circle. If a hinge specifies a 4mm K tab, the center of your 35mm Forstner bit sits 21.5mm (4mm + 17.5mm radius) inboard from the door edge.",
+        "Adjusting the K tab shifts the entire door's starting overlay before you ever turn a side-adjustment screw. Every 1mm you increase the K tab pulls the door 1mm further across the cabinet side wall or face frame, adding 1mm to the effective overlay. Conversely, dropping from a 5mm tab to a 3mm tab subtracts 2mm of overlay and increases the reveal gap between paired doors. Most frameless Euro hinges operate within a 3mm to 7mm boring window, with 4mm or 5mm serving as the shop baseline for 3/4\" (19mm) doors."
+      ],
+      "bullets": [
+        "3mm K Tab (20.5mm to center): Required fixed setback on most face-frame compact hinges such as the Blum 38N series; leaves the thinnest wood rim and maximizes clearance on thick profiles.",
+        "4mm to 5mm K Tab (21.5mm–22.5mm to center): Standard frameless shop setting for 3/4\" doors using 0mm mounting plates to yield 16mm to 18mm (5/8\" to 11/16\") of full overlay.",
+        "6mm K Tab (23.5mm to center): Used when extra overlay is needed over 3/4\" side panels or when edge-banding thickness pushes the door pivot point outward."
+      ],
+      "callout": {
+        "label": "Carpentry Warning: Minimum Door Clearance",
+        "text": "Thick cabinet doors (7/8\" or 1\" custom hardwood, or raised-edge beveled profiles) pivot wider as they swing open. Drilling a 6mm K tab on a 7/8\" door can cause the outer corner of the door to pinch against the adjacent door or cabinet carcass at 90 degrees—drop to a 3mm or 4mm tab and verify the manufacturer's minimum reveal chart."
+      }
+    },
+    {
+      "id": "cup-depth-and-bit-geometry",
+      "heading": "Cup Depth (11mm vs 13mm) and Spur Blowout Prevention",
+      "level": 2,
+      "paragraphs": [
+        "Bore depth is just as unforgiving as edge setback. Full-feature frameless Euro hinges with integrated soft-close dampers—including Blum CLIP top BLUMOTION 71B3550 and Salice Silentia—house their hydraulic cylinders inside the cup and require a full 13mm (just over 1/2\") bore depth so the hinge flange seats flush against the door back. Shallow face-frame compact hinges like the Blum 38N355B.08 and 39C355B.20 pack a shallower mechanism that seats cleanly at 11mm (7/16\").",
+        "The hidden trap when drilling standard 3/4\" (19mm) doors is the center brad point on standard woodshop Forstner bits. A typical hardware-store Forstner bit features a 3mm to 4mm proud center spur. If you bore the flat bottom of the cup to 13mm, a 4mm spur reaches 17mm deep—leaving less than 2mm of veneer or MDF skin before dimpling or punching right through the show face of the door. Dedicated 35mm hinge-boring bits manufactured for line-boring machines and jigs like the Kreg KHI-HINGE grind that center spur down to roughly 1mm, keeping at least 4.5mm to 5mm of solid backing intact on a 19mm door."
+      ]
+    },
+    {
+      "id": "boring-patterns-compared",
+      "heading": "45mm vs 48mm vs 52mm Screw-Hole Boring Patterns",
+      "level": 2,
+      "paragraphs": [
+        "Once the 35mm cup drops into the bore, two small #6 x 5/8\" wood screws or 8mm press-in Euro dowels lock the hinge flange square to the door stile. Those two mounting holes do not share a single universal spacing across brands. Measuring only the cup diameter and ignoring the screw-hole pattern guarantees misaligned pilot holes when swapping brands during a cabinet refacing job.",
+        "Always check the two numbers on a hinge blueprint: the horizontal center-to-center distance between the two mounting ears, and the vertical offset measured from the horizontal centerline of the 35mm cup toward the back of the cup. Blum owns the North American market with its 45/9.5mm geometry, while European ready-to-assemble (RTA) cabinets and imported millwork frequently arrive pre-bored for Salice's 48/6mm or Hettich's 52/5.5mm patterns."
+      ],
+      "table": {
+        "headers": [
+          "Hardware Brand / Series",
+          "Screw Spacing (CC)",
+          "Offset from Cup Center",
+          "Typical Cup Depth",
+          "Supported K Tab Range"
+        ],
+        "rows": [
+          [
+            "Blum CLIP top BLUMOTION",
+            "45mm",
+            "9.5mm",
+            "13mm (1/2\"+)",
+            "3mm–7mm"
+          ],
+          [
+            "Blum COMPACT Face-Frame",
+            "45mm",
+            "9.5mm",
+            "11mm (7/16\")",
+            "3mm Fixed (most models)"
+          ],
+          [
+            "Salice Series 200 / Silentia",
+            "48mm",
+            "6.0mm",
+            "11mm–13mm",
+            "3mm–6mm"
+          ],
+          [
+            "Grass Tiomos / TEC Soft-Close",
+            "42mm (TEC) / 45mm (Tiomos)",
+            "9.5mm",
+            "11mm (TEC) / 12.6mm",
+            "2.5mm–6mm"
+          ],
+          [
+            "Hettich Sensys",
+            "52mm",
+            "5.5mm",
+            "12.8mm",
+            "3mm–7mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vertical-placement-shaker-doors",
+      "heading": "Vertical Hinge Placement and Shaker Rail Clearance",
+      "level": 3,
+      "paragraphs": [
+        "Most cabinetmakers default to locating top and bottom hinge centers 3\" to 4\" (76mm to 100mm) from the top and bottom edges of the door. On slab MDF or plywood doors, 3\" (76mm) provides rigid anti-sag leverage. On five-piece Shaker doors with 2-1/4\" or 2-1/2\" rails, however, boring at 3\" puts the edge of the 35mm cup perilously close to the glue line where the horizontal rail tongue enters the vertical stile groove.",
+        "To keep the entire 35mm cup inside solid stile stock—or cleanly straddling a full-depth mortise without hitting a loose stub-tenon seam—bump the vertical cup center to 3-1/2\" or 4\" from the door ends when building narrow-rail Shaker fronts. For tall pantry doors over 40\" high or exceeding 20 pounds, add a third center hinge (and a fourth above 60\") rather than squeezing the top hinge closer to the corner."
+      ],
+      "bullets": [
+        "Doors up to 36\" tall: 2 hinges, centered 3-1/2\" to 4\" from top and bottom edges.",
+        "Doors 37\" to 60\" tall: 3 hinges, with the middle hinge centered or biased slightly upward toward the top third to carry sagging torque.",
+        "Doors 61\" to 80\" tall: 4 hinges spaced evenly, checking combined door weight against the hinge spec (typically 15–22 lbs per pair)."
+      ]
+    },
+    {
+      "id": "drill-press-vs-handheld-jig",
+      "heading": "Setting Up a Drill Press Stop vs Handheld Hinge Jigs",
+      "level": 2,
+      "paragraphs": [
+        "In a production cabinet shop, a dedicated drill press with a clamped fence or a pneumatic Blum Minipress sets K-tab distance once across an entire kitchen run. Lock the fence at 21.5mm from the bit center for a 4mm K tab, clamp a stop block at 90mm for the top and bottom ends, and verify depth on a scrap offcut of identical 3/4\" stock using digital calipers before touching a finished door.",
+        "On remodeling jobs or small custom runs where hauling tall pantry doors to a drill press invites scratches, a self-indexing handheld jig such as the Kreg KHI-HINGE maintains parallel alignment with the door edge. Keep drill speed moderate (around 1,000 to 1,400 RPM) and clear wood chips twice during each plunge; overheating a carbide 35mm cutter in melamine-coated particleboard or maple scorches the bore walls and dulls the outer rim spurs prematurely."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the most common 35mm hinge cup bore distance for kitchen cabinets?",
+      "answer": "For frameless European cabinets with 3/4\" (19mm) doors, 4mm or 5mm is the standard K-tab bore distance from the door edge to the rim of the 35mm cup. For traditional US face-frame wraparound hinges like the Blum 38N series, the bore distance is almost always fixed at 3mm."
+    },
+    {
+      "question": "Can I use a 48mm Salice hinge in a door pre-drilled for a 45mm Blum pattern?",
+      "answer": "Not without plugging or using dowels carefully. The 35mm cup diameter matches, but the two #6 mounting screw holes sit 48mm apart at a 6mm offset instead of 45mm apart at a 9.5mm offset—causing the new screws to intersect and tear out the edges of the existing pilot holes unless you glue maple dowels into the old holes first."
+    },
+    {
+      "question": "How deep should a 35mm hinge cup hole be drilled on a 3/4-inch cabinet door?",
+      "answer": "Drill 12.5mm to 13mm deep for soft-close frameless Euro hinges like Blum CLIP top BLUMOTION, or 11mm (7/16\") deep for compact face-frame hinges. Always use a low-spur hinge-boring bit so the center point stops short of the 19mm (3/4\") door face."
+    },
+    {
+      "question": "Does changing the K tab distance affect my cabinet door overlay?",
+      "answer": "Yes. Increasing the K tab distance by 1mm moves the door 1mm further over the cabinet side panel or face frame, increasing overlay by 1mm. Reducing the K tab pulls the door outward toward the edge, reducing overlay and widening the reveal."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-hinge-repair-plates-mdf-doors"
+  ]
+}

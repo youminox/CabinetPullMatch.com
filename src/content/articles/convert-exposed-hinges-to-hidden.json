@@ -1,0 +1,228 @@
+{
+  "id": 142,
+  "slug": "convert-exposed-hinges-to-hidden",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Convert Exposed Hinges to Hidden Soft-Close",
+  "metaDescription": "Can you swap old 1980s semi-concealed hinges for hidden European hinges? Check stile width, 3/8\" lipped rabbets, hole filling, and overlay.",
+  "primaryKeyword": "convert exposed hinges to concealed",
+  "secondaryKeywords": [
+    "convert exposed hinges to concealed",
+    "cabinet hinges and overlays guide",
+    "Kreg KHI-HINGE specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"convert exposed hinges to concealed\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-HINGE",
+    "Blum 38N355B.08"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup Bore (1-3/8\")",
+    "screwThread": "#6 x 5/8\" Cup / #8 x 3/4\" Frame",
+    "material": "Nickel-Plated Steel / Carbide Jig",
+    "overlayOrLoad": "1/2\" Standard Face-Frame Overlay",
+    "bestFit": "1970s–1990s Flat-Back 3/4\" Doors"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "10 min read",
+  "wordCount": 1984,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Yes, you can convert exposed or semi-concealed cabinet hinges to hidden 35mm soft-close European hinges if your doors are at least 5/8\" to 3/4\" thick and have flat backs. Measure your exact face-frame overlay (usually 1/2\"), verify you do not have 3/8\" rabbeted lipped doors, plug old screw holes with glued hardwood dowels, and bore 35mm cups at the matching tab distance.",
+  "products": [
+    {
+      "name": "Kreg KHI-HINGE Concealed Hinge Jig",
+      "badge": "Best Boring Jig",
+      "bestFor": "Accurately drilling 35mm European hinge cups on 3/4\" retrofitted doors",
+      "centerToCenter": "35mm cup bore with 3mm, 4mm, 5mm, or 6mm indexed edge tab",
+      "material": "Glass-filled nylon body with carbide-tipped 35mm Forstner bit",
+      "finish": "Kreg Blue / Steel Stop Collar",
+      "priceRange": "$32–$40",
+      "keySpecs": [
+        "Indexed twin-cam edge offsets: 3mm, 4mm, 5mm, and 6mm",
+        "4-cutter carbide-tipped 35mm bit with depth-stop collar",
+        "Built-in 1/16\" pilot-hole guides for cup mounting screws"
+      ],
+      "pros": [
+        "Eliminates drill-press setup when retrofitting 15 to 30 existing kitchen doors",
+        "Positive stop collar prevents blowing through the front face of 3/4\" oak or maple doors"
+      ],
+      "cons": [
+        "Requires clamping to a flat door back—cannot sit squarely over an unfilled 3/8\" rabbeted lip"
+      ],
+      "analysis": "Retrofitting a full kitchen from old semi-concealed wrap hinges to European soft-close hardware means drilling two or three 35mm cups per door without a single blowout. The Kreg KHI-HINGE uses dual rotating cams to lock the bore edge distance (the K tab) at 3mm, 4mm, 5mm, or 6mm, ensuring every door lines up consistently with your face-frame plates. Its four-cutter carbide bit slices cleanly through 1980s red oak and hard maple without scorching, and the steel stop collar lets you dial in an exact 11mm depth for compact Blum 38N cups or 12.5mm for frameless clip-top hinges. Built-in 1/16\" pilot holes match standard 45mm cup screw centers so your screws never split narrow rail ends.",
+      "queryUS": "Kreg KHI-HINGE Concealed Hinge Jig 35mm",
+      "queryES": "Kreg KHI-HINGE plantilla bisagra cazoleta 35mm"
+    },
+    {
+      "name": "Blum 38N355B.08 Compact 38N 1/2\" Overlay Soft-Close Hinge",
+      "badge": "Best Retrofit Hinge",
+      "bestFor": "Swapping 1980s 1/2\" overlay semi-concealed face-frame doors to soft-close",
+      "centerToCenter": "35mm cup bore (11mm shallow cup depth, 3mm fixed edge tab)",
+      "material": "Stamped nickel-plated steel with integrated BLUMOTION damper",
+      "finish": "Nickel-Plated",
+      "priceRange": "$45–$65 (10-pack)",
+      "keySpecs": [
+        "Fixed 1/2\" (12.7mm) overlay on face-frame stiles",
+        "Shallow 7/16\" (11mm) cup depth protects thinner 5/8\"–3/4\" doors",
+        "105° opening angle with 3-way cam adjustment (+/-1/8\" height, +/-1/16\" side, depth)"
+      ],
+      "pros": [
+        "Wrap-around frame mount indexes directly off the inside edge of 3/4\" stiles",
+        "Deactivation switch lets you turn off soft-close on small lightweight doors"
+      ],
+      "cons": [
+        "Overlay is fixed per hinge model (you cannot convert a 1/2\" hinge into a 1-1/4\" overlay via screw adjustment)"
+      ],
+      "analysis": "Most 1980s and 1990s oak, hickory, and thermofoil face-frame kitchens were built with a 1/2\" door overlay—the exact geometry the Blum Compact 38N355B.08 was engineered to fit. Unlike deep European clip-top hinges that demand a 13mm cup bore and bulky cruciform plates inside the cabinet box, the 38N uses a shallow 11mm (7/16\") cup depth and wraps snugly onto the 3/4\" edge of a standard face-frame stile. Its built-in BLUMOTION hydraulic damper requires zero add-on bumper adapters, and the single-piece three-way cam adjusters correct the slight racking common in older settled cabinets. For heavier tall pantry doors, each hinge also includes an overload safety release and a soft-close deactivation tab.",
+      "queryUS": "Blum 38N355B.08 Compact 38N 1/2 inch overlay soft close hinge",
+      "queryES": "Blum 38N355B.08 bisagra oculta cierre suave"
+    }
+  ],
+  "sections": [
+    {
+      "id": "check-door-profile-before-drilling",
+      "heading": "Why Your Old Door Edge Profile Decides Everything",
+      "level": 2,
+      "paragraphs": [
+        "Before ordering a box of 35mm European hinges, pull one door off and inspect the back perimeter. American cabinets from the 1970s through the early 1990s generally fall into two completely different door profiles: flat-back overlay doors and 3/8\" rabbeted (lipped) doors. Flat-back doors—even raised-panel cathedral oak doors—have at least a 2\" wide flat rail and stile on the back face. Those convert cleanly to concealed hinges.",
+        "Lipped 3/8\" rabbeted doors are the classic trap. A router cut a 3/8\" deep by 3/8\" wide step around all four back edges so half the door thickness tucks inside the opening while the front lip overlaps the face frame by 3/8\". Because a 35mm cup bore sits 3mm to 6mm (roughly 1/8\" to 1/4\") from the door's outer edge, that 3/8\" wide step runs directly through the hinge cup and mounting ears. Drilling a 35mm Forstner bit across an uneven rabbet causes bit chatter, oval holes, and zero structural backing for the cup flange."
+      ],
+      "bullets": [
+        "Flat-back 3/4\" solid or veneered doors: Ready for standard 11mm–13mm deep 35mm cup boring.",
+        "Flat-back 5/8\" doors: Safe only with shallow-cup hinges like the Blum Compact 38N (11mm bore) and careful stop-collar calibration.",
+        "3/8\" rabbeted/lipped doors: Cannot accept standard Euro cups unless you glue 3/8\" thick hardwood filler strips flush into the rabbet behind each hinge location—or replace the doors."
+      ],
+      "callout": {
+        "label": "Field Check",
+        "text": "Measure door thickness with digital calipers before touching a drill. Older 1970s hollow-core or 1/2\" plywood slab doors do not have enough meat for a 1/2\" deep 35mm cup; the bit pilot spur will punch straight through the finished front veneer."
+      }
+    },
+    {
+      "id": "conversion-compatibility-matrix",
+      "heading": "Old Hinge Type vs. Concealed Conversion Matrix",
+      "level": 2,
+      "paragraphs": [
+        "Matching the replacement hinge series to your cabinet's frame construction prevents wasted hardware returns and door collisions. Use the matrix below to map what is currently screwed to your cabinets to the concealed hardware geometry required."
+      ],
+      "table": {
+        "headers": [
+          "Existing Cabinet & Door Setup",
+          "Door Thickness & Back",
+          "Concealed Conversion Path",
+          "Cup Depth / Edge Tab",
+          "Viability"
+        ],
+        "rows": [
+          [
+            "Face-frame, 1/2\" overlay semi-concealed wrap hinge",
+            "3/4\" flat back",
+            "Blum Compact 38N355B.08 (1/2\" wrap mount)",
+            "11mm depth / 3mm tab",
+            "Direct Swap"
+          ],
+          [
+            "Face-frame, 3/8\" overlay exposed knuckle hinge",
+            "3/4\" flat back",
+            "Blum Compact 38N355B.06 (3/8\" overlay)",
+            "11mm depth / 3mm tab",
+            "Direct Swap"
+          ],
+          [
+            "Face-frame, 1-1/4\" full overlay butt/knife hinge",
+            "3/4\" flat back",
+            "Blum Compact 39C355B.20 (1-1/4\" overlay)",
+            "13mm depth / 4.5mm tab",
+            "Direct Swap"
+          ],
+          [
+            "Face-frame, 3/8\" inset rabbeted (lipped) door",
+            "3/4\" with 3/8\" rabbet",
+            "Glue 3/8\" maple shim in rabbet or stay semi-concealed",
+            "N/A without shim",
+            "Modified Only"
+          ],
+          [
+            "Narrow 1\"–1-1/4\" center stile (double doors)",
+            "3/4\" flat back",
+            "Blum Compact 38N edge-mount or narrow-cup plate",
+            "11mm depth / 3mm tab",
+            "Check Clearance"
+          ],
+          [
+            "Frameless 3/4\" box with exposed pivot hinges",
+            "3/4\" flat back",
+            "110° Clip-Top Euro hinge + 0mm cruciform plate",
+            "13mm depth / 3–5mm tab",
+            "Direct Swap"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cabinet-installation-math-overlay-and-k-tab",
+      "heading": "Cabinet Installation Math: Overlay, Stile Width, and K-Tab",
+      "level": 2,
+      "paragraphs": [
+        "Semi-concealed hinges have fixed wrap offsets stamped into their leaf, whereas concealed face-frame hinges use the exact overlap of the door onto the stile to determine which part number you buy. Measure your opening width and door width accurately to the nearest 1/16\". For a single door covering one cabinet opening, calculate overlay with this formula: Overlay = (Door Width - Opening Width) / 2. For a pair of double doors sharing a single opening, use: Overlay = (Left Door Width + Right Door Width + 1/8\" Center Gap - Opening Width) / 2.",
+        "On most 1980s builder-grade oak cabinets, a 15\" wide door covers a 14\" opening, producing an exact 1/2\" overlay on each stile. When two doors meet on a center mullion stile—or when one opening sits next to an appliance or wall—check the stile width and door swing protrusion. Concealed hinges pivot from an internal articulated arm rather than an exposed exterior barrel, so the outer vertical edge of the door swings slightly inward during the first 30° of opening. Leaving at least a 1/8\" reveal between paired doors and 3/16\" clearance next to return walls or refrigerator panels prevents edge binding.",
+        "Equally critical is the K-tab (bore distance), which is the strip of raw wood left between the outside edge of the door and the outer lip of the 35mm hole. Because a 35mm Forstner bit has a radius of 17.5mm, setting your K-tab to 3mm puts the center point of the bit at 20.5mm (roughly 13/16\") from the door edge. Blum Compact 38N hinges lock specifically to a 3mm tab, while Blum 39C full-overlay hinges require a 4.5mm tab. Never guess this offset freehand; shifting the cup just 2mm inward steals 2mm of overlay and can leave an ugly gap showing your face frame."
+      ]
+    },
+    {
+      "id": "plugging-old-holes-and-hiding-tan-lines",
+      "heading": "Plugging Old Screw Holes and Dealing With Finish Tan Lines",
+      "level": 2,
+      "paragraphs": [
+        "Exposed butterfly and variable-overlay hinges leave two or three #6 screw holes directly on the visible face of the frame stile and on the outer edge or back of the door. Simply packing wood filler or putty into those holes is a rookie mistake: when the new concealed hinge plate's #8 x 3/4\" screw lands within 1/4\" of an old hole, putty crumbles and lets the door sag within six months.",
+        "Instead, drill out damaged face-frame holes with a 3/16\" or 1/4\" brad-point bit, coat fluted hardwood dowel pins (or tightly bundled birch toothpicks for small #6 holes) in yellow PVA wood glue, tap them flush, and pare them flat with a sharp 3/4\" bevel-edge chisel or flush-cut pull saw. On painted cabinets, skim-coat with two-part polyester filler, sand with 220-grit, prime, and topcoat.",
+        "On stained oak, maple, or cherry doors, expect a noticeable color contrast—often called a hardware tan line—where the old exterior hinge wing shielded the wood from decades of kitchen UV light and cooking oils. Clean the area with mineral spirits to strip greasy residue, lightly scuff-sand with 220-grit strictly along the wood grain, and blend the pale footprint using a tinted gel stain or furniture touch-up marker before sealing with satin wipe-on polyurethane."
+      ]
+    },
+    {
+      "id": "step-by-step-retrofit-workflow",
+      "heading": "Step-by-Step Concealed Hinge Retrofit Workflow",
+      "level": 2,
+      "paragraphs": [
+        "Once your doors are prepped and holes are plugged, work one cabinet run at a time so doors never get mixed up between slightly out-of-square openings.",
+        "Mount the new hinges into the 35mm cups first, lay a 24\" aluminum straightedge across both hinge backs so they sit perfectly parallel to the door edge, and drive #6 x 5/8\" screws through the cup flanges. Rest the door onto a 1/8\" shim or taped story stick along the bottom rail of the face frame, press the wrap-around hinge flanges tight against the inside edge of the vertical stile, and drive the frame screws into pre-drilled 3/32\" pilot holes. Finish by dialing the three cam screws on each hinge: top-to-bottom alignment first so adjacent doors share an even sightline, side-to-side overlay second for a uniform 1/8\" center reveal, and in-and-out depth last so the door bumpers kiss the face frame quietly without bouncing."
+      ],
+      "bullets": [
+        "Set hinge cup centerlines 3\" to 4\" from the top and bottom edges of standard 30\" doors to keep screws out of mitered or cope-and-stick rail joints.",
+        "Add a third center hinge on tall pantry doors over 42\" or heavy solid-hardwood doors exceeding 18 lbs.",
+        "Test full 105° swing clearance against adjacent drawer pulls or window casing before drilling the entire kitchen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you convert 3/8\" lipped (rabbeted) cabinet doors to hidden hinges?",
+      "answer": "Not directly with standard 35mm cup hinges, because the 3/8\" stepped rabbet cuts right through the spot where the hinge cup and edge tab sit. To convert lipped doors, you must either glue 3/8\" thick solid wood filler blocks flush into the rabbet behind each hinge location—which leaves a visible patch when opened—or replace the doors with flat-back overlay doors. Otherwise, stick with 3/8\" inset semi-concealed wrap hinges."
+    },
+    {
+      "question": "How thick does a cabinet door need to be for a 35mm concealed hinge cup?",
+      "answer": "Most standard European clip-top hinges require a 12.5mm to 13mm deep bore, meaning a full 3/4\" (19mm) thick door is strongly recommended. If your older doors measure 5/8\" (16mm) thick, choose a shallow-cup face-frame hinge like the Blum Compact 38N series, which only needs an 11mm (7/16\") bore depth and leaves roughly 3/16\" of solid wood behind the cup."
+    },
+    {
+      "question": "What if my old cabinets have a 1/2\" overlay on one door and 3/8\" on another?",
+      "answer": "Older site-built or settled cabinets frequently vary by 1/16\" to 1/8\" across openings. Measure every opening width and door width before ordering. Order Blum 38N355B.08 (1/2\" overlay) for standard doors and 38N355B.06 (3/8\" overlay) where stiles are narrower; each hinge still gives +/- 1/16\" of side cam adjustment to true up uneven gaps."
+    },
+    {
+      "question": "Do I need different screw sizes when mounting European hinges into old oak face frames?",
+      "answer": "Yes. Drive #6 x 5/8\" flat-head or truss-head wood screws into the door cup ears so the tips never poke through a 3/4\" door, and use #8 x 3/4\" or #10 x 3/4\" pan-head screws into the face-frame stile. Always pre-drill 3/32\" pilot holes in hard oak or maple frames to prevent snapping screw heads."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-lazy-susan-corner-cabinet-hinges"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 208,
+  "slug": "dowel-vs-screw-on-hinge-cups",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Dowel-Mount vs Screw-On vs Inserta Hinge Cups",
+  "metaDescription": "Know which 35mm hinge cup style fits your factory-bored door: #6 × 5/8\" wood screws, 8mm press-in nylon dowels, or tool-free Inserta.",
+  "primaryKeyword": "dowel vs screw on cabinet hinges",
+  "secondaryKeywords": [
+    "dowel vs screw on cabinet hinges",
+    "cabinet hinges and overlays guide",
+    "Blum 71B3550 Screw-On specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"dowel vs screw on cabinet hinges\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum 71B3550 Screw-On"
+  ],
+  "specBadge": {
+    "holeCenter": "45 mm Flanking Pattern (35 mm Cup)",
+    "screwThread": "#6 x 5/8\" Wood Screws vs. Ø 8 mm Nylon Dowels",
+    "material": "Nickel-Plated Steel Cup + Nylon Expansion Sleeves",
+    "overlayOrLoad": "13 mm Min Cup Depth / 3–7 mm K Tab Distance",
+    "bestFit": "Solid Wood Doors (Screw-On) vs. TFL/MDF (Dowel/Inserta)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min read",
+  "wordCount": 1168,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "All three European hinge cups share a 35 mm bore and 13 mm depth, yet anchor differently at the 45 mm pattern. Screw-on cups use #6 × 5/8\" wood screws in solid stiles, press-in dowels expand inside 8 mm bores via a shop press, and Inserta locks into those 8 mm holes with a tool-free lever.",
+  "products": [
+    {
+      "name": "Blum 71B3550 CLIP top BLUMOTION 110° Screw-On Hinge",
+      "badge": "Best for Solid Wood & DIY",
+      "bestFor": "Solid wood Shaker doors, cabinet refacing, and field installs without an 8 mm boring press",
+      "centerToCenter": "35 mm cup / 45 mm screw spacing",
+      "material": "Nickel-plated steel cup & arm",
+      "finish": "Nickel-Plated",
+      "priceRange": "$6–$9 (plate often separate)",
+      "keySpecs": [
+        "110° opening angle with integrated BLUMOTION soft-close switch",
+        "35 mm cup, 13 mm min depth, 3–7 mm K tab",
+        "Mounts with two #6 x 5/8\" (3.5 mm x 15–17 mm) screws"
+      ],
+      "pros": [
+        "Drills with a standard 35 mm Forstner bit and jig",
+        "Easy retrofit for worn screw-on European hinges"
+      ],
+      "cons": [
+        "Lower pullout hold in particleboard than 8 mm dowels",
+        "Check listings—often ships without 173L6100 plate"
+      ],
+      "analysis": "For cabinet refacing crews and custom woodworkers building maple, oak, or walnut Shaker doors, the Blum 71B3550 screw-on hinge is the cleanest field option. Needing only a single 35 mm cup hole bored 13 mm deep at a 3 mm to 6 mm tab distance, you can bore doors accurately with a portable concealed-hinge jig and drive two #6 × 5/8\" wood screws straight into dense hardwood stiles. Always check whether your Amazon pack bundles the matching 0 mm cruciform plate (Blum 173L6100) for full-overlay frameless boxes.",
+      "queryUS": "Blum 71B3550 110 degree screw on soft close hinge",
+      "queryES": "Blum 71B3550 bisagra cazoleta atornillar 110 grados"
+    },
+    {
+      "name": "Blum 71B3590 CLIP top BLUMOTION 110° INSERTA Hinge",
+      "badge": "Best for 8 mm Factory Bores",
+      "bestFor": "Replacing hinges on CNC-bored TFL, MDF, or IKEA-style doors with twin 8 mm holes",
+      "centerToCenter": "35 mm cup + twin Ø 8 mm at 45 mm",
+      "material": "Nickel-plated steel cup + nylon expansion sleeves",
+      "finish": "Nickel-Plated",
+      "priceRange": "$7–$10",
+      "keySpecs": [
+        "Fits factory 35 mm + twin 8 mm x 13 mm (45 mm) pattern",
+        "Tool-free flip-down cam lever—no press ram required",
+        "Shares 110° geometry & CLIP plates with 71B3550/71B3580"
+      ],
+      "pros": [
+        "Drops into factory 8 mm bores in under five seconds",
+        "Removable cleanly before repainting or swapping doors"
+      ],
+      "cons": [
+        "Costs slightly more per hinge than 71B3550",
+        "Requires exact 45 mm flanking spacing"
+      ],
+      "analysis": "When removing a failing hinge exposes two clean 8 mm holes flanking the 35 mm cup, skip the press-in 71B3580 unless you own a Blum Minipress. Choose the Blum 71B3590 INSERTA instead. It fits the exact same 35 mm cup and twin 8 mm holes spaced 45 mm apart, expanding radially when you press the integrated cam lever shut by hand. You keep factory-grade dowel pullout resistance in laminate and MDF cores while retaining tool-free removal anytime doors need refinishing.",
+      "queryUS": "Blum 71B3590 INSERTA 110 degree soft close hinge",
+      "queryES": "Blum 71B3590 INSERTA bisagra cazoleta 8mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "three-cup-anchors-decoded",
+      "heading": "Screw-On vs. Press-In Dowel vs. Tool-Free Inserta Cups",
+      "level": 2,
+      "paragraphs": [
+        "From the outside of a closed cabinet, a Blum 71B3550 (screw-on), 71B3580 (press-in dowel), and 71B3590 (Inserta) look and swing identically. Every model opens 110 degrees, snaps onto the same CLIP mounting plates, and houses the exact same BLUMOTION damper.",
+        "The difference sits inside the back face of the door. Ordering screws for a door already drilled with 8 mm dowel bores leaves #6 wood screws spinning in empty air, while dowel hinges cannot seat into un-bored solid maple."
+      ],
+      "table": {
+        "headers": [
+          "Specification",
+          "Screw-On (71B3550)",
+          "Press-In Dowel (71B3580)",
+          "Inserta (71B3590)"
+        ],
+        "rows": [
+          [
+            "Main Cup Bore",
+            "Ø 35 mm x 13 mm min",
+            "Ø 35 mm x 13 mm min",
+            "Ø 35 mm x 13 mm min"
+          ],
+          [
+            "Flanking Holes",
+            "~2.5 mm pilot dimples",
+            "Twin Ø 8 mm x 13 mm",
+            "Twin Ø 8 mm x 13 mm"
+          ],
+          [
+            "Flanking Spacing",
+            "45 mm (Blum standard)",
+            "45 mm center-to-center",
+            "45 mm center-to-center"
+          ],
+          [
+            "Install Method",
+            "#2 Phillips / Pozi screws",
+            "Blum Minipress / ram",
+            "Hand flip-down cam lever"
+          ],
+          [
+            "Serviceability",
+            "Unscrew; watch soft MDF",
+            "Pry-out damages dowels",
+            "Flip cam open; reusable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "core-material-hold-strength",
+      "heading": "Why Core Material Dictates Screws vs. 8 mm Dowels",
+      "level": 2,
+      "paragraphs": [
+        "In thermally fused laminate (TFL), particleboard, and MDF slab doors, short #6 × 5/8\" wood screws grip only shallow compressed fibers. Repeated tugging on tall pantry doors eventually strips those short threads.",
+        "Expanding 8 mm nylon dowels anchor across the full 13 mm depth of the bore wall, distributing radial clamping pressure far better in engineered cores. Conversely, inside solid hardwood stiles like maple, cherry, or white oak, #6 × 5/8\" screws bite dense wood fibers cleanly without drilling large 8 mm holes near thin rail tenons."
+      ]
+    },
+    {
+      "id": "exact-35mm-cup-boring-math",
+      "heading": "Measuring K-Tab Distance, 45 mm Pattern, and 13 mm Cup Depth",
+      "level": 2,
+      "paragraphs": [
+        "Pull one old hinge and verify three measurements with a metric rule before buying replacements. Confirm the cup bore is 35 mm wide and at least 13 mm deep so the soft-close piston clears the pocket floor (older non-soft-close cups sometimes measured 11.5 mm).",
+        "Next, measure the K-tab distance from the door edge to the nearest edge of the 35 mm hole; Blum 110° hinges accept 3 mm to 7 mm (4 mm or 5 mm standard). Finally, check center-to-center spacing between the two flanking holes: Blum uses 45 mm (offset 9.5 mm from cup center), whereas some Grass or Salice hardware uses 42 mm or 48 mm patterns."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Never hammer a press-in 71B3580 dowel hinge with a steel mallet—uneven impact bends the soft-close cup. Without a shop press, use the tool-free 71B3590 Inserta."
+      }
+    },
+    {
+      "id": "converting-8mm-dowel-to-screw-on",
+      "heading": "Converting Factory 8 mm Dowel Doors to Screw-On Hinges",
+      "level": 2,
+      "paragraphs": [
+        "If your existing door has an odd 42 mm or 48 mm dowel pattern—or you already own screw-on 71B3550 hinges—you can convert twin 8 mm bores safely. Glue 8 mm fluted hardwood birch dowels flush into the bores with PVA wood glue, let cure overnight, square the screw-on hinge inside the 35 mm cup, pre-drill 3/32\" pilot holes 1/2\" deep, and drive #6 × 5/8\" screws."
+      ],
+      "bullets": [
+        "Verify 45 mm spacing before ordering Inserta; 42 mm or 48 mm doors require dowel plugging.",
+        "Limit screws strictly to 5/8\" (15–17 mm) on 3/4\" doors so tips never dimple the front finish."
+      ]
+    },
+    {
+      "id": "mounting-plate-compatibility",
+      "heading": "Mounting Plates and Overlay Math Across Cup Styles",
+      "level": 2,
+      "paragraphs": [
+        "Cup mounting never changes door overlay. Screw-on 71B3550, dowel 71B3580, and Inserta 71B3590 all clip onto the exact same cabinet mounting plates—such as the 0 mm Blum 173L6100 screw-on wing plate on 3/4\" frameless boxes—yielding ~16 mm (5/8\") full overlay with ±2 mm cam adjustment."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put screw-on hinges into doors drilled with 8 mm dowel holes?",
+      "answer": "Not without plugging the bores first—#6 × 5/8\" screws drop straight through 8 mm holes. Glue 8 mm fluted hardwood dowels flush and drill 3/32\" pilots, or buy Blum 71B3590 Inserta hinges if the spacing is 45 mm."
+    },
+    {
+      "question": "Are press-in dowel hinges stronger than screw-on hinges?",
+      "answer": "In particleboard, TFL, and MDF cores, 8 mm expanding dowels resist pullout better than short #6 × 5/8\" screws. In solid maple or oak stiles, wood screws hold equally well."
+    },
+    {
+      "question": "How do I install Blum 71B3580 dowel hinges without a Blum Minipress?",
+      "answer": "Buy the Blum 71B3590 Inserta instead. It fits the exact same 35 mm cup and twin 8 mm x 45 mm holes and locks via a hand-operated cam lever without hammering."
+    },
+    {
+      "question": "Do Blum 71B3550 and 71B3590 share the same mounting plates?",
+      "answer": "Yes. Both use the CLIP top BLUMOTION 110° straight-arm geometry and snap onto identical mounting plates, including the 0 mm 173L6100 plate and face-frame adapters."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "stop-cabinet-doors-hitting-adjacent-wall"
+  ]
+}

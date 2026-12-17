@@ -1,0 +1,230 @@
+{
+  "id": 232,
+  "slug": "knobs-to-pulls-hole-conversion",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Replacing Single Knobs With Two-Hole Pulls",
+  "metaDescription": "Can you reuse the existing single knob hole when upgrading to a two-hole bar pull? Step-by-step centering math and dowel-plugging workflow.",
+  "primaryKeyword": "replace cabinet knobs with pulls",
+  "secondaryKeywords": [
+    "replace cabinet knobs with pulls",
+    "pulls and hole centers guide",
+    "Kreg KHI-PULL-PRO Jig specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"replace cabinet knobs with pulls\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-PULL-PRO Jig"
+  ],
+  "specBadge": {
+    "holeCenter": "Single 3/16\" Bore to 3\"–12\" CC",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "3/16\" Hardwood Dowel + Wood Glue",
+    "overlayOrLoad": "1\" Screws (3/4\" Doors) / 1-1/2\"–1-3/4\" (Drawers)",
+    "bestFit": "Shaker Doors & Slab Drawer Conversions"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "9 min read",
+  "wordCount": 1929,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "On cabinet doors, you can usually reuse the single knob hole as the lower bore for a vertical two-hole pull, provided the upper bore clears the horizontal rail joint and hinge cup. On drawer fronts, a centered knob hole cannot be reused without making the pull off-center—you must plug the original bore with a 3/16-inch hardwood dowel or conceal it under a backplate.",
+  "products": [
+    {
+      "name": "Kreg KHI-PULL-PRO (KHI-XLPULL) Cabinet Hardware Jig Pro",
+      "badge": "Best Pro Drill Jig",
+      "bestFor": "Repeating exact two-hole pull spacing from 1-3/4\" to 12\" across full kitchens",
+      "centerToCenter": "1-3/4\" to 12\" (44.5mm to 305mm)",
+      "material": "Anodized Aluminum Rail & Hardened Steel Guides",
+      "finish": "Kreg Blue / Brushed Aluminum",
+      "priceRange": "$70–$85",
+      "keySpecs": [
+        "1-3/4\" to 12\" (44.5mm–305mm) center-to-center adjustment range",
+        "Locates vertical centers on drawer fronts up to 16\" tall",
+        "Movable hardened-steel 3/16\" (5mm) drill guides prevent bit wander"
+      ],
+      "pros": [
+        "Dual-scale laser-etched imperial and metric markings eliminate 96mm vs. 4-inch errors",
+        "Rigid aluminum bar prevents flex when registering off a plugged door stile"
+      ],
+      "cons": [
+        "3/16\" brad-point drill bit is typically sold separately in standard kits",
+        "Overbuilt if you only need to convert a single bathroom vanity"
+      ],
+      "analysis": "When converting single-hole doors and drawers to two-hole pulls, plastic hobby templates often flex over raised Shaker rails or drift across patched dowel plugs. The Kreg Cabinet Hardware Jig Pro (sold as KHI-XLPULL / KHI-PULL-PRO depending on distributor kit) solves both issues with a rigid anodized aluminum rail and locking hardened-steel bushings sized for a 3/16-inch (5mm) drill bit. Because the adjustable fence registers cleanly off the door stile or drawer top edge while spanning pulls from 1-3/4 inches up to 12 inches (305mm) center-to-center, you can index right off an existing bottom knob bore on upper doors or center twin bores symmetrically across drawers up to 16 inches tall.",
+      "queryUS": "Kreg KHI-XLPULL Cabinet Hardware Jig Pro",
+      "queryES": "Kreg plantilla herrajes armarios profesional KHI-XLPULL"
+    },
+    {
+      "name": "Amerock Medora 3-3/4\" (96mm) Cabinet Pull Backplate",
+      "badge": "Best No-Patch Solution",
+      "bestFor": "Hiding centered drawer knob holes without plugging, sanding, or repainting",
+      "centerToCenter": "3-3/4\" (96mm) CC / ~5\" Overall Length",
+      "material": "Die-Cast Zinc",
+      "finish": "Matte Black, Satin Nickel, Golden Champagne, Oil-Rubbed Bronze",
+      "priceRange": "$6–$10 per backplate",
+      "keySpecs": [
+        "3-3/4\" (96mm) exact hole spacing for standard metric bar pulls",
+        "Approx. 5\" length x 1-3/16\" width covers dead-center 3/16\" knob bores",
+        "1/8\" plate thickness compatible with #8-32 machine screws"
+      ],
+      "pros": [
+        "Completely eliminates dowel plugging and paint touch-up on factory-finished cabinets",
+        "Reinforces thin 1/2\" or 5/8\" drawer fronts around newly drilled holes"
+      ],
+      "cons": [
+        "Adds $6–$10 per drawer to overall hardware cost",
+        "Adds 1/8\" stack height, often requiring 1-1/2\" or 1-3/4\" mounting screws on thick drawers"
+      ],
+      "analysis": "If your cabinets carry a baked-on conversion varnish or factory thermofoil finish that resists invisible touch-ups, patching centered drawer holes with wood putty will leave noticeable halos under kitchen task lighting. Sandwiching an Amerock 3-3/4-inch (96mm) die-cast zinc backplate between the new bar pull and the drawer front bridges the dead-center 3/16-inch knob bore without altering the cabinet finish. With an overall footprint roughly 5 inches long by 1-3/16 inches wide, the plate shields the old bore and spreads clamping load across the drawer face. Just remember to step up your #8-32 mounting screw length by 1/8 inch to account for the plate thickness.",
+      "queryUS": "Amerock 3-3/4 inch 96mm cabinet pull backplate",
+      "queryES": "placa trasera tirador armario 96mm Amerock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doors-vs-drawers-hole-reuse",
+      "heading": "Doors vs. Drawers: When You Can Reuse the Original Hole",
+      "level": 2,
+      "paragraphs": [
+        "Replacing cabinet knobs with two-hole pulls comes down to geometry. On standard 3/4-inch Shaker cabinet doors, a knob is typically bored 1 inch to 1-1/4 inches up from the bottom rail edge and centered horizontally on the 2-1/4-inch or 2-1/2-inch vertical stile. Because vertical bar pulls on upper and base doors anchor near that same bottom corner, the existing 3/16-inch hole almost always lines up cleanly as the lower mounting bore for your new pull. You simply drop a matching #8-32 screw through the old bore, level the pull plumb along the stile centerline, and drill one new upper bore.",
+        "Before committing to that single-hole reuse on doors, check two clearance traps. First, measure up by the exact center-to-center (CC) span of your pull to verify the upper screw lands solidly inside the vertical stile rather than straddling the miter or cope-and-stick seam where the bottom rail meets the stile—straddling that joint often splits the tenon when tightened. Second, on narrow-rail Euro doors with 1/2-inch to 1-1/4-inch overlay, check the 35mm hinge cup bore on the back face. Standard concealed hinges bore 12mm to 13mm deep at a 3mm to 6mm K-tab setback from the door edge, leaving roughly 1/4 inch of wood behind the cup; keep pull screws clear of the hinge mounting plate on the hinge side, and always mount pulls on the latch stile."
+      ],
+      "bullets": [
+        "Upper and base doors: Reusing the old knob hole as the bottom pull bore saves half the drilling and avoids visible wood patches on vertical stiles.",
+        "Slab and five-piece drawers: Never reuse a centered knob hole as one end of a horizontal pull; shifting the pull 1-1/2 inches to 3-1/4 inches off-center creates an obvious visual error.",
+        "Wide drawers (30\" to 36\"+): If you are upgrading a single centered knob to dual pulls using the 1/3 proportion rule, you will plug the original center bore regardless."
+      ]
+    },
+    {
+      "id": "centering-math-and-cc-conversions",
+      "heading": "Centering Math for 76mm, 96mm, 128mm, and 160mm Pulls",
+      "level": 2,
+      "paragraphs": [
+        "Most modern US cabinet pulls are manufactured to metric European center-to-center standards, even when box stores label them with rounded imperial fractions. Confusing a metric 3-3/4-inch (96mm) pull with a traditional 4-inch (101.6mm) pull creates a 5.6mm (nearly 1/4-inch) mismatch that bends screws and cracks painted stiles. Always measure existing or new pulls directly from screw center to screw center in millimeters first, then divide by two to find the exact left and right offset from your drawer's vertical centerline.",
+        "For drawer proportion, follow the 1/3 rule: choose a pull whose center-to-center span equals roughly one-third of the total drawer width. A 15-inch utensil drawer pairs naturally with a 5-1/16-inch (128mm) pull, whereas a 24-inch pot drawer handles a 6-5/16-inch (160mm) or 7-9/16-inch (192mm) pull. Once you know the half-CC distance, strike a crisp vertical centerline right through the old knob hole using a combination square, then step left and right by exactly half the center-to-center span before clamping your drill jig."
+      ],
+      "table": {
+        "headers": [
+          "Nominal Pull Size",
+          "Exact Metric CC",
+          "Half-CC Offset from Drawer Center",
+          "Door Hole Reuse Viable?",
+          "Ideal Drawer Width (1/3 Rule)"
+        ],
+        "rows": [
+          [
+            "3\"",
+            "76.2 mm",
+            "1-1/2\" (38.1 mm)",
+            "Yes (tight on tall pantry doors)",
+            "9\" to 12\""
+          ],
+          [
+            "3-3/4\" (Watch vs. 4\")",
+            "96 mm",
+            "1-7/8\" (48 mm)",
+            "Yes (standard base & wall doors)",
+            "12\" to 15\""
+          ],
+          [
+            "4\" (Imperial Legacy)",
+            "101.6 mm",
+            "2\" (50.8 mm)",
+            "Yes (verify stile seam clearance)",
+            "12\" to 16\""
+          ],
+          [
+            "5-1/16\"",
+            "128 mm",
+            "2-17/32\" (64 mm)",
+            "Yes (most popular kitchen size)",
+            "15\" to 21\""
+          ],
+          [
+            "6-5/16\"",
+            "160 mm",
+            "3-5/32\" (80 mm)",
+            "Yes on 36\"–42\" tall uppers",
+            "18\" to 27\""
+          ],
+          [
+            "7-9/16\" to 8-13/16\"",
+            "192 mm – 224 mm",
+            "3-25/32\" to 4-13/32\" (96–112 mm)",
+            "Tall pantry or appliance fronts",
+            "24\" to 33\""
+          ],
+          [
+            "10-1/16\" to 12\"",
+            "256 mm – 305 mm",
+            "5-1/32\" to 6\" (128–152.4 mm)",
+            "Full-height pantry & integrated panels",
+            "30\" to 36\"+"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dowel-plugging-and-touch-up-workflow",
+      "heading": "Dowel-Plugging and Touch-Up Workflow for Exposed Drawer Holes",
+      "level": 2,
+      "paragraphs": [
+        "When you cannot hide the original drawer knob hole behind a backplate, skip drywall spackle and soft wood-putty sticks on their own—seasonal humidity swings cause shallow filler plugs in a 3/4-inch through-bore to shrink, leaving a sunken ring under semi-gloss enamel. Instead, fill the cavity structurally with a hardwood dowel before doing cosmetic surface leveling.",
+        "Start by chasing the existing #8-32 bore cleanly with a sharp 3/16-inch brad-point bit (or step up to a 1/4-inch bit only if previous hardware chewed out the wood fibers). Cut a fluted 3/16-inch birch or maple dowel 1/4 inch longer than your drawer front thickness, coat the hole walls and dowel sparingly with PVA wood glue, and tap it flush from the back until it protrudes slightly past the finished face. Allow the glue to cure for at least 2 hours before trimming the proud dowel nub with a flush-cut pull saw resting on a thin piece of painter's tape to protect surrounding lacquer."
+      ],
+      "callout": {
+        "label": "Finish Carpenter Pro Tip",
+        "text": "Never use coarse sandpaper to knock down a proud hardwood dowel on painted or stained cabinetry—sanding dishes out the softer factory finish around the patch. Slice the dowel dead-flush with a razor-sharp bevel-edge chisel held bevel-up, then skim only the micro-seam with two-part glazing putty or hard-wax burn-in filler."
+      }
+    },
+    {
+      "id": "backplate-shortcut-and-screw-math",
+      "heading": "Using Backplates and Getting Screw Length Math Right",
+      "level": 2,
+      "paragraphs": [
+        "On pre-finished factory cabinets—especially thermofoil, stained alder, or multi-coat catalyzed conversion varnish—even a flawless dowel plug may require matching an exact sheen that is hard to replicate with brush touch-up paint. In those kitchens, selecting a pull with a coordinating oblong or rectangular backplate covers the dead-center knob bore automatically and turns a two-day patch-and-paint job into a 30-minute hardware swap.",
+        "Adding a backplate or converting to thicker drawer boxes immediately changes screw length math. Standard 3/4-inch cabinet doors take a 1-inch machine screw, while double-front drawers—where a 3/4-inch decorative false front is screwed onto a 5/8-inch or 3/4-inch drawer box—demand 1-1/2-inch to 1-3/4-inch machine screws. Add another 1/8 inch if you mount a backplate. Just as important, verify thread pitch before tightening: domestic US hardware brands almost universally thread for #8-32 UNC screws, while many European and Amazon-imported bar pulls tap for M4 x 0.7 metric threads. Both pass through a 3/16-inch bore smoothly, but forcing an M4 screw into a #8-32 boss strips the soft zinc threads within two turns."
+      ]
+    },
+    {
+      "id": "drilling-accurate-two-hole-bores",
+      "heading": "Drilling Clean Two-Hole Bores Without Blowout or Drift",
+      "level": 2,
+      "paragraphs": [
+        "Paper or flimsy plastic templates stretch and twist across 128mm and 160mm spans, and standard high-speed twist bits skate across curved wood grain or slick melamine coatings. Chuck a sharp 3/16-inch brad-point bit into your drill so the center spur locks onto your layout mark before the outer cutting lips engage. To prevent ugly exit splinters on the inside face of painted maple or birch plywood doors, clamp a scrap block of MDF firmly behind the exit point while drilling straight through hardened steel jig bushings.",
+        "When drilling five-piece Shaker drawer fronts with recessed center panels, double-check that your pull's hole spacing does not land directly on the fragile beveled edge of the center panel or thin 1/4-inch veneer field. If a narrow horizontal drawer leaves you with less than 2-1/4 inches of center-panel height, mount the pull centered vertically on the center panel using a rear spacer washer—or shift the hardware onto the wider top rail if the drawer construction uses thick 3/4-inch flat stock."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I reuse the existing knob hole on a Shaker cabinet door when installing a bar pull?",
+      "answer": "Yes, in most kitchens the single knob hole sits 1 inch to 1-1/4 inches from the bottom corner on the vertical stile, making it an ideal bottom mounting bore for a vertical pull. Just confirm that the upper bore clears the horizontal rail seam and the rear 35mm hinge cup bore."
+    },
+    {
+      "question": "Why won't a 4-inch pull fit holes drilled for a 3-3/4-inch (96mm) pull?",
+      "answer": "A 3-3/4-inch metric pull actually measures 96mm center-to-center, whereas a true 4-inch imperial pull measures 101.6mm. That 5.6mm (nearly 1/4-inch) difference prevents both screws from threading straight through 3/16-inch bores without cross-threading or elongating the wood."
+    },
+    {
+      "question": "Should I plug an old drawer knob hole with wood filler or a hardwood dowel?",
+      "answer": "Always use a glued 3/16-inch hardwood dowel first, trim it dead-flush with a sharp chisel, and then skim the surface seam with fine glazing putty. Wood filler alone shrinks inside deep through-bores over seasonal humidity cycles and leaves a visible dimple under paint."
+    },
+    {
+      "question": "What screw size do I need when replacing drawer knobs with pulls and backplates?",
+      "answer": "Standard 3/4-inch doors use 1-inch screws, but double-front drawers (a 3/4-inch drawer front attached to a 5/8-inch or 3/4-inch drawer box) require 1-1/2-inch to 1-3/4-inch screws—plus an extra 1/8 inch if adding a backplate. Check whether your new pulls use #8-32 UNC or M4 x 0.7 threads before fastening."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "edge-finger-pull-door-clearance-rules"
+  ]
+}

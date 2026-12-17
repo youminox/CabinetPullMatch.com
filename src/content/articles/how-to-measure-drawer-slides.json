@@ -1,0 +1,216 @@
+{
+  "id": 33,
+  "slug": "how-to-measure-drawer-slides",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "How to Measure Drawer Boxes for Replacement Slides",
+  "metaDescription": "Measure cabinet interior depth, opening width, and drawer box side thickness in 4 steps so your new slides bolt straight in.",
+  "primaryKeyword": "how to measure for drawer slides",
+  "secondaryKeywords": [
+    "how to measure for drawer slides",
+    "drawer slides and glides guide",
+    "Accuride 3832EC specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to measure for drawer slides\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Accuride 3832EC",
+    "Blum TANDEM 563H"
+  ],
+  "specBadge": {
+    "holeCenter": "Even-Inch (14\"–24\") or Metric (381mm–533mm) Lengths",
+    "screwThread": "#8 x 5/8\" Pan Head / #8 x 1/2\" Thin-Wall",
+    "material": "Zinc-Plated or Black Electro-Coat Cold-Rolled Steel",
+    "overlayOrLoad": "100-lb Dynamic Load / Full Extension",
+    "bestFit": "Existing 1/2\"-Clearance Side-Mount & Retrofit Boxes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "8 min read",
+  "wordCount": 1721,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To measure for replacement drawer slides, pull the drawer out and record four numbers: the drawer box exterior length (excluding the false front), the cabinet interior depth from front edge to back wall, the opening width minus drawer outside width to confirm 1-inch total side clearance, and the drawer wall thickness (1/2 inch to 3/4 inch).",
+  "products": [
+    {
+      "name": "Accuride 3832EC Easy-Close (20\" or 22\" Side-Mount)",
+      "badge": "Best Retrofit Side-Mount",
+      "bestFor": "Replacing worn epoxy roller or standard ball-bearing slides with 1/2\" side clearance",
+      "centerToCenter": "1/2\" (+1/32\" / -0\") Per Side (1.80\" Slide Height)",
+      "material": "Cold-Rolled Steel",
+      "finish": "Clear Zinc or Matte Black",
+      "priceRange": "$28–$38 per pair",
+      "keySpecs": [
+        "100-lb dynamic load rating with integrated Easy-Close damper",
+        "1/8\" (±1/16\") cam drawer height adjuster built into inner rail",
+        "Available in 12\" to 28\" even-inch lengths"
+      ],
+      "pros": [
+        "Drops directly into existing 1/2\"-per-side epoxy or ball-bearing gaps",
+        "Lever-disconnect latch allows quick drawer removal without tools"
+      ],
+      "cons": [
+        "1.80\" (45.7mm) vertical profile is slightly taller than 1-1/2\" epoxy tracks"
+      ],
+      "analysis": "For kitchen and bathroom retrofits where your existing drawer box already sits centered inside a 1-inch total lateral gap, the Accuride 3832EC Easy-Close is the cleanest upgrade path on Amazon. Because it uses the exact 1/2-inch (+1/32 inch / -0 inch) side-space standard shared by legacy Euro epoxy slides and older un-damped ball-bearing tracks, you do not have to plane or rebuild the wooden drawer box. The integrated Easy-Close piston eliminates slamming, while the built-in cam adjuster shifts the drawer face up or down by 1/8 inch without loosening mounting screws. Just verify your cabinet interior depth accommodates the rear mounting bracket if installing in a face-frame box.",
+      "queryUS": "Accuride 3832EC Easy-Close drawer slides 22 inch",
+      "queryES": "Accuride 3832EC guias cajon cierre suave"
+    },
+    {
+      "name": "Blum TANDEM 563H5330B Plus Blumotion (21\" / 533mm Undermount)",
+      "badge": "Custom & 5/8\" Box Upgrade",
+      "bestFor": "5/8\"-side drawer boxes with a 1/2\" bottom recess in 24\" base cabinets",
+      "centerToCenter": "Inside Box = Opening - 42mm (1-21/32\")",
+      "material": "Zinc-Plated Steel",
+      "finish": "Zinc",
+      "priceRange": "$38–$48 per pair",
+      "keySpecs": [
+        "Fits 21\" (533mm) drawer box lengths in 22-1/8\"+ deep cabinets",
+        "Supports 1/2\" to 5/8\" (16mm) max side wall thickness",
+        "100-lb static load capacity with concealed Blumotion soft-close"
+      ],
+      "pros": [
+        "Zero exposed metal hardware when drawer is pulled open",
+        "Four-way tool-free front locking clip alignment"
+      ],
+      "cons": [
+        "Rarely fits old side-mount boxes without narrowing the box and cutting rear notches"
+      ],
+      "analysis": "When replacing failing undermount runners or building new replacement drawer boxes for a 24-inch kitchen base cabinet, the Blum TANDEM 563H5330B is the industry standard 21-inch (533mm) slide. Unlike side-mount tracks that step in even-inch sizes (20 or 22 inches), Blum TANDEM 563H runners use exact 3-inch increments—12, 15, 18, and 21 inches—corresponding to standard US cabinet box depths. Ensure your cabinet cavity measures at least 22-1/8 inches from the front face frame edge to the back panel when using rear face-frame sockets, and verify your drawer box bottom sits recessed at least 1/2 inch up from the lower rail edge.",
+      "queryUS": "Blum TANDEM 563H5330B 21 inch drawer slide set",
+      "queryES": "Blum TANDEM 563H5330B 533mm guia oculta"
+    }
+  ],
+  "sections": [
+    {
+      "id": "four-measurements-before-ordering",
+      "heading": "The 4 Measurements That Determine Replacement Slide Fit",
+      "level": 2,
+      "paragraphs": [
+        "Ordering replacement drawer slides by eyeballing a kitchen cabinet almost always ends in a return shipment. Before you add hardware to a cart, remove the drawer completely from the cabinet and take four exact tape-measure or caliper readings in sequence: drawer box exterior length, cabinet interior depth, lateral opening-to-box gap, and drawer wall thickness.",
+        "Measure the wooden drawer box itself from its front box panel (behind the decorative drawer front) to the outside back wall—never include the false front overhang in your length. Next, measure inside the cabinet opening from the front face edge straight back to the cabinet rear panel. Compare those numbers against the sizing matrix below to select your exact slide length."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Type & Nominal Depth",
+          "Typical Interior Depth",
+          "Measured Drawer Box Length",
+          "Correct Side-Mount Slide",
+          "Correct Blum TANDEM Slide"
+        ],
+        "rows": [
+          [
+            "Standard 24\" Base (Face-Frame)",
+            "22-1/2\" to 23-1/4\"",
+            "21\" or 22\"",
+            "20\" or 22\" (check rear socket)",
+            "21\" (533mm) [min 22-1/8\" depth]"
+          ],
+          [
+            "Standard 24\" Base (Frameless 32mm)",
+            "23-1/4\" to 23-1/2\"",
+            "21\" or 22\"",
+            "22\" full extension",
+            "21\" (533mm) [min 21-5/8\" depth]"
+          ],
+          [
+            "21\" Bathroom Vanity",
+            "19-1/2\" to 20-1/4\"",
+            "18\"",
+            "18\" (requires 19\"+ w/ socket)",
+            "18\" (457mm) [min 19-1/8\" depth]"
+          ],
+          [
+            "18\" Pantry / Linen Cabinet",
+            "16-1/2\" to 17-1/4\"",
+            "15\" or 16\"",
+            "14\" or 16\" (check rear depth)",
+            "15\" (381mm) [min 16-1/8\" depth]"
+          ],
+          [
+            "15\" Utility / Upper Desk Drawer",
+            "13-1/2\" to 14-1/4\"",
+            "12\" or 13\"",
+            "12\"",
+            "12\" (305mm) [min 13-1/8\" depth]"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "measuring-cabinet-depth-and-rear-brackets",
+      "heading": "Cabinet Interior Depth vs. Rear Mounting Bracket Offset",
+      "level": 2,
+      "paragraphs": [
+        "A common trap in older US face-frame kitchens happens inside 24-inch base cabinets whose usable interior depth actually measures 22-1/2 inches behind a 3/4-inch frame and 1/2-inch back panel. A 22-inch side-mount ball-bearing slide looks like it should bolt right in, leaving 1/2 inch to spare—until you snap on the plastic rear mounting socket required to bridge from the back wall to the slide tail.",
+        "Most rear face-frame brackets add 5/8 inch to 1-1/8 inches behind the steel slide body so the track can telescope backward slightly during installation. In a 22-1/2-inch cavity, a 22-inch slide with rear brackets hits the back panel and pushes the drawer front 3/8 inch proud of the face frame. When interior depth falls under 22-7/8 inches with rear brackets, step down to a 20-inch side-mount slide (or switch to a 21-inch Blum 563H, whose rear socket clears inside 22-1/8 inches)."
+      ],
+      "callout": {
+        "label": "Tape Measure Check",
+        "text": "Never measure the old metal slide while it is still bolted inside the cabinet—rear plastic brackets and extended tabs skew the length by 1 to 2 inches. Always measure the wooden drawer box from front box face to back box face, then verify at least 1 inch of extra depth inside the cabinet."
+      }
+    },
+    {
+      "id": "checking-side-space-for-retrofits",
+      "heading": "Auditing Side Space When Swapping Epoxy or Center-Mount Glides",
+      "level": 2,
+      "paragraphs": [
+        "Once depth is verified, subtract the outside width of your drawer box from the narrowest width of the cabinet opening. If your cabinet opening is 18 inches and your drawer box measures 16-15/16 inches to 17 inches wide, you have the exact 1/2-inch per side (1-inch total) gap required by Accuride 3832EC, Knape & Vogt 8450FM, and virtually all white epoxy Euro roller slides. That makes a side-mount ball-bearing upgrade a direct bolt-in swap.",
+        "By contrast, older 1970s–1990s kitchens equipped with a single center-mount wood or stamped-steel track under the drawer typically leave only 1/4 inch to 3/8 inch of clearance on each side. Neither a 1/2-inch side-mount slide nor a Blum TANDEM undermount will fit into a 1/4-inch total gap without ripping the drawer box narrower. Similarly, switching an existing 1-inch-gap side-mount box to Blum TANDEM undermounts leaves an oversized 5/16-inch gap on each side that exceeds locking-clip reach unless you build a wider box."
+      ],
+      "bullets": [
+        "1\" to 1-1/16\" total gap (Opening minus Box Width): Direct fit for 1/2\" side-mount ball-bearing slides",
+        "13/32\" total gap with 5/8\" walls & 1/2\" bottom recess: Direct fit for Blum TANDEM 563H undermounts",
+        "7/16\" total gap with 3/4\" walls & 1/2\" bottom recess: Direct fit for Blum TANDEM 563F undermounts",
+        "Under 3/4\" total gap (legacy center-mount boxes): Requires trimming box sides or replacing the box"
+      ]
+    },
+    {
+      "id": "drawer-side-thickness-and-height-clearance",
+      "heading": "Measuring Drawer Side Wall Thickness, Height, and Screw Engagement",
+      "level": 3,
+      "paragraphs": [
+        "Measure the thickness of the drawer box side walls using calipers or a fine rule. Standard boxes run 1/2 inch (12.7mm), 5/8 inch (15.9mm), or 3/4 inch (19mm). On side-mount ball-bearing installations, 1/2-inch walls leave zero margin for standard #8 x 5/8-inch pan-head screws—the screw tips will poke straight through into the inside of the drawer. Swap to #8 x 7/16-inch or #8 x 1/2-inch truss-head screws whenever side walls measure 1/2 inch.",
+        "Check vertical opening clearance before mounting taller heavy-duty tracks. White epoxy roller glides stand about 1-1/2 inches tall at the drawer rail, whereas a 100-lb Accuride 3832EC measures 1.80 inches (45.7mm) tall. Confirm you still maintain at least 1/8 inch of vertical air gap above the top edge of the drawer box and 1/8 inch below the bottom edge inside the face-frame opening—and check for 35mm concealed hinge cups if installing roll-out trays behind cabinet doors."
+      ]
+    },
+    {
+      "id": "metric-to-inch-slide-length-conversion",
+      "heading": "Odd-Inch vs. Metric Slide Lengths: 21-Inch (533mm) vs. 22-Inch (550mm)",
+      "level": 2,
+      "paragraphs": [
+        "Side-mount ball-bearing manufacturers sell slides in 2-inch imperial steps: 12, 14, 16, 18, 20, 22, and 24 inches (roughly matching 300mm to 600mm metric sizes). Undermount manufacturers like Blum and Grass build around 3-inch increments instead: 12 inches (305mm), 15 inches (381mm), 18 inches (457mm), and 21 inches (533mm). That mismatch explains why a tape measure reading 21 inches on an old drawer box leaves shoppers hunting for a non-existent 21-inch side-mount slide.",
+        "Whenever a drawer box falls on an odd-inch length such as 17, 19, or 21 inches for a side-mount replacement, always round down to the next even slide length (16, 18, or 20 inches) rather than rounding up. Mounting an 18-inch slide on a 19-inch box simply leaves 1 inch of the drawer sitting inside the cabinet at full extension. Mounting a 20-inch slide on a 19-inch box forces 1 inch of steel rail to protrude past the back of the drawer, blocking closure or preventing the soft-close actuator from engaging."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I measure the wooden drawer box or the old metal slide to find my replacement size?",
+      "answer": "Always measure the wooden drawer box exterior length (from the front box wall behind the false front to the rear box wall), then verify your cabinet interior depth is at least 1 inch deeper. Measuring an old metal slide with rear brackets attached often adds 1 to 2 inches and leads to ordering slides that bottom out against the cabinet back."
+    },
+    {
+      "question": "What size side-mount slide do I buy if my drawer box is 19 inches long?",
+      "answer": "Round down to an 18-inch side-mount slide. Side-mount ball-bearing slides step in 2-inch increments (16\", 18\", 20\", 22\"). Installing an 18-inch slide on a 19-inch box works cleanly with 1 inch less extension, whereas a 20-inch slide will stick out past the back of the drawer."
+    },
+    {
+      "question": "Can I switch from side-mount slides to Blum undermount slides using my existing drawer boxes?",
+      "answer": "Usually not without modifying the drawer box. Side-mount boxes are built 1 inch narrower than the cabinet opening with flush or shallow-dado bottoms, while Blum TANDEM undermount slides require a wider box (only 13/32\" narrower than the opening for 5/8\" walls), a 1/2-inch bottom panel recess, and rear hook notches."
+    },
+    {
+      "question": "How much vertical clearance does a drawer box need inside a face-frame opening?",
+      "answer": "Plan for at least 1/4 inch of total vertical clearance—1/8 inch above the top rim of the drawer box and 1/8 inch below the bottom edge—so the box never rubs the upper or lower face-frame rails. Also verify the 1.80-inch height of 100-lb ball-bearing slides clears any shallow drawer box sides."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "blum-tandem-563h-vs-563f-review"
+  ]
+}

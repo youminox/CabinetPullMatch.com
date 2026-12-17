@@ -1,0 +1,219 @@
+{
+  "id": 96,
+  "slug": "lubricate-clean-ball-bearing-slides",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "How to Clean & Lubricate Gritty Drawer Slides",
+  "metaDescription": "Why WD-40 attracts kitchen grease and sawdust—and how to degrease steel ball tracks and apply dry silicone or white lithium grease.",
+  "primaryKeyword": "how to lubricate drawer slides",
+  "secondaryKeywords": [
+    "how to lubricate drawer slides",
+    "drawer slides and glides guide",
+    "White Lithium / Dry PTFE Spray specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to lubricate drawer slides\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "White Lithium / Dry PTFE Spray"
+  ],
+  "specBadge": {
+    "holeCenter": "1/2\" Side Clearance (12.7mm)",
+    "screwThread": "#8-32 / #6 Pan-Head Euro",
+    "material": "Cold-Rolled Steel & Delrin Retainers",
+    "overlayOrLoad": "100 lb Full-Extension / Soft-Close",
+    "bestFit": "Kitchen, Bath & Shop Drawers"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "8 min read",
+  "wordCount": 1625,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Never spray standard WD-40 on gritty ball-bearing drawer slides; its light mineral-oil carrier evaporates quickly and leaves a sticky residue that traps flour, grease, and sawdust. Instead, unclip the drawer, flush the steel ball raceways with mineral spirits or 91% isopropyl alcohol, wipe clean, and apply Dry PTFE Spray for light drawers or NLGI #2 white lithium grease for 100-lb+ pantry pull-outs.",
+  "products": [
+    {
+      "name": "WD-40 Specialist Dirt & Dust Resistant Dry Lube PTFE Spray",
+      "badge": "Best for Everyday Drawers",
+      "bestFor": "Standard kitchen drawers, bathroom vanities, and dusty garage workbenches",
+      "centerToCenter": "Universal (Side-Mount & Undermount Tracks)",
+      "material": "Dry PTFE Fluoropolymer Dispersion",
+      "finish": "Clear Matte Dry Film",
+      "priceRange": "$9–$13",
+      "keySpecs": [
+        "Fast-drying non-oily PTFE film",
+        "Safe on steel, aluminum, and nylon/Delrin ball cages",
+        "Operating range -50°F to 500°F"
+      ],
+      "pros": [
+        "Dries completely tack-free in seconds so flour and sawdust will not stick",
+        "Precision straw reaches inside narrow 1/2\" side-mount steel channels without mess"
+      ],
+      "cons": [
+        "Requires reapplication sooner than thick grease on 150-lb trash or pot drawers"
+      ],
+      "analysis": "Unlike blue-and-yellow standard WD-40, the WD-40 Specialist Dry Lube formulation uses a fast-evaporating solvent to deposit dry polytetrafluoroethylene (PTFE) particles directly onto cold-rolled steel raceways. Once the carrier flashes off, the track feels dry to the touch, which stops airborne cooking grease, pet hair, and shop dust from turning into grinding paste inside the ball retainer. It is safe for the stamped nylon or Delrin ball cages used in Accuride, Knape & Vogt, and Liberty 100-lb side-mount slides, as well as plastic glide channels on older center-mount tracks. For undermount concealed slides like Blum TANDEM 563H (5/8\" max drawer side) or 563F (3/4\" max drawer side), one ultra-light mist on the outer runner rail smooths travel without gumming up the rear hook or front locking device.",
+      "queryUS": "WD-40 Specialist Dry Lube PTFE Spray",
+      "queryES": "WD-40 Specialist Lubricante Seco PTFE"
+    },
+    {
+      "name": "Permatex White Lithium Grease (Tube or Aerosol)",
+      "badge": "Best for Heavy-Duty Pull-Outs",
+      "bestFor": "100-lb to 200-lb pantry roll-outs, dual pull-out trash bins, and deep cast-iron drawers",
+      "centerToCenter": "Universal (Heavy Steel Ball-Bearing Raceways)",
+      "material": "NLGI Grade #2 Lithium-Soap Mineral Grease",
+      "finish": "Opaque White Film",
+      "priceRange": "$7–$12",
+      "keySpecs": [
+        "NLGI #2 high-viscosity film cushions steel ball bearings under heavy shear",
+        "Water- and heat-resistant up to 350°F near dishwashers and ranges",
+        "Precision squeeze tube prevents overspray onto finished maple drawer boxes"
+      ],
+      "pros": [
+        "Stays put inside vertical raceways without dripping onto cabinet floors",
+        "Cuts chatter and metallic rumble on overloaded pot-and-pan drawers"
+      ],
+      "cons": [
+        "Attracts sawdust if over-applied in open woodworking shops"
+      ],
+      "analysis": "When a 36-inch wide drawer holds cast-iron Dutch ovens or twin 35-quart trash cans, dry sprays wear thin under point-loading where 3/16-inch steel ball bearings contact the stamped inner channel. A pea-sized bead of NLGI #2 white lithium grease worked along each raceway distributes the load and dampens vibration, giving heavy full-extension slides a quiet, hydraulic feel. Using a squeeze tube rather than an aerosol can keeps grease strictly inside the steel ball track instead of coating the 1/2-inch cabinet reveal or staining raw dovetail maple sides. Avoid pushing lithium grease into sealed soft-close damper cylinders or over plastic gear teeth; apply it exclusively to the four curved steel ball grooves inside the outer and intermediate slide members.",
+      "queryUS": "Permatex White Lithium Grease Tube",
+      "queryES": "Grasa Blanca de Litio Permatex"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-wd40-ruins-drawer-slides",
+      "heading": "Why Standard WD-40 and Cooking Oil Jam Ball-Bearing Slides",
+      "level": 2,
+      "paragraphs": [
+        "Reaching for the classic blue-and-yellow can of WD-40 is the fastest way to turn a mildly stiff drawer into a gritty, seizing mess six months later. Standard WD-40 is primarily a Stoddard-solvent water displacer with only a small fraction of light mineral oil. When sprayed into a steel drawer channel, that solvent dissolves and flushes out the thick factory bearing grease, leaving a thin wet film behind.",
+        "Within weeks in a working kitchen, that damp oil film acts like flypaper. Aerosolized frying oil, baking flour, pet hair, and microscopic MDF or hardwood dust settle inside the 1/2-inch clearance gap between the drawer box and cabinet gable. Those contaminants bind into an abrasive sludge around the Delrin ball cage, forcing the steel balls to skid instead of roll and chewing flat spots into the cold-rolled steel raceway."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Never use olive oil, vegetable spray, or butter on wooden or metal slides. Food oils oxidize and polymerize into a gummy varnish that locks steel bearings solid and turns rancid inside closed base cabinets."
+      }
+    },
+    {
+      "id": "lubricant-chemistry-comparison",
+      "heading": "Matching the Right Lubricant to Your Slide Mechanism",
+      "level": 2,
+      "paragraphs": [
+        "Not every cabinet slide uses the same bearing geometry. Stamped steel side-mount slides rely on captive steel balls riding in greased C-channels, whereas concealed undermounts use engineered polymer rollers and sealed hydraulic dampers, and antique face-frame cabinets often ride on wood-on-wood runners."
+      ],
+      "table": {
+        "headers": [
+          "Lubricant Type",
+          "Dust Resistance",
+          "Load Capacity Fit",
+          "Plastic & Damper Safe",
+          "Best Slide Application"
+        ],
+        "rows": [
+          [
+            "Dry PTFE Spray",
+            "Excellent (tack-free)",
+            "Up to 100 lb drawers",
+            "Yes (safe on Delrin & nylon)",
+            "Kitchen cutlery, vanity, & shop drawers"
+          ],
+          [
+            "White Lithium Grease (NLGI #2)",
+            "Moderate (keep inside tracks)",
+            "100–250 lb heavy pull-outs",
+            "Keep away from soft-close pistons",
+            "Pantry roll-outs, trash kits, pot drawers"
+          ],
+          [
+            "100% Pure Silicone Spray",
+            "Good (light dry-to-wet sheen)",
+            "Light-to-medium loads",
+            "Yes (safe on polymer rollers)",
+            "Epoxy Euro rollers & undermount rails"
+          ],
+          [
+            "Paste Wax / Paraffin",
+            "Excellent",
+            "Light face-frame drawers",
+            "Yes (wood & metal)",
+            "Traditional center wood runners & dovetail rails"
+          ],
+          [
+            "Standard WD-40",
+            "Poor (attracts grime)",
+            "Strips factory grease",
+            "Can swell soft damper seals",
+            "Degreasing rusted shop fasteners only"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "step-by-step-degreasing-protocol",
+      "heading": "Step-by-Step: Disassembly and Deep Degreasing",
+      "level": 2,
+      "paragraphs": [
+        "Lubricating over dirty grease traps existing grit inside the bearing path. Always pull the drawer box completely out of the cabinet before touching a cleaner or lubricant.",
+        "On standard 100-lb full-extension side-mount slides, extend the drawer fully and inspect the narrow slot inside the drawer member. You will see two small black plastic disconnect levers. Push the left lever up and the right lever down simultaneously (or vice versa, depending on brand) while sliding the drawer box straight forward. For concealed undermounts like Blum TANDEM 563H or 563F, reach under the front corners, squeeze both orange or gray release triggers inward, and lift the drawer off the rear locating hooks."
+      ],
+      "bullets": [
+        "Lay the drawer upside down on cardboard and inspect both inner slide members for bent tabs or loose #6 pan-head Euro screws.",
+        "Dampen a lint-free shop rag or cotton swabs with odorless mineral spirits or 91% isopropyl alcohol—never soak the slide directly over finished cabinetry.",
+        "Slide the ball retainer back and forth manually while wiping the upper and lower steel grooves until dark grey sludge disappears from the rag.",
+        "Check the ball count: each steel ball cage typically holds 8 to 14 steel bearings per side; if balls are missing or rusted flat, replace the slide pair rather than greasing a damaged track.",
+        "Allow the metal channels to air-dry completely for 10 minutes so solvent residue does not thin out your fresh lubricant."
+      ]
+    },
+    {
+      "id": "precision-application-and-damper-safety",
+      "heading": "Where to Apply Grease—and Where to Keep It Out",
+      "level": 2,
+      "paragraphs": [
+        "More lubricant does not equal smoother travel. Excessive grease oozes out the front bumper, collects hair, and transfers onto clothing every time you lean against an open vanity drawer.",
+        "For dry PTFE spray, attach the red precision straw, hold the tip inside the C-shaped ball channel of the cabinet-mounted outer member, and apply two quick one-second passes along the top and bottom raceways while cycling the intermediate rail three times. For NLGI #2 white lithium grease, place a single pea-sized dab onto a gloved fingertip or cotton swab and coat only the concave grooves inside the intermediate member—not the flat outer face of the slide."
+      ],
+      "callout": {
+        "label": "Soft-Close Warning",
+        "text": "Never force grease or silicone spray into the rear soft-close damper cylinder or spring catch. Hydraulic dampers are factory-sealed; external grease slows the air-return trigger and causes drawers to stop 1 inch short of closing."
+      }
+    },
+    {
+      "id": "checking-clearance-and-alignment-math",
+      "heading": "Verify Side Clearance and Screw Heads Before Reinstalling",
+      "level": 2,
+      "paragraphs": [
+        "Half of the 'gritty slide' callbacks in residential kitchens are actually alignment or screw-clearance problems rather than dry bearings. Standard side-mount ball-bearing slides require exactly 1/2 inch (12.7mm) of clearance per side—meaning your finished drawer box outer width must measure exactly 1 inch narrower than the cabinet opening.",
+        "If a frameless box racks out of square or a face-frame rear bracket shifts by 1/16 inch, the ball cage pinches sideways and feels identical to corroded bearings. Before snapping the drawer back in, run your finger along every mounting screw inside the cabinet channel. A single proud #8 flat-head wood screw where a low-profile #6 or #8 pan-head Euro screw belongs will gouge the inner member on every pull. On undermount retrofits, confirm the drawer side thickness does not exceed 5/8 inch (16mm) for 563H hardware or 3/4 inch (19mm) for 563F hardware, as oversized box sides rub directly against the outer cabinet wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use silicone spray instead of white lithium grease on drawer slides?",
+      "answer": "Yes—100% pure silicone spray or dry PTFE spray works well on light-to-medium kitchen drawers, wooden runners, and nylon rollers because it does not attract heavy dust. However, for 100-lb+ pantry pull-outs or double trash kits, NLGI #2 white lithium grease provides better film strength under heavy steel-on-steel ball loads."
+    },
+    {
+      "question": "Do Blum TANDEM or soft-close undermount slides need lubrication?",
+      "answer": "Almost never. Concealed undermount slides like Blum TANDEM 563H and 563F use low-friction engineered polymer rollers and sealed fluid dampers designed to run dry for 100,000+ cycles. If an undermount feels gritty, vacuum sawdust out of the bottom tracks and inspect the rear tilt adjustment rather than spraying oil."
+    },
+    {
+      "question": "How often should kitchen drawer slides be cleaned and re-lubricated?",
+      "answer": "High-traffic cutlery, spice, and trash drawers near ranges benefit from a quick wipe-down and dry PTFE refresh every 18 to 24 months. Bathroom vanities and bedroom dressers typically go 3 to 5 years between cleanings unless construction drywall dust gets inside the tracks."
+    },
+    {
+      "question": "Why does my drawer still catch after cleaning and greasing the tracks?",
+      "answer": "If clean, greased slides still bind halfway shut, measure the cabinet opening width versus the drawer box outer width. Side-mount slides require 1/2\" clearance per side (1\" total minus drawer width) within ±1/32\". Binding almost always points to a bowed cabinet side, a missing rear mounting bracket spacer, or a raised screw head hitting the inner rail."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "blum-tandem-563h-vs-563f-review"
+  ]
+}

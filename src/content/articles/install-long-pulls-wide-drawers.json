@@ -1,0 +1,224 @@
+{
+  "id": 162,
+  "slug": "install-long-pulls-wide-drawers",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "Install 8\"–12\" Pulls Beyond a 5-Inch Jig's Reach",
+  "metaDescription": "Use a crisp centerline transfer, painter's tape, and a shop-made story stick to install oversized 224mm–305mm pulls dead-level.",
+  "primaryKeyword": "install 12 inch pull wide drawer",
+  "secondaryKeywords": [
+    "install 12 inch pull wide drawer",
+    "drilling jigs and tools guide",
+    "Bosch GLL30 Laser Level specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"install 12 inch pull wide drawer\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Bosch GLL30 Laser Level"
+  ],
+  "specBadge": {
+    "holeCenter": "8-13/16\" (224mm) to 12\" (305mm)",
+    "screwThread": "#8-32 UNC / M4 x 0.7 (1\" to 1-3/4\")",
+    "material": "Hardwood / Painted MDF / Slab Fronts",
+    "overlayOrLoad": "1/3 Drawer Width Rule / Dual-Pull Option",
+    "bestFit": "24\"–42\" Wide Base & Pot-and-Pan Drawers"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "9 min read",
+  "wordCount": 1877,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To install 8-inch to 12-inch (224mm–305mm) pulls when a standard 5-inch cabinet jig falls short, mark the exact horizontal and vertical centerlines on wide painter's tape, divide the pull's metric center-to-center span in half, and transfer both holes with a shop-made 1/4-inch plywood story stick. Verify multi-drawer stack alignment with a cross-line laser before drilling 3/16-inch clearance bores.",
+  "products": [
+    {
+      "name": "Bosch GLL30 Self-Leveling Cross-Line Laser Level",
+      "badge": "Best Alignment Tool",
+      "bestFor": "Keeping 8\"–12\" pulls level and co-planar across stacked wide drawer banks",
+      "centerToCenter": "Projects horizontal & plumb lines up to 30 ft",
+      "material": "Rubber-overmolded housing with MM 2 clamp",
+      "finish": "Bosch Blue / Black",
+      "priceRange": "$45–$65",
+      "keySpecs": [
+        "±5/16\" accuracy at 30 ft with ±4° self-leveling smart pendulum",
+        "MM 2 flexible clamp grips 1/2\" to 2-1/4\" thick stiles, ladders, or counter edges",
+        "Class II 635 nm cross-line laser powered by 2 AA batteries"
+      ],
+      "pros": [
+        "Exposes out-of-square drawer fronts before you drill a single hole",
+        "Clamps onto an adjacent counter lip or tripod for hands-free horizontal layout",
+        "Vertical plumb beam transfers centerlines cleanly down 3-drawer stacks"
+      ],
+      "cons": [
+        "Red beam dims under direct sunny kitchen windows without shading",
+        "30-foot range suits residential kitchens rather than long commercial runs"
+      ],
+      "analysis": "On a 36-inch pot-and-pan drawer bank, eyeballing horizontal pull alignment off a floor that slopes 3/16 inch or a drawer front installed slightly out of square guarantees a crooked handle. The Bosch GLL30 removes guesswork by clamping directly onto a countertop overhang or nearby cabinet stile with its included MM 2 mount (1/2-inch to 2-1/4-inch jaw range) and projecting a crisp vertical plumb line down the center of the entire drawer stack. Instead of re-measuring from uneven drawer edges three separate times, you snap one center mark at the top drawer and intersect the laser beam on every drawer below. Its ±4-degree self-leveling pendulum blinks immediately if bumped out of level, preventing subtle drift across wide 12-inch (305mm) spans.",
+      "queryUS": "Bosch GLL30 cross line laser level",
+      "queryES": "nivel laser Bosch GLL30"
+    },
+    {
+      "name": "Kreg Cabinet Hardware Jig Pro (KHI-XLPULL)",
+      "badge": "Best Extended-Reach Jig",
+      "bestFor": "Repeatable production drilling on pulls from 1-3/4\" up to 12\" (305mm) CC",
+      "centerToCenter": "1-3/4\" (44.5mm) to 12\" (305mm) center-to-center",
+      "material": "Anodized aluminum rail with hardened steel drill guides",
+      "finish": "Kreg Blue / Aluminum",
+      "priceRange": "$60–$80",
+      "keySpecs": [
+        "5mm hardened steel drill guides lock spacing for 224mm, 256mm, and 305mm pulls",
+        "Reversible edge stop registers off top or bottom drawer rails",
+        "Dual-scale imperial and metric laser-etched rule"
+      ],
+      "pros": [
+        "Eliminates cumulative tape-measure error on 10-inch and 12-inch bars",
+        "Hardened steel bushings keep a 3/16\" bit perpendicular without wandering",
+        "Covers full-kitchen runs from 3\" knobs up to 12\" appliance-style pulls"
+      ],
+      "cons": [
+        "Costs roughly double a standard 5-inch entry-level plastic jig",
+        "Edge stop still requires manual centerline indexing on drawers wider than 24\""
+      ],
+      "analysis": "Standard 5-inch hardware jigs like the base Kreg KHI-PULL simply run out of rail once you step into 8-13/16 inch (224mm) or 12 inch (305mm) drawer bars. Kreg's Cabinet Hardware Jig Pro stretches its rigid aluminum rail and movable hardened-steel bushings all the way to 12 inches (305mm), giving finish carpenters repeatable 90-degree drill guidance across oversized island drawers. Because its 5mm steel sleeves fit a 3/16-inch brad-point bit snugly, the bit cannot skate along raised oak grain or slick pre-finished MDF. You still need to align the jig's centerline window to your tape mark, but the two hole spacing dimensions stay locked permanently across all six or eight wide drawers.",
+      "queryUS": "Kreg Cabinet Hardware Jig Pro KHI-XLPULL",
+      "queryES": "plantilla tiradores Kreg Hardware Jig Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-5-inch-jigs-fail-on-oversized-pulls",
+      "heading": "Why a 5-Inch Jig Fails Beyond 128mm (and How Flipping Doubles Error)",
+      "level": 2,
+      "paragraphs": [
+        "Most homeowner cabinet jigs cap out at 5 inches (127mm) or 5-1/16 inches (128mm) center-to-center. When installers face an 8-13/16 inch (224mm), 10-1/16 inch (256mm), or 12 inch (305mm) bar pull, a common workaround is drilling one hole from the left rail of the jig, sliding or flipping the jig across a center mark, and drilling the second hole. That shortcut fails because tiny alignment shifts double when reversed.",
+        "If your jig sits 1/32 inch off vertical or lateral registration on the first pass and 1/32 inch off in the opposite direction on the second pass, your holes land 1/16 inch out of true. With rigid solid-brass or stainless-steel 12-inch pulls, even a 1/16-inch spacing miss forces the #8-32 or M4 screws to bind sideways against the tapped bosses, risking cross-threading or chipped lacquer around the screw collar."
+      ]
+    },
+    {
+      "id": "centerline-math-and-1-3-drawer-rule",
+      "heading": "Centerline Math: The 1/3 Drawer Width Rule and Exact Half-Spans",
+      "level": 2,
+      "paragraphs": [
+        "Before touching a drill, confirm both proportion and half-span math. Traditional US cabinetry follows the 1/3 rule: a single pull on a wide drawer should span roughly one-third of the total drawer front width. A 30-inch drawer pairs naturally with a 10-1/16 inch (256mm) pull, whereas 36-inch and 42-inch pot-and-pan drawers anchor cleanly with a 12-inch (305mm) bar or a pair of smaller 5-inch to 6-5/16 inch pulls.",
+        "Always measure the physical pull with a steel rule before laying out holes—never trust box labels rounded to the nearest inch. Most European-spec pulls sold in US kitchens follow 32mm system increments (224mm, 256mm, 288mm, 320mm), while American fractional bars land squarely on 8 inches, 10 inches, or 12 inches (305mm). Divide the true center-to-center distance by two to measure outward from the drawer's vertical centerline."
+      ],
+      "table": {
+        "headers": [
+          "Drawer Width",
+          "Ideal 1/3 Pull Size (CC)",
+          "Exact Metric & Fractional Span",
+          "Half-Span From Centerline",
+          "Single vs. Dual Pull"
+        ],
+        "rows": [
+          [
+            "24\" wide drawer",
+            "8\"–9\" CC",
+            "224mm = 8-13/16\" (8.82\")",
+            "4-13/32\" (112mm) each side",
+            "Single centered pull"
+          ],
+          [
+            "30\" wide drawer",
+            "10\" CC",
+            "256mm = 10-1/16\" (10.08\")",
+            "5-1/32\" (128mm) each side",
+            "Single centered pull"
+          ],
+          [
+            "33\" wide drawer",
+            "11\" CC",
+            "288mm = 11-5/16\" (11.34\")",
+            "5-21/32\" (144mm) each side",
+            "Single centered pull"
+          ],
+          [
+            "36\" wide drawer",
+            "12\" CC",
+            "305mm = 12\" (or 320mm = 12-5/8\")",
+            "6\" (152.5mm) or 6-5/16\" (160mm)",
+            "Single 12\" pull or dual 5\" pulls"
+          ],
+          [
+            "42\" wide drawer",
+            "Dual pulls or 14\"–18\"",
+            "2x 160mm (6-5/16\") or 320mm",
+            "Quarter-point centers (10-1/2\" from ends)",
+            "Dual pulls preferred for racking control"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shop-made-story-stick-template",
+      "heading": "Building a Zero-Slip Story Stick From 1/4-Inch Plywood",
+      "level": 2,
+      "paragraphs": [
+        "When you do not own an extended 12-inch aluminum jig, a shop-made story stick outperforms tape-measure transfers every time. Rip a scrap piece of stable 1/4-inch Baltic birch plywood or tempered hardboard roughly 3 inches wide and 18 inches long, then glue and pin-nail a 3/4-inch hardwood cleat flush along the top edge to act as a positive registration fence.",
+        "Measure down from the underside of the cleat to establish your exact vertical pull height—either the dead center of a slab drawer front, the vertical midpoint of the flat recessed panel on a five-piece Shaker drawer, or centered on the top rail if the drawer front is tall. Next, strike a crisp centerline across the face of the story stick and measure outward half the pull's CC distance to each side, checking the two marks directly against the screw bosses on the back of your actual pull."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Test-fit your pull screws directly into the two holes drilled through your story stick before touching a cabinet front. If both #8-32 screws drop through the template and thread smoothly into the pull without binding, every drawer drilled with that story stick is guaranteed to fit."
+      }
+    },
+    {
+      "id": "laser-leveling-and-screw-sizing",
+      "heading": "Painter's Tape, Laser Transfer, and Double-Front Screw Math",
+      "level": 2,
+      "paragraphs": [
+        "Apply wide 2-inch blue or green painter's tape across the drill zone of every drawer front before marking. Tape prevents slick factory conversion varnish from skating the drill bit and stops dark pencil marks from staining porous painted maple or MDF. Hook a tape measure from both the left and right edges of each drawer to mark its true horizontal midpoint—never assume a 30-inch cabinet opening means a 29-3/4-inch drawer front has uniform overhang on both stiles.",
+        "Before chucking up a bit, check screw length math inside the drawer box. Standard cabinet doors are 3/4 inch thick and use 1-inch #8-32 or M4 x 0.7 machine screws, which leave roughly 1/4 inch of thread engagement inside the pull post. However, most modern dovetail base drawers attach a 3/4-inch decorative drawer front onto a 5/8-inch or 3/4-inch thick drawer box front—creating a 1-3/8 inch to 1-1/2 inch double-front stack. You will need 1-1/2 inch to 1-3/4 inch breakaway or full-length machine screws to reach the pull cleanly."
+      ],
+      "bullets": [
+        "Use a 3/16-inch (4.8mm) brad-point bit for #8-32 or M4 screws—it gives just enough 1/32-inch micro-clearance to level a 12-inch bar without showing past the pull foot.",
+        "Clamp a scrap pine backer block tightly inside the drawer box behind the exit zone so the bit does not blow out maple veneers on breakthrough.",
+        "Wait to peel the painter's tape until after drilling; never pull tape diagonally across fresh conversion varnish."
+      ]
+    },
+    {
+      "id": "step-by-step-wide-drawer-drilling",
+      "heading": "Five-Step Workflow for Dead-Level 12-Inch Drawer Pulls",
+      "level": 2,
+      "paragraphs": [
+        "Follow this exact sequence to keep every wide pull aligned across stacked drawers without relying on an undersized 5-inch jig:"
+      ],
+      "bullets": [
+        "1. Tape and center-mark: Run 2-inch painter's tape horizontally across the drawer face, measure total front width, divide by two, and scribe a sharp vertical centerline.",
+        "2. Check stack alignment with a laser: Clamp a cross-line laser like the Bosch GLL30 to an adjacent countertop edge, align its vertical plumb line with the top drawer centerline, and verify all lower centerlines agree.",
+        "3. Register the story stick: Hook the story stick's top cleat squarely over the top edge of the drawer front, line up the stick's center V-notch with your penciled centerline, and clamp both ends lightly with padded spring clamps.",
+        "4. Awl-dimple and bore with a backer: Transfer both hole centers with a sharp birdcage awl, remove the stick (or bore directly through hardened steel sleeves if using a Jig Pro), and drill slowly with a 3/16-inch brad-point bit into an interior scrap block.",
+        "5. Dry-thread and torque by hand: Push your 1-1/2 inch or 1-3/4 inch #8-32 screws through from inside the drawer box, start both threads three full turns by hand so nothing cross-threads, check level with a 12-inch torpedo level, and snug down with a manual #2 Phillips screwdriver."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I install one 12-inch pull or two smaller pulls on a 36-inch wide drawer?",
+      "answer": "A single 12-inch (305mm) pull centered on a 36-inch drawer obeys the classic 1/3 proportion rule and allows one-handed opening without racking modern full-extension undermount slides like Blum TANDEM 563H or 563F. Switch to two 5-inch or 6-5/16-inch pulls only on drawers 40 inches and wider or on older side-mount roller drawers that bind if pulled from one side."
+    },
+    {
+      "question": "Do 12-inch pulls use #8-32 UNC or M4 metric screws?",
+      "answer": "Most North American brands (Amerock, Liberty, Top Knobs, Hickory Hardware) tap 12-inch bars for #8-32 UNC machine screws, whereas European and many import Amazon bars tap for M4 x 0.7mm. Never force an #8-32 screw into an M4 hole—they are close in diameter (4.17mm vs. 4.0mm) but differ in thread pitch and will gall or snap off inside the pull boss."
+    },
+    {
+      "question": "Where should a 12-inch pull sit vertically on a five-piece Shaker drawer front?",
+      "answer": "On shallow top utility drawers (under 6 inches tall), always center the pull vertically in the middle of the recessed center panel. On deep 10-inch to 12-inch pot-and-pan drawers, you can either center the pull in the recessed panel for a balanced look, or mount it centered on the upper 2-1/4 inch rail so you do not have to bend as far to reach lower drawers."
+    },
+    {
+      "question": "What if one drilled hole is off by 1/16 inch on a 12-inch pull?",
+      "answer": "Because a 3/16-inch bit already provides slight clearance around a 5/32-inch (#8-32) screw shank, you can carefully widen the slightly misaligned hole toward the correct direction by 1/32 to 1/16 inch using a round rat-tail file or 13/64-inch bit, provided the pull's base foot completely covers the enlarged bore."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "best-cabinet-door-bumpers-pads"
+  ]
+}

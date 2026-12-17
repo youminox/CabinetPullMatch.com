@@ -1,0 +1,207 @@
+{
+  "id": 102,
+  "slug": "retrofit-cabinet-door-pull-out-trash",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "Convert a Base Cabinet Door to Pull-Out Trash",
+  "metaDescription": "Check plumbing clearance, door-mount bracket reinforcement, and full-extension slide alignment before drilling your cabinet face.",
+  "primaryKeyword": "convert cabinet to pull out trash",
+  "secondaryKeywords": [
+    "convert cabinet to pull out trash",
+    "drawer slides and glides guide",
+    "Rev-A-Shelf 53WC specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"convert cabinet to pull out trash\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Rev-A-Shelf 53WC"
+  ],
+  "specBadge": {
+    "holeCenter": "11-1/2\" to 15\" Min Opening",
+    "screwThread": "#8 x 5/8\" & #10 x 3/4\" Pan Head",
+    "material": "Anodized Aluminum / Steel Slide Frame",
+    "overlayOrLoad": "100–130 lb Full-Extension Soft-Close",
+    "bestFit": "15\" & 18\" Standard Base Cabinets"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "8 min read",
+  "wordCount": 1615,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "To convert a hinged base cabinet door to pull-out trash, verify a minimum 11-1/2\" clear opening for a single 35-quart bin or 14-1/2\" for double bins, plus 22-1/2\" interior depth. Unhook the 35mm hinges, square the bottom-mount full-extension slides to the cabinet floor, and anchor 6-way adjustable door brackets strictly into the 3/4\" stiles.",
+  "products": [
+    {
+      "name": "Rev-A-Shelf 53WC-1835SCDM-2 Double 35-Qt Pull-Out Trash Can",
+      "badge": "Best for 18\" Cabinets",
+      "bestFor": "Full-height 18\" base cabinets needing trash and recycling separation",
+      "centerToCenter": "14-1/2\" Min Face-Frame Opening",
+      "material": "Anodized Aluminum Frame + Polymer Bins",
+      "finish": "Champagne Silver / White Bins",
+      "priceRange": "$185–$235",
+      "keySpecs": [
+        "Fits 14-1/2\" to 18\" openings, 22-1/4\" min depth",
+        "130-lb rated full-extension soft-close slides",
+        "Includes 6-way adjustable door-mount brackets"
+      ],
+      "pros": [
+        "Bottom-mount frame bypasses side-wall shimming on face-frame boxes",
+        "Heavy-gauge slide carriage stays rigid under two loaded 35-quart bins"
+      ],
+      "cons": [
+        "Requires 19-1/4\" vertical clearance, blocking most under-sink disposals"
+      ],
+      "analysis": "The Rev-A-Shelf 53WC-1835SCDM-2 is the benchmark retrofit kit for standard 18-inch US base cabinets with a 15-inch face-frame clear opening. Its anodized aluminum rail chassis bolts straight into the cabinet floor with six screws, avoiding the side-clearance headache of building out 3/4-inch cleats behind a face-frame stile. The concealed full-extension soft-close slides carry a 130-pound static rating and include a positive over-travel stop so both 35-quart bins clear the countertop overhang when pulling out bags. Its patented 6-way door-mounting brackets give you independent lateral, vertical, and in-out tilt adjustments—critical when leveling a 1/2-inch or 1-1/4-inch overlay shaker door against adjacent drawer fronts.",
+      "queryUS": "Rev-A-Shelf 53WC-1835SCDM-2 pull out trash",
+      "queryES": "Rev-A-Shelf 53WC cubo basura extraible doble"
+    },
+    {
+      "name": "Rev-A-Shelf 53WC-1535SCDM-1 Single 35-Qt Pull-Out Trash Can",
+      "badge": "Best for 15\" Cabinets",
+      "bestFor": "Compact 15\" base cabinets with 11-1/2\" to 12\" clear width",
+      "centerToCenter": "11-1/2\" Min Face-Frame Opening",
+      "material": "Anodized Aluminum Frame + Polymer Bin",
+      "finish": "Champagne Silver / White Bin",
+      "priceRange": "$140–$175",
+      "keySpecs": [
+        "Fits 11-1/2\" min width x 22-1/4\" min depth x 19-1/4\" height",
+        "130-lb full-extension soft-close concealed slides",
+        "Rear polymer storage tray holds trash liner rolls"
+      ],
+      "pros": [
+        "Clears narrow 15\" face-frame openings without planing stiles",
+        "Rear storage bin stabilizes liners and adds frame rigidity"
+      ],
+      "cons": [
+        "Single 35-quart capacity fills quickly for households of four or more"
+      ],
+      "analysis": "When you only have a 15-inch base cabinet beside the dishwasher or range, the 53WC-1535SCDM-1 drops into a 12-inch face-frame opening with 1/4 inch to spare on each side. Like the wider double model, it anchors directly to the cabinet deck and transfers the pulling load through a rigid aluminum sub-frame rather than stressing the thin side panels. A built-in rear caddy keeps spare 13-gallon liner boxes upright behind the main 35-quart bin, maximizing the remaining 5 inches of cabinet depth. Note that on 15-inch cabinets with a top utility drawer above the door, you must verify at least 19-1/4 inches of clear interior height below the drawer box bottom.",
+      "queryUS": "Rev-A-Shelf 53WC-1535SCDM-1 single pull out trash",
+      "queryES": "Rev-A-Shelf 53WC-1535SCDM-1 basura extraible"
+    }
+  ],
+  "sections": [
+    {
+      "id": "measure-opening-depth-and-plumbing",
+      "heading": "Measure Clear Opening, Box Depth, and Plumbing Traps First",
+      "level": 2,
+      "paragraphs": [
+        "Most failed trash retrofits happen before a single screw turns because builders measure the nominal cabinet width instead of the actual clear opening. A standard 15-inch American face-frame base cabinet has two 1-1/2-inch vertical stiles, leaving a 12-inch opening between them. An 18-inch base cabinet typically yields a 15-inch clear opening, though some custom shaker frames use 1-3/4-inch stiles that shrink the opening to 14-1/2 inches.",
+        "If you are attempting this conversion under a kitchen sink, treat vertical height and rear depth as hard constraints. A standard 35-quart bin stands 18 to 19-1/4 inches tall, while a 50-quart bin reaches 22-1/2 to 23 inches. Measure from the cabinet floor straight up to the lowest point of the P-trap, garbage disposal housing, and angle-stop shutoff valves. Side-mounted plumbing rarely clears a centered double-bin carriage unless the drain sits within the rear 5 inches of the box."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Type",
+          "Clear Opening Width",
+          "Min Box Depth",
+          "Min Interior Height",
+          "Compatible Bin Setup"
+        ],
+        "rows": [
+          [
+            "15\" Face-Frame Base",
+            "11-1/2\" – 12\"",
+            "22-1/4\"",
+            "19-1/4\"",
+            "Single 35-Qt (e.g. Rev-A-Shelf 53WC-1535)"
+          ],
+          [
+            "18\" Face-Frame Base",
+            "14-1/2\" – 15\"",
+            "22-1/4\"",
+            "19-1/4\" – 23-1/4\"",
+            "Double 35-Qt or Double 50-Qt"
+          ],
+          [
+            "15\" Frameless (Euro)",
+            "13-1/2\" (3/4\" walls)",
+            "22-1/2\"",
+            "19-1/4\"",
+            "Single 35-Qt + side spacer or bottom mount"
+          ],
+          [
+            "30\"–36\" Sink Base",
+            "11-1/2\" – 15\" clear side",
+            "18\" – 22-1/4\"",
+            "15\" – 18\" under trap",
+            "Compact 20–27 Qt low-profile or offset single"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Subtract the thickness of any interior face-frame lip from your usable depth. A 24-inch base cabinet minus a 3/4-inch frame and 1/2-inch back panel usually leaves 22-3/4 inches inside—just 1/2 inch of breathing room for a 22-1/4-inch slide carriage."
+      }
+    },
+    {
+      "id": "strip-hinges-and-address-old-hardware",
+      "heading": "Strip Old Hinges and Plan Door Hardware Relocation",
+      "level": 2,
+      "paragraphs": [
+        "Start by unclipping the door from its existing 35mm European cup hinges or unscrewing the face-frame wrap hinges. Leave the hinge plates off and inspect the 35mm cup bores (typically drilled 3mm to 6mm from the door edge at 12mm to 13mm depth). You do not need to fill the 35mm cups unless they interfere with your new door-mount bracket arm, because the brackets attach near the bottom corners rather than the hinge pockets.",
+        "Pay closer attention to the cabinet pull on the exterior face. A hinged door almost always carries a vertical pull or single knob near the upper corner opposite the hinges. Once that door becomes a pull-out drawer, pulling on a corner knob twists the slide carriage asymmetrically and accelerates bearing wear. Ideally, move the pull to the horizontal center of the top rail—matching the adjacent drawer fronts—and patch the old 3/16-inch (#8-32 / M4) through-holes with a glued 3/16-inch dowel and two-part wood filler before touching up paint."
+      ],
+      "bullets": [
+        "Verify the top rail width before buying a wider pull: a 5-1/16\" (128mm) or 6-5/16\" (160mm) pull centers cleanly across a 15\" or 18\" shaker rail.",
+        "Use a 1\" long #8-32 machine screw for standard 3/4\" thick stiles, or 1-1/2\" screws only if mounting through a double-thick decorative overlay.",
+        "Apply clear silicone bumper pads to the upper inside corners of the door back so soft-close dampers seat quietly against the face frame."
+      ]
+    },
+    {
+      "id": "reinforce-cabinet-floor-and-align-slides",
+      "heading": "Reinforce Thin Decks and Square the Full-Extension Slides",
+      "level": 2,
+      "paragraphs": [
+        "Bottom-mount pull-out kits concentrate all cantilever leverage on the front four screws when a full 50-pound trash bin rolls all the way out. In custom plywood boxes with 3/4-inch bottoms, driving #10 x 5/8-inch pan-head screws straight into the deck provides solid shear strength. Builder-grade cabinets with 3/8-inch or 1/2-inch particleboard floors over a hollow toe-kick ladder are another story: screws pull straight out of thin particleboard within months.",
+        "Before anchoring the slide frame on a thin deck, cut two 3/4-inch by 3-inch Baltic birch plywood cleats—or a full 3/4-inch false sub-floor panel—and glue and screw them across the cabinet base into the side walls or toe-kick stringers. Next, trace a centerline across the deck from front to back. Align the slide carriage dead-square to the face frame, setting the front edge of the frame flush with the rear face of the stile (or 1/8 inch back from the front edge on frameless boxes) per the manufacturer template."
+      ],
+      "bullets": [
+        "Check squareness by measuring both front-corner setbacks from the face frame with a steel combination square; a 1/16\" skew causes the rear slide latch to bind.",
+        "Pre-drill 1/8\" pilot holes through the mounting tabs and wrap masking tape around your drill bit at 5/8\" depth so you never pierce a finished toe-kick top.",
+        "Test slide travel manually for smooth soft-close engagement before attaching the door."
+      ]
+    },
+    {
+      "id": "mount-and-tune-door-brackets",
+      "heading": "Anchor Door-Mount Brackets into 3/4-Inch Stiles—Never Thin Panels",
+      "level": 2,
+      "paragraphs": [
+        "Shaker and raised-panel cabinet doors look solid from the front, but their recessed center panels are routinely 1/4-inch MDF or veneered plywood. Driving a 5/8-inch bracket screw into that center panel guarantees tip blowout right through the finished front face. Measure your vertical stile width—usually 2-1/4 to 3 inches—and position the left and right L-brackets so every fastener lands squarely inside the 3/4-inch stile framing.",
+        "If the slide frame's bracket slots are narrower than the distance between your door stiles, bolt a 3/4-inch maple or birch mounting cleat horizontally across the inside bottom of the door, screwing only into the left and right stiles, then mount the brackets to that cleat. Hang the door on the slide arms, close it gently, and adjust the 6-way cams: first set horizontal reveal (usually 1/8-inch gap on frameless or balanced 1/2-inch / 1-1/4-inch overlay on face-frame), then tweak vertical height and upper tilt until the top edge sits flush with neighboring drawers."
+      ],
+      "callout": {
+        "label": "Hardware Safety Check",
+        "text": "Always measure screw protrusion against your exact door stile thickness before driving. A 5/8-inch screw plus a 1/8-inch steel bracket flange leaves 1/2 inch of thread penetration—safe for 3/4-inch stiles, but risky on 5/8-inch European slab doors."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I convert a hinged cabinet door under the kitchen sink to pull-out trash?",
+      "answer": "Only if you have at least 18 to 19 inches of unobstructed vertical height and 12 inches of clear width beside the P-trap and garbage disposal. Most standard 35-quart kits need 19-1/4 inches vertically and 22-1/4 inches of depth, which forces most under-sink retrofits down to shorter 20-quart or 27-quart single-bin frames."
+    },
+    {
+      "question": "What screw length attaches the door-mount brackets without blowing through the front?",
+      "answer": "Use #8 or #10 pan-head screws measuring 5/8 inch long on standard 3/4-inch solid wood or MDF stiles. Through a 1/8-inch metal bracket flange, 5/8-inch screws embed 1/2 inch into the stile, leaving a safe 1/4-inch buffer behind the front veneer. Never drive screws into a 1/4-inch recessed center panel."
+    },
+    {
+      "question": "Should I pick bottom-mount or side-mount slides for a face-frame trash pull-out?",
+      "answer": "Bottom-mount full-extension frames like the Rev-A-Shelf 53WC are far easier to retrofit into face-frame cabinets because they bolt directly to the cabinet floor and clear the protruding face-frame stiles automatically. Side-mount slides require building flush wood spacer blocks along both cabinet walls before mounting."
+    },
+    {
+      "question": "How do I keep a heavy pull-out trash door from tilting forward over time?",
+      "answer": "Use 6-way adjustable door brackets with an integrated upper tilt screw and reinforce thin cabinet floors with a 3/4-inch plywood cleat underneath the front slide anchors. Centering the cabinet pull horizontally along the top rail also eliminates twisting torque on the slide bearings."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "blum-tandem-563h-vs-563f-review"
+  ]
+}

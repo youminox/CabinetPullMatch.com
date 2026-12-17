@@ -1,0 +1,200 @@
+{
+  "id": 212,
+  "slug": "hinge-mounting-plate-height-0mm-3mm",
+  "type": "informational",
+  "cluster": "cabinet-hinges-and-overlays",
+  "title": "Euro Hinge Mounting Plates: 0mm vs 3mm Explained",
+  "metaDescription": "How changing a $1.50 cruciform mounting plate (0mm, 3mm, 6mm) changes your door overlay by ±3mm without re-boring the 35mm cup.",
+  "primaryKeyword": "cabinet hinge mounting plate height",
+  "secondaryKeywords": [
+    "cabinet hinge mounting plate height",
+    "cabinet hinges and overlays guide",
+    "Blum 173L6100 0mm Plate specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"cabinet hinge mounting plate height\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum 173L6100 0mm Plate"
+  ],
+  "specBadge": {
+    "holeCenter": "32mm Plate Screw Spacing / 37mm Setback",
+    "screwThread": "#6 x 5/8\" Wood or 5mm Euro Screw",
+    "material": "Nickel-Plated Steel Cruciform",
+    "overlayOrLoad": "0mm (8.5mm) vs 3mm (11.5mm) Plate Height",
+    "bestFit": "Frameless 16mm & 19mm (3/4\") Boxes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min read",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cabinet hinge mounting plate height—commonly 0mm, 3mm, or 6mm—sets how far the hinge arm stands off the inside cabinet wall. Moving from a 0mm plate (Blum 173L6100) to a 3mm plate (173L6130) pushes the door away from the hinge-side edge, reducing door overlay by exactly 3mm (about 1/8 inch) without re-drilling the 35mm hinge cup.",
+  "products": [
+    {
+      "name": "Blum 173L6100 0mm Cruciform Mounting Plate",
+      "badge": "Standard Full-Overlay Plate",
+      "bestFor": "Frameless 5/8\" (16mm) and 3/4\" (19mm) cabinets needing maximum full overlay with straight-arm CLIP top hinges",
+      "centerToCenter": "32mm vertical screw spacing (37mm setback from box front edge)",
+      "material": "Stamped Steel",
+      "finish": "Nickel-Plated",
+      "priceRange": "$1.50–$4.00 per plate (multi-packs available)",
+      "keySpecs": [
+        "0mm spacing rating (8.5mm physical saddle thickness)",
+        "±3mm vertical door height adjustment via elongated screw slots",
+        "Accepts #6 x 5/8\" (3.5mm–4mm) wood or particleboard screws"
+      ],
+      "pros": [
+        "Locks straight-arm hinges like the Blum 71B3550 into full-overlay geometry",
+        "Tool-free clip-on engagement fits all Blum CLIP and CLIP top BLUMOTION arms",
+        "Inexpensive fix when swapping from 3mm half-overlay plates back to full overlay"
+      ],
+      "cons": [
+        "Elongated slot height adjustment requires loosening mounting screws slightly to shift the door",
+        "Requires separate #6 wood screws when not purchased as a pre-mounted Euro screw kit"
+      ],
+      "analysis": "The Blum 173L6100 is the standard zero-millimeter mounting plate used in North American frameless Euro-box kitchens. Although labeled 0mm, its steel saddle measures 8.5mm thick—0mm simply marks the baseline datum in Blum's overlay formula. Paired with a straight-arm Blum 71B3550 hinge, it delivers 14mm (9/16\") overlay at a 3mm cup tab or 17mm (11/16\") overlay at a 6mm tab, mounting cleanly with #6 x 5/8\" wood screws at a 37mm front setback.",
+      "queryUS": "Blum 173L6100 0mm mounting plate",
+      "queryES": "Blum 173L6100 placa montaje 0mm"
+    },
+    {
+      "name": "Blum 173L6130 3mm Cruciform Mounting Plate",
+      "badge": "Best Reveal & Clearance Fix",
+      "bestFor": "Reducing door overlay by 3mm on twin-door partitions or clearing tight side-wall moldings",
+      "centerToCenter": "32mm vertical screw spacing (37mm setback from box front edge)",
+      "material": "Stamped Steel",
+      "finish": "Nickel-Plated",
+      "priceRange": "$2.00–$4.50 per plate",
+      "keySpecs": [
+        "3mm spacing rating (11.5mm physical saddle thickness)",
+        "Drops straight-arm hinge overlay by 3mm (~1/8\") instantly",
+        "±3mm vertical slot adjustment with identical 37mm front setback to 173L6100"
+      ],
+      "pros": [
+        "Solves door-binding against adjacent walls or filler strips without re-boring 35mm cups",
+        "Allows two doors with straight-arm hinges to share a 3/4\" (19mm) center partition cleanly",
+        "Drops straight onto existing 173L6100 screw holes with zero new layout"
+      ],
+      "cons": [
+        "Reduces total available overlay on 3/4\" gables if installed by mistake instead of a 0mm plate",
+        "Not compatible with non-Blum hinges such as Salice or Grass"
+      ],
+      "analysis": "When a cabinet door rubs an adjacent refrigerator panel or lacks reveal between double doors on a shared divider, swapping to the Blum 173L6130 3mm mounting plate is the fastest job-site fix. Physically 11.5mm tall—3mm thicker than the 173L6100—it pulls the hinge-side door edge inward by 3mm (~1/8\"), dropping a 14mm overlay to 11mm or 17mm to 14mm. Because its 32mm screw centers and 37mm setback match the 0mm plate, it drops right into existing pilot holes.",
+      "queryUS": "Blum 173L6130 3mm mounting plate",
+      "queryES": "Blum 173L6130 placa montaje 3mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-mounting-plate-height-shifts-overlay",
+      "heading": "Why Plate Spacing Changes Door Overlay Without Touching the 35mm Cup",
+      "level": 2,
+      "paragraphs": [
+        "Cabinet hinge mounting plate height labels confuse installers because a 0mm plate is not zero millimeters thick. On a Blum 173L6100, the physical steel body sits 8.5mm proud of the cabinet wall; 0mm simply serves as the zero datum in overlay math. A 3mm plate (173L6130) measures 11.5mm thick, and a 6mm plate (173L6160) measures 14.5mm thick.",
+        "Every millimeter added to plate spacing pushes the hinge arm toward the box opening. With the 35mm hinge cup fixed inside the door, thicker plates pull the hinge-side door edge inward, reducing overlay millimeter for millimeter."
+      ],
+      "callout": {
+        "label": "Shop Math Rule",
+        "text": "Higher plate number = less door overlay. Moving from a 0mm plate to a 3mm plate subtracts 3mm (~1/8\") of overlay; stepping back to 0mm restores 3mm of overlay."
+      }
+    },
+    {
+      "id": "exact-overlay-math-table",
+      "heading": "Exact Overlay Formula and Plate Height Chart (Blum 71B3550 Example)",
+      "level": 2,
+      "paragraphs": [
+        "Concealed European hinges follow one formula: Overlay = Fixed Arm Offset + Cup Boring Distance (K Tab) − Mounting Plate Spacing. For a straight-arm Blum 71B3550 hinge, fixed arm offset is 11mm and the 35mm cup (bored 12mm–13mm deep) accepts a 3mm to 7mm K tab. Changing plates adjusts overlay cleanly across 5/8\" (16mm) and 3/4\" (19mm) frameless gables without re-drilling doors."
+      ],
+      "table": {
+        "headers": [
+          "Blum Plate SKU",
+          "Plate Spacing (Physical Height)",
+          "Overlay at 3mm K Tab",
+          "Overlay at 5mm K Tab",
+          "Overlay at 6mm K Tab"
+        ],
+        "rows": [
+          [
+            "173L6100 (0mm)",
+            "0mm (8.5mm thick)",
+            "14mm (9/16\")",
+            "16mm (5/8\")",
+            "17mm (11/16\")"
+          ],
+          [
+            "173L6130 (3mm)",
+            "3mm (11.5mm thick)",
+            "11mm (7/16\")",
+            "13mm (1/2\")",
+            "14mm (9/16\")"
+          ],
+          [
+            "173L6160 (6mm)",
+            "6mm (14.5mm thick)",
+            "8mm (5/16\")",
+            "10mm (3/8\")",
+            "11mm (7/16\")"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lateral-adjustment-vs-swapping-plates",
+      "heading": "Why You Should Swap Plates Instead of Maxing Out the Overlay Screw",
+      "level": 2,
+      "paragraphs": [
+        "Euro hinge arms include a lateral adjustment cam offering roughly ±2mm of travel. Cranking that screw to its stop to force a 3mm overlay fix leaves zero reserve travel to square out-of-plumb boxes. Keep the lateral cam centered, match your plate height to the coarse 3mm target, and reserve cam travel for dialing even 3mm door reveals."
+      ]
+    },
+    {
+      "id": "frameless-vs-face-frame-plate-applications",
+      "heading": "When 3mm and 6mm Plates Rescue Frameless and Face-Frame Retrofits",
+      "level": 2,
+      "paragraphs": [
+        "Thicker plates solve three common field problems: splitting a 3/4\" (19mm) center partition between twin straight-arm doors using 6mm plates (8mm overlay per door at 3mm K tab), pulling a tight end-cabinet door 3mm away from a brick wall or fridge panel, and fine-tuning frameless reveals. Note that US face-frame cabinets normally use dedicated 1/2\" or 1-1/4\" overlay face-frame hinges unless interior blocking brings the box wall flush with the stile."
+      ],
+      "bullets": [
+        "5/8\" (16mm) gables: pair a 0mm plate with 3mm–4mm K-tab boring for 14mm–15mm overlay.",
+        "3/4\" (19mm) gables: pair a 0mm plate with 5mm–6mm K-tab boring for 16mm–17mm overlay.",
+        "Confirm wood screws (#6 x 5/8\" on 173L6100) versus 5mm Euro system screws (173L8100)."
+      ]
+    },
+    {
+      "id": "cam-plates-vs-slotted-plates",
+      "heading": "Slotted Cruciform Plates vs. Cam-Adjustable Plates",
+      "level": 3,
+      "paragraphs": [
+        "Blum stamped-steel L-series plates (173L6100 / 173L6130) provide ±3mm vertical adjustment via elongated screw slots, while die-cast H-series cam plates (173H7100 / 173H7130) add a spiral cam screw for ±2mm tool-assisted height tuning without loosening mounting screws."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use a 0mm mounting plate to get more than 17mm of overlay on a 3/4-inch cabinet?",
+      "answer": "Not with a standard Blum 71B3550 straight-arm hinge, which maxes out at an 11mm fixed offset plus a 7mm cup boring distance (18mm theoretical maximum). If you need full 18mm–19mm overlay on a 3/4-inch (19mm) gable, step up to a specialized wide-overlay hinge or bore at 6mm for a clean 17mm overlay with a 2mm reveal."
+    },
+    {
+      "question": "Do Blum 173L6100 and 173L6130 plates use the same drill holes on the cabinet wall?",
+      "answer": "Yes. Both plates share the standard 32mm vertical screw spacing set 37mm back from the front edge of the frameless cabinet box. You can unclip the hinge, swap a 0mm plate for a 3mm plate using the exact same pilot holes, and re-clip the door."
+    },
+    {
+      "question": "Will a Blum 0mm mounting plate work with Grass, Salice, or Amazon generic Euro hinges?",
+      "answer": "No. Even though the 35mm cup bore and 32mm cabinet screw grid are industry standards, the rear clip-on lug geometry is proprietary to each brand. Always match Blum CLIP top hinges exclusively with Blum mounting plates."
+    },
+    {
+      "question": "What screws fit the Blum 173L6100 and 173L6130 mounting plates?",
+      "answer": "The 173L6100 and 173L6130 are screw-on plates designed for #6 x 5/8-inch (3.5mm or 4mm diameter) flat-head or pan-head wood and particleboard screws. If your cabinet sides are pre-drilled with 5mm system holes, order the 173L8100 (0mm) or 173L8130 (3mm) plates with pre-mounted 5mm Euro screws instead."
+    }
+  ],
+  "relatedSlugs": [
+    "best-full-overlay-35mm-euro-hinges",
+    "best-half-inch-overlay-face-frame-hinges",
+    "blum-compact-38n-vs-39c-comparison",
+    "best-clip-on-soft-close-damper-addons"
+  ]
+}

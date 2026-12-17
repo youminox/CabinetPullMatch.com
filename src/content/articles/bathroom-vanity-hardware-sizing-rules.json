@@ -1,0 +1,201 @@
+{
+  "id": 100,
+  "slug": "bathroom-vanity-hardware-sizing-rules",
+  "type": "informational",
+  "cluster": "knobs-finishes-and-styles",
+  "title": "Bathroom Vanity Hardware Sizing & Placement Rules",
+  "metaDescription": "Scale knobs and pulls for narrow 24\" powder-room vanities vs 60\"–72\" double vanities with tip-out sink trays and side drawers.",
+  "primaryKeyword": "bathroom vanity hardware placement",
+  "secondaryKeywords": [
+    "bathroom vanity hardware placement",
+    "knobs finishes and styles guide",
+    "Goldenwarm 1-1/4\" Knobs specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"bathroom vanity hardware placement\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Goldenwarm 1-1/4\" Knobs",
+    "Goldenwarm 5-1/16\" (128mm) Cabinet Pulls"
+  ],
+  "specBadge": {
+    "holeCenter": "Knob / 3\" (76.2mm) to 8-13/16\" (224mm) CC",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "Solid Brass, 304 Stainless, or Zinc Alloy",
+    "overlayOrLoad": "1/2\" to 1-1/4\" Overlay / Tip-Out Trays",
+    "bestFit": "24\" Powder-Room to 72\" Double Vanities"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "8 min read",
+  "wordCount": 1554,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "For bathroom vanity hardware placement, pair 24\" powder-room vanities with 1-1/4\" knobs on doors and 3-3/4\" (96mm) to 5-1/16\" (128mm) pulls on drawers. On 60\"–72\" double vanities, follow the one-third drawer width rule: mount 3-3/4\"–5-1/16\" pulls on 12\"–15\" side banks, 6-5/16\" (160mm) pulls on 24\" central drawers, and a centered pull on tip-out sink trays.",
+  "products": [
+    {
+      "name": "Goldenwarm 1-1/4\" (32mm) Solid Zinc Round Cabinet Knobs",
+      "badge": "Best Vanity Door Knob",
+      "bestFor": "Shaker vanity doors on 24\" to 72\" vanities",
+      "centerToCenter": "Single-post (32mm diameter, 1\" projection)",
+      "material": "Zinc Alloy (Electroplated Matte Black / Brushed Brass)",
+      "finish": "Brushed Brass, Matte Black, or Satin Nickel",
+      "priceRange": "$14–$22 (10-Pack)",
+      "keySpecs": [
+        "1-1/4\" (32mm) head diameter with 1\" (25mm) projection",
+        "Includes 1\" (25mm) and 1-3/4\" (45mm) M4 machine screws",
+        "Heavy solid-core zinc casting resists bathroom steam pitting"
+      ],
+      "pros": [
+        "Proportioned cleanly for standard 2-1/4\" Shaker door stiles",
+        "Deep finger clearance behind the mushroom profile even with wet hands"
+      ],
+      "cons": [
+        "Ships with M4 metric screws rather than imperial #8-32 UNC",
+        "Single-post knobs can spin slightly over time unless tightened with a drop of threadlocker"
+      ],
+      "analysis": "Goldenwarm's 1-1/4\" round knob hits the sizing sweet spot for bathroom cabinetry because its 32mm face sits squarely on a 2-1/4\" Shaker stile without overhanging the inside chamfer. At 1\" deep, it offers enough knuckle clearance for wet hands without jutting into tight powder-room walkways. Each pack includes both 1\" (25mm) screws for standard 3/4\" doors and 1-3/4\" (45mm) breakaway M4 bolts that cut down cleanly for double-front side drawers.",
+      "queryUS": "Goldenwarm 1-1/4 inch cabinet knobs",
+      "queryES": "Goldenwarm tiradores pomo redondo 32mm"
+    },
+    {
+      "name": "Goldenwarm 5-1/16\" (128mm) Square Bar Cabinet Pulls",
+      "badge": "Best Side-Drawer Pull",
+      "bestFor": "12\" to 18\" vanity drawer banks and tip-out sink fronts",
+      "centerToCenter": "5-1/16\" (128mm CC), 5-1/2\" (140mm) overall length",
+      "material": "Hollow 304 Stainless Steel (Brushed Brass / Matte Black)",
+      "finish": "Brushed Brass or Matte Black",
+      "priceRange": "$18–$28 (10-Pack)",
+      "keySpecs": [
+        "Exact 128mm (5-1/16\") center-to-center drilling footprint",
+        "1/2\" (12mm) square bar cross-section with 1-3/8\" (35mm) projection",
+        "304 stainless steel base metal resists rust in humid bathrooms"
+      ],
+      "pros": [
+        "5-1/16\" CC spans narrow 12\"–16\" vanity side drawers cleanly under the 1/3 rule",
+        "304 stainless substrate will not flake or corrode around splash zones"
+      ],
+      "cons": [
+        "Hollow tube feels lighter in hand than solid bar stock",
+        "Square posts require careful jig alignment so the bar stays dead level"
+      ],
+      "analysis": "Because bathroom vanity drawer stacks typically run 12\" to 18\" wide beside the sink basin, a 5-1/16\" (128mm) pull covers roughly one-third of the face without crowding the edge profile. Goldenwarm builds this model from 304 stainless steel rather than raw pot metal, which matters directly below an undermount sink where stray water droplets sit on top of the pull.",
+      "queryUS": "Goldenwarm 5 inch 128mm square cabinet pulls",
+      "queryES": "Goldenwarm tiradores cocina acero inoxidable 128mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "scaling-by-vanity-width",
+      "heading": "Scaling Hardware from 24\" Powder Rooms to 72\" Double Vanities",
+      "level": 2,
+      "paragraphs": [
+        "Bathroom vanities compress storage into tight footprints compared to kitchen base runs. A 24\" powder-room cabinet usually features two narrow 11-1/2\" doors (or a single 23-1/2\" full-overlay door) beneath a shallow apron, whereas a 60\" or 72\" double vanity combines two sink bays with a 12\" to 18\" center drawer bank or twin 15\" flanking drawer stacks.",
+        "Applying kitchen-scale 7-9/16\" (192mm) or 8-13/16\" (224mm) pulls to a 24\" vanity overwhelms the woodwork and leaves scant room for fingers near the door stile. Instead, scale every door and drawer to the one-third rule: choose a pull whose overall length sits between 25% and 40% of that specific drawer front's width, and keep knobs between 1-1/8\" and 1-1/4\" on doors up to 18\" wide."
+      ],
+      "table": {
+        "headers": [
+          "Vanity Width & Layout",
+          "Door Hardware",
+          "Side / Center Drawer Pull",
+          "Tip-Out Sink Front",
+          "Min Edge / Stile Clearance"
+        ],
+        "rows": [
+          [
+            "18\"–24\" Powder-Room Vanity",
+            "1-1/8\"–1-1/4\" knob or 3-3/4\" (96mm) pull",
+            "3\" (76.2mm) or 3-3/4\" (96mm) CC pull",
+            "Single centered 3-3/4\" (96mm) pull",
+            "1-1/8\" from edge on 2-1/4\" stile"
+          ],
+          [
+            "30\"–36\" Single Vanity",
+            "1-1/4\" knob or 5-1/16\" (128mm) pull",
+            "3-3/4\" (96mm) to 5-1/16\" (128mm) pull",
+            "Centered 5-1/16\" (128mm) pull",
+            "1-1/8\" stile center; 2\"–2-1/2\" up"
+          ],
+          [
+            "48\" Single w/ Side Drawers",
+            "1-1/4\" knob or 5-1/16\" (128mm) pull",
+            "5-1/16\" (128mm) on 12\"–15\" banks",
+            "Centered 5-1/16\" (128mm) pull",
+            "Match knob height to top drawer center"
+          ],
+          [
+            "60\"–72\" Double Vanity",
+            "1-1/4\"–1-3/8\" knob or 5-1/16\"–6-5/16\" pull",
+            "5-1/16\" (128mm) side / 6-5/16\" (160mm) center",
+            "5-1/16\" (128mm) or twin 1-1/4\" knobs",
+            "Keep 3/4\" clearance off recessed panel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shaker-stiles-and-slab-fronts",
+      "heading": "Exact Drill Coordinates for Shaker Doors vs. Slab Fronts",
+      "level": 2,
+      "paragraphs": [
+        "On standard 3/4\" Shaker vanity doors built with 2-1/4\" or 2-1/2\" stiles and rails, never drill a knob or pull fastener into the thin 1/4\" recessed center panel. Always anchor hardware through the solid perimeter frame. For a knob on a 2-1/4\" stile, center the hole horizontally at 1-1/8\" from the vertical door edge and vertically at 2-1/4\" to 2-1/2\" down from the top edge—or aligned right on the horizontal centerline of the top rail so the visual weight lands on the miter or rail-stile joint.",
+        "When installing vertical bar pulls on Shaker vanity doors, align the pull's centerline at 1-1/8\" from the opening edge of a 2-1/4\" stile (or 1-1/4\" on a 2-1/2\" stile) and set the bottom screw hole 1-1/2\" to 2\" up from the bottom edge of the top rail, or drop the bottom hole 2\" up from the bottom corner of the door. On flat-panel slab doors without stiles, place knobs 1-1/2\" in from the edge and 2\" to 2-1/2\" down from the top edge so knuckles never clip the adjacent drawer front or cabinet face frame."
+      ],
+      "bullets": [
+        "Verify Euro hinge clearance first: a 35mm hinge cup bore sits 3mm to 6mm (K-tab) from the hinge-side edge at 12mm–13mm depth—hardware always goes on the opposite lock stile.",
+        "Watch European vs. US metric conversions: 3-3/4\" equals 96mm, while a vintage 4\" pull is 101.6mm and will NOT drop into 96mm pre-drilled holes without wood filler.",
+        "Check full-overlay vs. partial-overlay spacing: on 1-1/4\" full-overlay frameless vanities, maintain at least 3/4\" between adjacent drawer pulls and under-sink doors to prevent finger pinching."
+      ]
+    },
+    {
+      "id": "tip-out-trays-and-side-drawers",
+      "heading": "Handling Tip-Out Sink Trays and Narrow Side Drawers",
+      "level": 2,
+      "paragraphs": [
+        "False drawer fronts directly beneath a bathroom sink are frequently converted into spring-hinged tip-out trays (such as Rev-A-Shelf polymer or stainless trays) for toothbrushes and razors. Because the scissor hinges hold 5 to 8 pounds of tension, mounting a single knob off to one side twists the false front every time you pull it open. Install a single centered 5-1/16\" (128mm) or 6-5/16\" (160mm) pull—or a balanced pair of 1-1/4\" knobs spaced at quarter-points on 30\"+ sink fronts—so both hinges pivot evenly.",
+        "Tip-out trays also create a screw-length trap. Standard 1\" #8-32 UNC or M4 screws work cleanly on 3/4\" doors, yet on a tip-out front the polymer tray flange sits directly against the inside face of the wood. Driving a 1\" screw through a 3/4\" face leaves 1/4\" of bare threads protruding into the tray lip, cracking plastic trays or bending the stainless backing. Use 7/8\" screws, or install 1\" screws only if the pull's threaded bore accepts at least 3/8\" of thread depth."
+      ],
+      "callout": {
+        "label": "Double-Front Drawer Screw Math",
+        "text": "Vanity side drawers almost always pair a 1/2\" or 5/8\" drawer box with a 3/4\" decorative drawer head, totaling 1-1/4\" to 1-3/8\" of wood. Order 1-1/2\" or 1-3/4\" #8-32 (or M4 x 45mm) truss-head machine screws—standard 1\" door screws will not reach the pull threads."
+      }
+    },
+    {
+      "id": "powder-room-clearance-and-finishes",
+      "heading": "Walkway Projection, Wet-Zone Finishes, and Under-Mount Splashes",
+      "level": 2,
+      "paragraphs": [
+        "Powder rooms routinely run 30\" to 36\" wide between drywall and the vanity face. Heavy 1-3/8\" to 1-1/2\" projection ring pulls or square T-bars stick out far enough to snag belt loops and hip pockets along narrow corridors. Keep total hardware projection at or below 1-1/4\" in tight half-baths, and choose chamfered round knobs or radiused bar pulls with smooth end caps rather than exposed square rod overhangs.",
+        "Humidity and wet hands break down cheap lacquer faster in a bathroom than in a kitchen. Brushed 304 stainless steel, solid brass with a PVD (physical vapor deposition) finish, and thick electroplated zinc alloy shrug off daily steam and soap residue. Avoid raw unlacquered iron or thin clear-coated aluminum pulls near an undermount basin, as standing water around the top drawer edge strips clear coats within months."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should bathroom vanity drawers have one pull or two pulls?",
+      "answer": "Use one centered pull on vanity drawers up to 24\" wide, matching the 1/3 width rule (typically 3-3/4\" to 6-5/16\" center-to-center). Once a lower linen drawer reaches 27\" to 36\" wide, install either one long 8-13/16\" (224mm) to 10-1/16\" (256mm) pull or two matched 5-1/16\" (128mm) pulls centered on the left and right quarters so the drawer glides (especially side-mount slides with 1/2\" clearance or Blum TANDEM 563H/563F undermounts) do not rack."
+    },
+    {
+      "question": "Do knobs or pulls go on the false front under a bathroom sink?",
+      "answer": "If the false front is permanently screwed in place, many homeowners install a centered pull or leave it completely blank to preserve a clean apron line. If it is hinged as a tip-out tray, always mount a centered pull (or symmetrical pair of knobs on wide 30\"+ fronts) so you can open the spring-loaded scissor mechanism with one hand without twisting the tray."
+    },
+    {
+      "question": "How high should knobs sit on tall vanity linen towers?",
+      "answer": "On a tall 18\" to 24\" linen tower flanking a double vanity, mount upper door knobs 2-1/4\" to 2-1/2\" up from the bottom rail of the upper door—never at the top—so family members can reach them comfortably at chest height. Lower doors follow standard base-cabinet placement at 2-1/4\" to 2-1/2\" down from the top corner."
+    },
+    {
+      "question": "Can I mix knob finishes with my bathroom faucet finish?",
+      "answer": "Yes, provided the undertones match or intentionally contrast. Pairing matte black cabinet hardware with a brushed nickel or chrome faucet creates clean architectural contrast, whereas mixing champagne bronze pulls with warm unlacquered brass plumbing requires holding physical samples together under your vanity sconce lighting before drilling."
+    }
+  ],
+  "relatedSlugs": [
+    "best-champagne-bronze-hardware-sets",
+    "best-knurled-industrial-pulls-knobs",
+    "best-matte-black-hardware-multi-packs",
+    "unlacquered-vs-lacquered-pvd-brass"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 41,
+  "slug": "hardware-finish-dye-lot-consistency",
+  "type": "informational",
+  "cluster": "knobs-finishes-and-styles",
+  "title": "Why Finish Lots Vary (The +10% Spare Order Rule)",
+  "metaDescription": "Electroplated brass and champagne bronze shift slightly between factory batches. Learn how to inspect and order extras from one single lot.",
+  "primaryKeyword": "cabinet hardware finish lot mismatch",
+  "secondaryKeywords": [
+    "cabinet hardware finish lot mismatch",
+    "knobs finishes and styles guide",
+    "Amerock Stature Suite specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"cabinet hardware finish lot mismatch\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock Stature Suite"
+  ],
+  "specBadge": {
+    "holeCenter": "3-3/4\" (96mm) to 8-13/16\" (224mm) + 1-1/4\" Knobs",
+    "screwThread": "#8-32 UNC (1\" & 1-1/2\" machine screws)",
+    "material": "Electroplated Zinc Alloy",
+    "overlayOrLoad": "Order +10% spare per SKU batch",
+    "bestFit": "Multi-pack Kitchen & Bath Installs"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "8 min read",
+  "wordCount": 1553,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Cabinet hardware isn't dyed—batch shifts happen because electroplating bath chemistry, mechanical brushing wheel grit, and tinted clear-coat lacquer curing vary slightly between production runs. To prevent a cabinet hardware finish lot mismatch when adding a pantry or replacing a scratched handle later, follow the +10% spare order rule from one single order.",
+  "products": [
+    {
+      "name": "Amerock Stature 5-1/16 in. (128mm) Center-to-Center Pull — Golden Champagne",
+      "badge": "Suite Continuity Pick",
+      "bestFor": "Whole-kitchen pull runs requiring matched multi-size bars and knobs",
+      "centerToCenter": "5-1/16\" (128mm)",
+      "material": "Zinc Alloy Die-Cast",
+      "finish": "Golden Champagne (G10)",
+      "priceRange": "$7–$11",
+      "keySpecs": [
+        "128mm (5-1/16\") CC; available in 96mm, 160mm, 192mm, 224mm, and 305mm",
+        "Stepped rectangular post clears 1/2\" and 1-1/4\" overlay Shaker doors",
+        "Ships with #8-32 UNC 1\" truss-head screws"
+      ],
+      "pros": [
+        "Consistent tooling across six pull lengths plus matching T-knobs and square knobs",
+        "Clean brushed grain hides minor directional variation across drawer banks"
+      ],
+      "cons": [
+        "Tinted lacquer finish requires single-batch ordering for tight upper-door pairs"
+      ],
+      "analysis": "The Amerock Stature suite illustrates why batch planning matters on multi-size kitchen layouts. Because Stature spans everything from 3-3/4\" (96mm) vanity pulls up to 12\" (305mm) integrated refrigerator pulls and matching 1-1/4\" knobs, homeowners frequently order 128mm pulls from one Amazon vendor and pick up 224mm pot-drawer pulls weeks later from a secondary marketplace seller. Even under the exact same Golden Champagne (G10) code, a six-month gap between plating runs can shift the satin amber tone slightly warmer or cooler. Ordering your full Stature count plus 10% spares in one consolidated cart keeps factory lot codes aligned—and ensures you keep spare #8-32 tapped handles on hand if an appliance panel ever needs servicing.",
+      "queryUS": "Amerock Stature 128mm cabinet pull Golden Champagne",
+      "queryES": "Amerock Stature tirador cocina 128mm Golden Champagne"
+    },
+    {
+      "name": "Amerock Stature 1-1/4 in. (32mm) Cabinet Knob — Golden Champagne",
+      "badge": "Matched Suite Knob",
+      "bestFor": "Upper Shaker doors paired with base drawer pulls in one batch",
+      "centerToCenter": "Single Bore (3/16\" hole)",
+      "material": "Zinc Alloy Die-Cast",
+      "finish": "Golden Champagne (G10)",
+      "priceRange": "$5–$8",
+      "keySpecs": [
+        "1-1/4\" (32mm) stepped face width with 1-3/16\" projection",
+        "Anti-rotation squared base footprint resists spinning on 3/4\" stiles",
+        "Standard #8-32 UNC 1\" machine screw included"
+      ],
+      "pros": [
+        "Flat stepped geometry catches light similarly to Stature bar pulls",
+        "Easy to inspect and color-group before drilling single 3/16\" mounting holes"
+      ],
+      "cons": [
+        "Knobs and pulls are plated on separate racks, making pre-install sorting essential"
+      ],
+      "analysis": "Pairing Stature 1-1/4\" knobs on upper wall cabinets with 5-1/16\" or 7-9/16\" Stature pulls on lower drawers exposes a common hidden pitfall: different SKUs within the same suite are rarely plated in the exact same tank at the exact same hour. Because a square knob has smaller flat facets than a 7-9/16\" drawer bar, light reflects off it differently even when the lacquer formula is identical. Buying your Stature knobs together with your pulls—plus two or three extra knobs per room—lets you compare tones under your kitchen's actual 3000K lighting and ensure adjacent double-door knobs share identical sheen.",
+      "queryUS": "Amerock Stature 1-1/4 cabinet knob Golden Champagne",
+      "queryES": "Amerock Stature pomo mueble cocina 32mm Golden Champagne"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metallurgy-behind-lot-variation",
+      "heading": "What Actually Causes Hardware Finish Lot Variation",
+      "level": 2,
+      "paragraphs": [
+        "When homeowners notice two identically labeled brass or bronze pulls looking slightly off from one another, they often call it a \"dye lot\" issue—borrowing terminology from ceramic tile and fabric upholstery. In architectural hardware, no fabric dye is involved. Instead, batch shifts stem from three mechanical and chemical tolerances during finishing.",
+        "First, raw zinc die-cast pulls receive an electroplated copper strike followed by a nickel or brass bath; tiny shifts in rectifier amperage, bath temperature, and chemical replenishment alter the underlying metallic tone. Second, operators or automated stations brush the plated parts with abrasive nylon wheels—fresh 180-grit wheels carve deeper micro-grooves that scatter light softly, while worn wheels polish smoother and look brighter. Third, warm finishes like champagne bronze and antique brass rely on a tinted clear-coat lacquer or PVD vapor layer. Even a minor variance in oven cure temperature or pigment suspension shifts the final finish warm-yellow or muted-taupe."
+      ],
+      "callout": {
+        "label": "Multi-Size Tank Reality",
+        "text": "A 3-3/4\" (96mm) pull and an 8-13/16\" (224mm) pull from the same product line are manufactured on separate dates and plated on different rack fixtures. Always lay out all pull sizes together before drilling."
+      }
+    },
+    {
+      "id": "finish-risk-comparison-table",
+      "heading": "Which Cabinet Hardware Finishes Drift the Most Between Batches",
+      "level": 2,
+      "paragraphs": [
+        "Not every finish carries the same lot-mismatch risk. Electrophoretic black coatings rely on opaque carbon pigment and controlled matte gloss, whereas hand-relieved bronze and tinted gold lacquers leave far more room for batch drift. Use the risk matrix below to decide how aggressively to stock spares."
+      ],
+      "table": {
+        "headers": [
+          "Finish Category",
+          "Primary Coating Process",
+          "Batch Drift Risk",
+          "Recommended Spare Buffer"
+        ],
+        "rows": [
+          [
+            "Matte Black / Flat Black",
+            "Electro-coat (E-coat) or powder coat",
+            "Low (mostly minor sheen variance)",
+            "+5% to +10% (min. 2 pulls)"
+          ],
+          [
+            "Satin Nickel / Brushed Nickel",
+            "Electroplated nickel + clear coat",
+            "Low to Moderate",
+            "+10% (min. 2 pulls, 2 knobs)"
+          ],
+          [
+            "Champagne Bronze / Satin Brass",
+            "Electroplated + tinted lacquer or PVD",
+            "High (warm/cool undertone shift)",
+            "+10% to +15% from one single order"
+          ],
+          [
+            "Oil-Rubbed Bronze (ORB)",
+            "Oxidized copper/bronze + hand relief",
+            "Very High (varies within same box)",
+            "+15% and pre-sort adjacent pairs"
+          ],
+          [
+            "Unlacquered Raw Brass",
+            "Machined solid C36000 brass",
+            "Low initially (patinates naturally)",
+            "+10% (age spares or keep sealed)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "the-plus-ten-percent-spare-rule",
+      "heading": "The +10% Spare Order Rule and Exact Kitchen Math",
+      "level": 2,
+      "paragraphs": [
+        "Before submitting your hardware order, count every door, false drawer front, tilt-out tray, and deep drawer box, then add 10% rounded up—with a hard minimum of 2 extra pulls per center-to-center (CC) length and 3 extra knobs. On a typical 34-piece kitchen (20 knobs and 14 pulls split across 5-1/16\" / 128mm and 7-9/16\" / 192mm sizes), that adds only 2 knobs, 2 small pulls, and 2 large pulls to your initial invoice.",
+        "Why not just buy replacements later if a contractor drops a pull onto porcelain tile or you add a matching coffee bar next year? Two reasons: Amazon marketplace stock rotates through multiple regional fulfillment bins carrying different factory date stamps, and manufacturers periodically tweak lacquer suppliers every 12 to 24 months. Spending $35 upfront on matched spares guarantees you never have to choose between living with a mismatched handle or replacing all 34 pieces to restore uniformity."
+      ],
+      "bullets": [
+        "Verify date/lot stamps on polybags or inner cartons immediately upon delivery—if a 25-pack arrived mixed from two boxes, inspect every piece before opening all sleeves.",
+        "Label your spare box with exact SKU, finish code, center-to-center measurement in millimeters and inches (e.g., 128mm / 5-1/16\"), and screw thread (#8-32 UNC).",
+        "Store extra 1\" and 1-1/2\" #8-32 machine screws inside the same spare bag so future swaps don't stall waiting for hardware-aisle fasteners."
+      ]
+    },
+    {
+      "id": "pre-install-bench-sorting-protocol",
+      "heading": "How Finish Carpenters Bench-Sort Hardware Before Boring a Single Hole",
+      "level": 2,
+      "paragraphs": [
+        "Never pull handles straight out of individual cardboard sleeves as you move cabinet by cabinet with a jig. Unwrap your entire order onto a neutral white or light-gray folding table lit by the kitchen's installed 3000K–4000K lighting—or near a bright north-facing window—and group pulls by center-to-center length.",
+        "Inspect adjacent pairs first. On double upper Shaker doors, two knobs or pulls sit only 1-1/2\" to 3\" apart across a 1/8\" center reveal, making even a slight sheen or brushing-direction mismatch jump out immediately. Place your closest twin-matched pieces on eye-level upper doors, range-hood flanking cabinets, and island focal drawers. Route any marginal pieces—such as a pull brushed slightly brighter—to toe-kick drawers, trash pull-outs, or inside utility closets where they sit isolated from direct comparison."
+      ],
+      "callout": {
+        "label": "Screw & Bore Check Before Swapping",
+        "text": "If you ever return or replace a mismatched pull batch, confirm you didn't force metric M4 x 0.7mm screws into US #8-32 UNC threads or drill oversized holes. Standard #8-32 screws require a clean 3/16\" (4.8mm) bore—never enlarge holes past 7/32\" or the truss screw head loses grip on the back of a 3/4\" door."
+      }
+    },
+    {
+      "id": "mixing-cc-sizes-safely",
+      "heading": "Avoiding Future Retrofit Traps When Choosing Pull Sizes",
+      "level": 2,
+      "paragraphs": [
+        "Lot-matching headaches double if your original hardware uses non-standard center-to-center spacing that gets discontinued. Stick strictly to mainstream 32mm-system intervals—3-3/4\" (96mm), 5-1/16\" (128mm), 6-5/16\" (160mm), 7-9/16\" (192mm), and 8-13/16\" (224mm)—rather than odd 3-1/2\" or 4\" (101.6mm) legacy sizes. If a finish line is ever retired five years down the road and you outgrow your +10% spare stash, any major manufacturer's 128mm or 192mm pull drops right into your existing 3/16\" holes without wood filler, sanding, or cabinet-door touch-up paint."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why do two pulls from the same brand and finish code look slightly different?",
+      "answer": "Plating bath chemistry, mechanical brushing grit wear, and tinted clear-coat lacquer curing shift subtly from one factory production run to another. Finishes with warm amber or bronze undertones—such as champagne bronze, satin brass, and oil-rubbed bronze—exhibit more visible batch variation than solid matte black."
+    },
+    {
+      "question": "How many extra cabinet pulls and knobs should I order as spares?",
+      "answer": "Follow the +10% spare rule rounded up, with a minimum of 2 spare pulls for each center-to-center length and 3 spare knobs per kitchen. Ordering spares in your initial cart ensures they come from the same factory lot as your installed hardware."
+    },
+    {
+      "question": "Can I mix knobs and pulls from two different orders if the SKU matches?",
+      "answer": "It is risky with champagne bronze, satin brass, or antique finishes. Even matching SKUs can shift slightly across production quarters, and multi-pack orders fulfilled from different Amazon warehouses may carry different lot codes. Always inspect all pieces side-by-side under your room lighting before drilling."
+    },
+    {
+      "question": "What should I do if one or two pulls in a multi-pack have a noticeably different sheen?",
+      "answer": "Never discard or install an outlier piece at eye level on paired double doors. Use your +10% spare buffer to replace the outlier on visible upper cabinets or island drawers, or place the slightly darker/lighter piece on an isolated lower cabinet, pantry interior, or laundry utility drawer."
+    }
+  ],
+  "relatedSlugs": [
+    "best-champagne-bronze-hardware-sets",
+    "best-knurled-industrial-pulls-knobs",
+    "best-matte-black-hardware-multi-packs",
+    "best-solid-brass-mushroom-knobs"
+  ]
+}

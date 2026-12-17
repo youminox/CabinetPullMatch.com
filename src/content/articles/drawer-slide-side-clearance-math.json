@@ -1,0 +1,223 @@
+{
+  "id": 32,
+  "slug": "drawer-slide-side-clearance-math",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "Drawer Slide Side-Clearance Math (1/2\" vs 3/16\")",
+  "metaDescription": "Why side-mount ball-bearing slides need 1/2\" per side (1\" total) while Blum undermounts calculate from exact 5/8\" or 3/4\" side thickness.",
+  "primaryKeyword": "drawer slide side clearance chart",
+  "secondaryKeywords": [
+    "drawer slide side clearance chart",
+    "drawer slides and glides guide",
+    "Blum TANDEM 563H specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"drawer slide side clearance chart\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum TANDEM 563H",
+    "Blum TANDEM 563F"
+  ],
+  "specBadge": {
+    "holeCenter": "1/2\" Side-Mount vs. ~3/16\" Undermount (5/8\" Side)",
+    "screwThread": "#8 x 5/8\" Pan Head / #6 x 5/8\" System",
+    "material": "Cold-Rolled Zinc-Plated Steel",
+    "overlayOrLoad": "100-lb Dynamic & Static Load Classes",
+    "bestFit": "1/2\"–3/4\" Hardwood, Baltic Birch, or Plywood Boxes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "8 min read",
+  "wordCount": 1715,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Side-mount ball-bearing drawer slides require a fixed 1/2 inch (12.7mm) clearance per side, totaling 1 inch to 1-1/16 inches deducted from the cabinet opening width. Blum TANDEM undermount slides instead lock the inside drawer box width (Opening minus 42mm on 563H, or minus 49mm on 563F), leaving roughly 3/16 inch per side when built with 5/8-inch walls.",
+  "products": [
+    {
+      "name": "Blum TANDEM 563H5330B Plus Blumotion (21\" Undermount)",
+      "badge": "Standard 5/8\" Boxes",
+      "bestFor": "1/2\" to 5/8\" Baltic birch or solid wood drawer boxes in 24\" base cabinets",
+      "centerToCenter": "Inside Box = Opening - 42mm (1-21/32\")",
+      "material": "Zinc-Plated Steel",
+      "finish": "Zinc",
+      "priceRange": "$38–$48 per pair (with locking devices)",
+      "keySpecs": [
+        "Supports 1/2\" (13mm) to 5/8\" (16mm) max drawer side thickness",
+        "100-lb static load capacity / full extension",
+        "Requires 1/2\" (13mm) minimum bottom panel recess"
+      ],
+      "pros": [
+        "Maximizes usable drawer volume compared to 1\" side-mount loss",
+        "Integrated Blumotion fluid damper with tool-free height & tilt adjustment"
+      ],
+      "cons": [
+        "Cannot accept 3/4\" (19mm) drawer walls without binding locking clips"
+      ],
+      "analysis": "The Blum TANDEM 563H5330B is the benchmark undermount runner for US custom cabinetry built with 1/2-inch or 5/8-inch Baltic birch and solid maple drawer boxes. Rather than demanding a flat outside gap, the 563H indexes off your box's inside width (Opening minus 42mm, or 1-21/32 inches) so the concealed tracks clear the bottom recess cleanly. When paired with 5/8-inch (16mm) drawer sides, that math leaves 10mm total—about 3/16 inch per side—for crisp lateral reveal and smooth Blumotion self-closing action. You must pair the runners with T51.1901 locking devices and rear face-frame brackets (sold separately in many bulk kits) and bore two rear 6mm dowel holes plus a 9/16-inch by 1-3/8-inch rear notch.",
+      "queryUS": "Blum TANDEM 563H5330B 21 inch undermount drawer slide kit",
+      "queryES": "Blum TANDEM 563H5330B guia oculta cajon"
+    },
+    {
+      "name": "Blum TANDEM 563F5330B Plus Blumotion (21\" Thick-Side)",
+      "badge": "3/4\" Thick Boxes",
+      "bestFor": "Heavy 23/32\" or 3/4\" (19mm) solid-wood dovetail drawer boxes",
+      "centerToCenter": "Inside Box = Opening - 49mm (1-15/16\")",
+      "material": "Zinc-Plated Steel",
+      "finish": "Zinc",
+      "priceRange": "$42–$54 per pair",
+      "keySpecs": [
+        "Supports 5/8\" (16mm) to 3/4\" (19mm) drawer side thickness",
+        "100-lb static load rating / full extension",
+        "Requires 1/2\" bottom panel recess and rear hook notches"
+      ],
+      "pros": [
+        "Prevents flange interference on thick 3/4\" dovetail drawer boxes",
+        "Matches exact 21\" (533mm) length and hole pattern of the 563H"
+      ],
+      "cons": [
+        "Shrinks interior drawer width by an extra 7mm compared to 563H"
+      ],
+      "analysis": "If your shop mills 3/4-inch (19mm) hard maple dovetail boxes or you are retrofitting thick-walled furniture drawers, forcing a 563H runner onto the box will push the drawer sides tightly against the runner flanges and skew the locking devices. The Blum TANDEM 563F5330B shifts the concealed track 3.5mm farther inward per side, changing the inside box constant from Opening minus 42mm to Opening minus 49mm (1-15/16 inches). With 3/4-inch drawer sides, your total outside clearance lands at 11mm (7/16 inch total, or roughly 7/32 inch per side). Outside box dimensions remain tight and visually balanced inside face-frame openings, while maintaining full 100-lb static support.",
+      "queryUS": "Blum TANDEM 563F5330B 21 inch 3/4 drawer slide",
+      "queryES": "Blum TANDEM 563F5330B guia oculta 19mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "side-mount-vs-undermount-clearance-chart",
+      "heading": "Master Drawer Slide Side Clearance Chart (Imperial & Metric)",
+      "level": 2,
+      "paragraphs": [
+        "Every drawer box sizing mistake stems from confusing how side-mount and undermount hardware reference the cabinet opening. Side-mount ball-bearing slides sit in the visible gap between the cabinet wall and the outside face of the drawer box, so your box outside width is calculated directly by subtracting 1 inch to 1-1/16 inches from the opening width regardless of whether your box walls are 1/2 inch or 3/4 inch thick.",
+        "Concealed undermount systems like the Blum TANDEM series invert that geometry. Because the runner rides beneath a recessed drawer bottom and hooks into the inner edge of the drawer side, Blum locks the inside width of the drawer box to a fixed constant. As a result, thicker drawer walls eat up the exterior gap, shrinking side clearance down to roughly 3/16 inch per side on 5/8-inch stock."
+      ],
+      "table": {
+        "headers": [
+          "Slide Architecture",
+          "Drawer Side Thickness",
+          "Required Gap Per Side",
+          "Total Deduction From Opening",
+          "Box Width Formula"
+        ],
+        "rows": [
+          [
+            "Side-Mount Ball-Bearing (Accuride 3832EC / KV 8450FM)",
+            "Any (1/2\" to 3/4\")",
+            "1/2\" (+1/32\" / -0\") [12.7mm]",
+            "1-1/16\" (27mm) recommended",
+            "Outside Width = Opening - 1-1/16\""
+          ],
+          [
+            "Side-Mount Epoxy Euro Roller",
+            "Any (1/2\" to 3/4\")",
+            "1/2\" (12.7mm)",
+            "1\" (25.4mm)",
+            "Outside Width = Opening - 1\""
+          ],
+          [
+            "Blum TANDEM 563H Undermount",
+            "1/2\" (13mm)",
+            "5/16\" (8mm)",
+            "5/8\" (16mm)",
+            "Outside Width = Opening - 5/8\""
+          ],
+          [
+            "Blum TANDEM 563H Undermount",
+            "5/8\" (16mm max)",
+            "~3/16\" (5mm)",
+            "13/32\" (10mm)",
+            "Outside Width = Opening - 13/32\""
+          ],
+          [
+            "Blum TANDEM 563F Undermount",
+            "5/8\" (16mm)",
+            "~11/32\" (8.5mm)",
+            "21/32\" (17mm)",
+            "Outside Width = Opening - 21/32\""
+          ],
+          [
+            "Blum TANDEM 563F Undermount",
+            "3/4\" (19mm max)",
+            "~7/32\" (5.5mm)",
+            "7/16\" (11mm)",
+            "Outside Width = Opening - 7/16\""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-side-mount-slides-fail-under-half-inch",
+      "heading": "Why Side-Mount Ball-Bearing Slides Bind Under 1/2 Inch",
+      "level": 2,
+      "paragraphs": [
+        "Steel ball-bearing slides look forgiving until the first time you compress a pair into a 15/32-inch gap. Each Accuride 3832EC or Knape & Vogt 8450FM slide assembly measures 12.7mm (0.500 inches) across its nested inner, intermediate, and outer C-channels. Manufacturers spec side space at 1/2 inch +1/32 inch / -0.000 inches because steel ball retainers have zero lateral give.",
+        "If an out-of-square face frame pinches the total clearance down to 31/32 inch or 15/16 inch, the outer cabinet member bows inward around its mounting screws. That bow crushes the bearing races, forces high drag during opening, and prevents the rear soft-close damper piston from latching reliably. Conversely, leaving 1/16 inch of extra breathing room across the full box—sizing your outside drawer width to Opening minus 1-1/16 inches (27mm)—lets the steel ball cage float without binding."
+      ],
+      "callout": {
+        "label": "Shop Tolerance Tip",
+        "text": "If a retrofitted drawer box ends up more than 1/16 inch narrower than Opening minus 1-1/16 inches (leaving over 9/16 inch per side), never bend the slide brackets inward. Drop thin 1/32-inch or 1/16-inch plastic spacer shims behind the cabinet-side rail until the slide tracks sit dead parallel."
+      }
+    },
+    {
+      "id": "blum-tandem-inside-width-formula",
+      "heading": "How Blum TANDEM Calculates Clearance from Inside Width",
+      "level": 2,
+      "paragraphs": [
+        "Cabinetmakers often cite 3/16 inch per side (or 3/8 inch total) as the universal Blum undermount rule, which is slightly rounded shop shorthand for 5/8-inch drawer sides on a 563H runner. In metric engineering, the 563H demands an exact inside drawer box width equal to the cabinet opening minus 42mm (1-21/32 inches). Because the runner rails ride inside that 42mm zone, changing your drawer side thickness alters your outside box width without changing the inside width.",
+        "Subtracting two 16mm (5/8-inch) walls from the 42mm constant leaves 10mm of exterior air space—5mm (roughly 3/16 inch, technically 13/64 inch) per side, or 13/32 inch total. Build the exact same drawer out of 1/2-inch (13mm) plywood on the 563H, and your outside deduction grows to 16mm (5/8 inch total, or 5/16 inch per side) so the inside box width stays locked at Opening minus 42mm. If you step up to 3/4-inch (19mm) solid-wood sides, you must switch to the 563F series, whose 49mm (1-15/16-inch) inside constant gives 11mm (7/16 inch) total outside deduction."
+      ],
+      "bullets": [
+        "Blum 563H Inside Drawer Width = Cabinet Opening Width - 42mm (1-21/32\")",
+        "Blum 563F Inside Drawer Width = Cabinet Opening Width - 49mm (1-15/16\")",
+        "Never install 3/4\" (19mm) drawer sides on a 563H; the runner lip hits the box bottom corners",
+        "Always measure narrowest width at front face frame, mid-cabinet, and rear wall before ripping stretchers"
+      ]
+    },
+    {
+      "id": "worked-math-21-inch-cabinet-opening",
+      "heading": "Worked Shop Example: Sizing a Box for a 21-Inch Opening",
+      "level": 3,
+      "paragraphs": [
+        "Suppose you are building a drawer for a standard 24-inch base cabinet whose face-frame or frameless opening measures exactly 21.000 inches (533.4mm) wide. Using side-mount 100-lb slides like the Accuride 3832EC, your outside drawer width should be 21\" minus 1-1/16\", or 19-15/16 inches. If you build that box from 1/2-inch Baltic birch, the front and back drawer stretchers (assuming rabbeted or butt joints) cut to 18-15/16 inches, giving 18-15/16 inches of usable interior storage width.",
+        "Build that same 21-inch opening for a Blum TANDEM 563H with 5/8-inch (16mm) maple sides, and your outside width jumps to 20-19/32 inches (21\" minus 13/32\"), leaving an interior width of 19-11/32 inches (21\" minus 1-21/32\"). Even with slightly thicker walls, the undermount box recovers nearly 1/2 inch of interior width while keeping the exterior side gaps hidden beneath the drawer body. On a Blum 563F with 3/4-inch (19mm) sides, outside width lands at 20-9/16 inches and interior width settles at 19-1/16 inches."
+      ]
+    },
+    {
+      "id": "bottom-panel-recess-and-face-frame-obstructions",
+      "heading": "Bottom Recess, Hinge Cups, and Side-Space Traps",
+      "level": 2,
+      "paragraphs": [
+        "Side-to-side math only works when vertical and door-hardware clearances agree. Blum TANDEM slides require a 1/2-inch (13mm) minimum recess from the bottom edge of the drawer sides up to the underside of the 1/4-inch or 1/2-inch drawer bottom. Make that dado 9/16 inch or 5/8 inch deep and the runner engages cleanly; leave only 3/8 inch of recess and the drawer box rides 1/8 inch too low, scraping the cabinet bottom rail.",
+        "Roll-out trays tucked behind inset or overlay cabinet doors introduce a second lateral trap. Even a 110-degree concealed 35mm Euro hinge cup and arm project 3/4 inch to 1 inch inside the cabinet opening when the door is open 90 degrees. Never calculate roll-out tray width from the raw cabinet opening on the hinge side: mount a 1-inch or 1-1/2-inch solid spacer block onto the hinge-side gable first, then measure your net opening between the spacer face and the opposite wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use 3/4-inch drawer sides on Blum TANDEM 563H slides?",
+      "answer": "No. Blum TANDEM 563H runners max out at 5/8-inch (16mm) drawer side thickness. Attempting to fit 3/4-inch (19mm) walls onto a 563H forces the drawer sides past the vertical runner flange, causing the front locking devices to misalign and the drawer to bind. Use the Blum TANDEM 563F series for 3/4-inch stock."
+    },
+    {
+      "question": "Why do people say Blum TANDEM uses 3/16-inch clearance per side?",
+      "answer": "That figure comes from building boxes with 5/8-inch (16mm) sides on the 563H series. Subtracting two 16mm walls from Blum's 42mm inside constant leaves 10mm total exterior gap (13/32 inch total, or 5mm per side), which US cabinetmakers commonly round to 3/16 inch per side or 3/8 inch total."
+    },
+    {
+      "question": "What happens if my side-mount cabinet gap is 9/16 inch per side instead of 1/2 inch?",
+      "answer": "A 9/16-inch gap per side exceeds the +1/32-inch tolerance on standard ball-bearing slides, which causes the inner rail to over-extend laterally, pull off the ball bearings, or rattle when closed. Install 1/16-inch plastic slide spacers behind each cabinet rail to bring the mounting spacing back to 1/2 inch per side."
+    },
+    {
+      "question": "How do I measure opening width on an out-of-square face frame?",
+      "answer": "Measure the face-frame opening across the top, middle, and bottom—and check the interior cabinet width behind the stiles if using side-mount blocking. Always build your drawer box based on the narrowest measurement so the slides do not pinch at the tightest point."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "notch-drawer-box-for-blum-tandem"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": 104,
+  "slug": "hardware-budget-diy-vs-handyman-cost",
+  "type": "informational",
+  "cluster": "measurement-placement-and-budget",
+  "title": "DIY vs Pro Handyman Cost to Install Hardware",
+  "metaDescription": "Compare typical US per-piece installation fees ($5–$12/pull) against buying a $44 Kreg KHI-PULL-PRO jig and finishing in one Saturday.",
+  "primaryKeyword": "cost to hire someone install pulls",
+  "secondaryKeywords": [
+    "cost to hire someone install pulls",
+    "measurement placement and budget guide",
+    "Kreg KHI-PULL-PRO specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"cost to hire someone install pulls\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-PULL-PRO"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2 mm) to 12\" (305 mm) CC",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "Hardened Steel Guides / Aluminum",
+    "overlayOrLoad": "1/2\" to 1-1/4\" Overlay; 3/4\" Doors",
+    "bestFit": "20–45 Piece Kitchen Refreshes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "9 min read",
+  "wordCount": 1775,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hiring a US handyman to install cabinet pulls typically costs $5 to $12 per piece, plus a $100 to $150 trip minimum—putting a 30-piece kitchen between $220 and $390 for labor alone. Buying a $44 Kreg KHI-PULL-PRO jig and a $6 brad-point 3/16-inch bit lets most homeowners finish accurately in one Saturday afternoon.",
+  "products": [
+    {
+      "name": "Kreg KHI-PULL-PRO Cabinet Hardware Jig Pro",
+      "badge": "Best DIY Value",
+      "bestFor": "Homeowners tackling a 20–45 piece kitchen or bath hardware install on a single weekend budget",
+      "centerToCenter": "Single knob up to 12\" (305 mm) CC",
+      "material": "Anodized aluminum rail with hardened steel drill guides",
+      "finish": "Kreg Blue / Satin Aluminum",
+      "priceRange": "$44–$50",
+      "keySpecs": [
+        "Hardened steel 3/16\" (5 mm) drill bushings prevent bit wander",
+        "Reversible edge guide mirrors left- and right-swing doors without re-measuring",
+        "Laser-etched imperial and metric scales up to 12\" (305 mm) center-to-center",
+        "GripMaxx anti-slip pads clamp cleanly without marring lacquered cabinet finishes"
+      ],
+      "pros": [
+        "Costs less than hiring a handyman for six pulls",
+        "Covers 3\" (76.2 mm), 3-3/4\" (96 mm), 5-1/16\" (128 mm), and 8-13/16\" (224 mm) pulls in one tool"
+      ],
+      "cons": [
+        "3/16\" brad-point drill bit is sold separately",
+        "Pulls wider than 12\" CC require stepping up to an XL extension bar"
+      ],
+      "analysis": "For a single-kitchen homeowner, the Kreg KHI-PULL-PRO hits the sweet spot between flimsy $10 plastic templates and $160 contractor rigs. Its extruded aluminum spine stays rigid when you clamp or hold it against a 3/4-inch maple shaker stile, eliminating the flex that causes slanted holes on cheaper polymer templates. Two movable hardened steel drill guides lock onto laser-etched imperial and metric markings, letting you switch cleanly between 3-3/4-inch (96 mm) and 5-1/16-inch (128 mm) pulls without fighting a tape measure. The reversible depth stop is the real time-saver: once you dial in your stile offset on a left-swing upper door, flipping the jig over automatically mirrors the exact offset onto the matching right-swing door. Keep in mind that Kreg does not pack a 3/16-inch bit inside the box, and any oversize 15-inch or 18-inch pantry pull exceeds the 12-inch (305 mm) span.",
+      "queryUS": "Kreg KHI-PULL-PRO Cabinet Hardware Jig Pro",
+      "queryES": "Kreg plantilla herrajes muebles cocina"
+    },
+    {
+      "name": "True Position Tools TP-1934 Cabinet Hardware Jig",
+      "badge": "Contractor Upgrade",
+      "bestFor": "Multi-property remodelers, cabinet installers, and flippers drilling 100+ doors and drawers",
+      "centerToCenter": "Up to 10-3/8\" (264 mm) standard; extendable",
+      "material": "CNC-machined aircraft aluminum with case-hardened steel bushings",
+      "finish": "Clear Anodized Aluminum",
+      "priceRange": "$150–$170",
+      "keySpecs": [
+        "5 mm (3/16\") replaceable hardened steel drill bushings rated for thousands of bores",
+        "Slide-stop T-bar registers directly off door tops, bottoms, and drawer side edges",
+        "Includes protective canvas carry case and quick-set thumb screws"
+      ],
+      "pros": [
+        "Zero flex under heavy drill pressure on dense white oak or hickory",
+        "Fast repeatable indexing across inset and full-overlay drawer banks"
+      ],
+      "cons": [
+        "Costs three times as much as the Kreg KHI-PULL-PRO",
+        "Overkill for a one-time 25-piece kitchen refresh"
+      ],
+      "analysis": "If you are outfitting an entire house—kitchen, three baths, mudroom lockers, and butler's pantry—or flipping multiple rental units, the True Position Tools TP-1934 earns its $160 price tag in speed and rigidity. Machined from solid billet aluminum with thick thumb-wheel locks, it resists creeping even when you lean into a 1-1/2-inch double-thick drawer front. Its reversible stop block snaps firmly over 3/4-inch full-overlay and 1/2-inch overlay edges, keeping every vertical pull aligned to the millimeter. That said, for one standard 30-piece kitchen, paying $160 puts your tool cost near half of a pro's labor quote, making the $44 Kreg KHI-PULL-PRO a smarter net savings.",
+      "queryUS": "True Position Tools TP-1934 Cabinet Hardware Jig",
+      "queryES": "True Position Tools plantilla tiradores armario"
+    }
+  ],
+  "sections": [
+    {
+      "id": "us-handyman-pricing-breakdown",
+      "heading": "What US Handymen Charge Per Pull, Per Hour, and Per Trip",
+      "level": 2,
+      "paragraphs": [
+        "Most US handymen and finish carpenters price cabinet hardware installation in one of three ways: per-piece flat fees, hourly labor, or a minimum service call. Across mid-sized and metro markets, per-piece rates average $5 to $8 for direct replacements that reuse existing holes, and $8 to $12 per pull for virgin drilling on new doors and drawers.",
+        "If an installer bills hourly instead of per piece, expect $65 to $110 per hour depending on regional labor rates. Because an experienced carpenter averages 10 to 14 holes-and-fastenings per hour—including layout checks, clamping a backer block, and adjusting drawer stops—a 32-piece kitchen lands right around three hours, or $240 to $330 in labor.",
+        "The hidden budget killer on small projects is the trip charge. Nearly every licensed handyman enforces a $100 to $150 service minimum. Hiring someone just to mount eight vanity knobs still costs $125+, pushing your effective rate past $15 per knob."
+      ],
+      "table": {
+        "headers": [
+          "Project Scope",
+          "Handyman Labor ($8–$12/pc)",
+          "DIY Cost (Kreg Jig + Bit)",
+          "Estimated Net Savings",
+          "DIY Time"
+        ],
+        "rows": [
+          [
+            "Bath Vanity Only (6–8 pcs)",
+            "$100–$150 (trip min.)",
+            "$50–$56",
+            "$50–$94",
+            "35–45 mins"
+          ],
+          [
+            "Galley Kitchen (18–22 pcs)",
+            "$165–$260",
+            "$50–$56",
+            "$115–$204",
+            "1.5–2 hrs"
+          ],
+          [
+            "Standard L-Shape Kitchen (30–35 pcs)",
+            "$250–$400",
+            "$55–$62 (incl. extra screws)",
+            "$195–$338",
+            "2.5–3.5 hrs"
+          ],
+          [
+            "Large Island Kitchen (45–55 pcs)",
+            "$380–$620",
+            "$58–$65",
+            "$322–$555",
+            "4–5 hrs"
+          ],
+          [
+            "Custom Inset + Appliance Pulls (40 pcs)",
+            "$450–$700+",
+            "$65–$90 (extra bits)",
+            "Hire Pro Recommended",
+            "5–7 hrs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diy-saturday-tool-kit",
+      "heading": "Building a $55 Saturday Installation Kit That Prevents Door Tear-Out",
+      "level": 2,
+      "paragraphs": [
+        "Beyond the $44 Kreg KHI-PULL-PRO jig, you only need three low-cost items to match a cabinet shop finish: a sharp 3/16-inch brad-point drill bit ($6), a roll of 1-1/2-inch painter's tape ($5), and a small scrap block of pine or MDF for clamping behind the exit face. A 3/16-inch (4.76 mm) bit creates the ideal clearance hole for both #8-32 UNC US machine screws and metric M4 x 0.7 fasteners without letting the pull rock sideways.",
+        "Avoid standard twist bits on painted MDF or stained maple doors. A twist bit skates across glossy conversion varnish and blows out splinters on the back face of the stile as it exits. Pressing a scrap wood block tightly behind the drill mark with a spring clamp supports the wood fibers so the brad-point cutter shears cleanly.",
+        "Check your drawer box construction before Saturday morning. Standard 3/4-inch cabinet doors take 1-inch #8-32 screws, but modern dovetail drawers with a 3/4-inch false front mounted onto a 5/8-inch or 3/4-inch drawer box require 1-1/2-inch to 1-3/4-inch #8-32 truss-head machine screws. Picking up a 25-pack of 1-3/4-inch breakaway screws for $8 prevents a mid-project hardware store run."
+      ],
+      "callout": {
+        "label": "Finish Carpenter Rule",
+        "text": "Never tighten #8-32 or M4 pull screws with an 18V impact driver. Most zinc and solid-brass pulls have relatively soft female threads; impact hammering snaps screw heads flush inside the pull post. Drive them 90% in on drill clutch setting 4, then snug the final turn with a #2 Phillips hand screwdriver."
+      }
+    },
+    {
+      "id": "cabinet-geometry-traps-hire-pro",
+      "heading": "Four Cabinet Geometry Traps Where Hiring a Pro Pays Off",
+      "level": 2,
+      "paragraphs": [
+        "DIY installation works brilliantly on standard 1/2-inch or 1-1/4-inch overlay shaker and slab cabinets, yet certain cabinet builds punish even careful first-timers. On high-end painted inset cabinetry—where doors sit flush inside the face frame with a strict 3/32-inch reveal—a 1/16-inch drift in handle height jumps out immediately across adjacent doors.",
+        "Five-piece drawer fronts and oversize appliance pulls also justify paying a carpenter's $10 to $15 per-piece rate. When a drawer uses a recessed center panel framed by 2-1/4-inch rails, drilling through the thin 1/4-inch center panel can bow or crack the veneer unless you add custom thickness shims or bridge the stiles with wider pulls."
+      ],
+      "bullets": [
+        "Metric vs. imperial swap mistakes: Confusing 3-3/4\" (96 mm) existing holes with 4\" (101.6 mm) pulls leaves a 5.6 mm gap that requires epoxy wood filler, sanding, and color-matched touch-up paint.",
+        "Heavy integrated appliance pulls: 12\" (305 mm) to 18\" (457 mm) Sub-Zero or Thermador panel pulls often use thicker 1/4\"-20 or M6 through-bolts that require countersinking into appliance mounting brackets.",
+        "35 mm hinge cup interference: Horizontal pulls placed too low on narrow upper doors can collide with the 12–13 mm deep concealed hinge cup or its 3–6 mm K-tab setback.",
+        "Strict 1/3 proportion layouts on slab drawers: Without a calibrated story pole, matching 5-1/16\" (128 mm) vs. 6-5/16\" (160 mm) pulls across staggered 15\", 24\", and 36\" drawer banks takes extra layout math."
+      ]
+    },
+    {
+      "id": "realistic-saturday-workflow",
+      "heading": "Step-by-Step Timing for a 30-Piece Kitchen",
+      "level": 3,
+      "paragraphs": [
+        "To finish 30 doors and drawers in under three hours, batch identical operations rather than installing one handle at a time. Spend the first 20 minutes testing your jig settings on a scrap board or inside a hidden sink-base rail, confirming the #8-32 screw head sits flush and the 3/16-inch hole clears the pull boss cleanly.",
+        "Drill all base cabinet doors first (keeping the jig locked for left-swing, then flipping the reversible guide for right-swing), move to upper doors, and save drawer fronts for last. Drawer fronts take the most attention because you must find the exact horizontal centerline and align to the 1/3 drawer width rule—typically 5-1/16-inch (128 mm) pulls on 15-inch to 21-inch drawers, stepping up to 6-5/16-inch (160 mm) or 7-9/16-inch (192 mm) on 24-inch to 36-inch pot drawers."
+      ]
+    },
+    {
+      "id": "lifetime-cost-per-hole-math",
+      "heading": "Amortized Tool Math: Why the Jig Pays Back Twice",
+      "level": 2,
+      "paragraphs": [
+        "Spread across a 32-piece kitchen, a $44 Kreg KHI-PULL-PRO adds just $1.38 per piece to your project—roughly one-sixth of a typical handyman's $8 to $10 per-pull fee. Even if you discard the $6 brad-point bit afterward, your total Saturday outlay stays under $55 versus $280+ for hired labor.",
+        "Better yet, a metal-and-steel jig holds strong resale value. Homeowners routinely sell lightly used Kreg Pro jigs on local marketplaces for $25 to $30 the following week, dropping your true net tooling cost for the entire kitchen under $25—or keep it in your toolbox for future bathroom vanities, laundry cabinets, and garage storage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a handyman charge to install 30 cabinet pulls?",
+      "answer": "For 30 new cabinet pulls or knobs requiring fresh drilling, most US handymen charge $8 to $12 per piece, totaling $240 to $360 in labor. If you live in a high-cost metro area or have custom inset doors, quotes can reach $400 to $450. Direct swaps into existing matching holes run closer to $5 to $7 per piece."
+    },
+    {
+      "question": "Is a 3/16-inch drill bit the right size for #8-32 and M4 cabinet screws?",
+      "answer": "Yes. A 3/16-inch (4.76 mm) brad-point bit gives standard #8-32 UNC (4.16 mm major diameter) and metric M4 x 0.7 (4.0 mm) machine screws just enough wiggle room to align two-hole pulls without letting the hardware shift loose. Never jump up to a 1/4-inch bit unless installing heavy appliance pulls with M6 or 1/4\"-20 bolts."
+    },
+    {
+      "question": "Why do handymen charge more for virgin doors than replacing old pulls?",
+      "answer": "Replacing existing pulls with identical center-to-center spacing (such as swapping old 3\" = 76.2 mm or 3-3/4\" = 96 mm handles) only requires backing out screws and threading new ones. Drilling virgin doors requires setting up a jig, checking stile margins, clamping backer boards to prevent veneer tear-out, and taking liability for any crooked hole."
+    },
+    {
+      "question": "Can one Kreg KHI-PULL-PRO jig handle both knobs and 12-inch drawer pulls?",
+      "answer": "Yes. By sliding one drill guide out or centering a single guide on the scale, you can drill single-screw knobs as well as two-hole pulls from 2-1/2\" (64 mm) up to 12\" (305 mm) center-to-center. Only extra-long pantry or integrated appliance handles above 12\" CC require a wider XL jig or story pole."
+    }
+  ],
+  "relatedSlugs": [
+    "best-kitchen-hardware-kits-under-100",
+    "best-mixed-knob-and-pull-bundles",
+    "best-rental-flipper-bulk-hardware",
+    "count-kitchen-hardware-before-ordering"
+  ]
+}

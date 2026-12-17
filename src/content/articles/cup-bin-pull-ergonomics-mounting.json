@@ -1,0 +1,192 @@
+{
+  "id": 224,
+  "slug": "cup-bin-pull-ergonomics-mounting",
+  "type": "informational",
+  "cluster": "pulls-and-hole-centers",
+  "title": "Cup Pull Orientation, Grip & Rear-Post Mounting",
+  "metaDescription": "Learn why recessed-screw cup pulls differ from front-screw bin pulls, ideal lip depth, and how to stop wet hands from catching drawer faces.",
+  "primaryKeyword": "cup pull installation guide",
+  "secondaryKeywords": [
+    "cup pull installation guide",
+    "pulls and hole centers guide",
+    "Amerock Highland Ridge Cup Pull specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"cup pull installation guide\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Amerock Highland Ridge Cup Pull"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2mm), 3-1/2\" (89mm), or 3-3/4\" (96mm)",
+    "screwThread": "#8-32 UNC Rear-Post / #6 Face Wood Screw",
+    "material": "Die-Cast Zinc Alloy or Stamped Brass",
+    "overlayOrLoad": "5/8\"–3/4\" Undermount & 1/2\" Side-Mount Slides",
+    "bestFit": "Horizontal Kitchen & Pantry Drawers"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "5 min read",
+  "wordCount": 1024,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Rear-post cup pulls bolt from behind the drawer front using #8-32 machine screws for a smooth outer shell, whereas face-mounted bin pulls use exposed front wood screws that risk splitting narrow Shaker rails. Choose at least 3/4\" to 1\" of projection with a rounded bottom lip so damp knuckles clear painted drawer faces cleanly.",
+  "products": [
+    {
+      "name": "Amerock Highland Ridge Cup Pull (3-1/2\" CC)",
+      "badge": "Best Classic Cup Pull",
+      "bestFor": "Shaker kitchen drawers needing a clean rear-post apothecary profile",
+      "centerToCenter": "3-1/2\" (89mm)",
+      "material": "Die-Cast Zinc Alloy",
+      "finish": "Satin Nickel / Polished Nickel / Oil-Rubbed Bronze",
+      "priceRange": "$8–$13 per pull",
+      "keySpecs": [
+        "3-1/2\" (89mm) CC; 4\" (102mm) overall length",
+        "3/4\" (19mm) projection and 1-1/8\" (29mm) height",
+        "Rear-post #8-32 UNC blind bosses"
+      ],
+      "pros": [
+        "Smooth outer shell prevents catching aprons or dish towels",
+        "3/4\" projection delivers solid finger-cup clearance"
+      ],
+      "cons": [
+        "Oddball 3-1/2\" (89mm) CC won't match 76.2mm or 96mm holes"
+      ],
+      "analysis": "The Amerock Highland Ridge Cup Pull proves why carpenters verify spec sheets before setting a drilling jig. While most kitchen pulls follow 3\" (76.2mm) or 3-3/4\" (96mm) spacing, this Highland Ridge model drills on 3-1/2\" (89mm) centers. Its 4\" overall length and 1-1/8\" height sit proportionally on 15\" to 24\" bank drawers without crowding narrow upper rails, and the 3/4\" (19mm) projection offers dependable everyday grip.",
+      "queryUS": "Amerock Highland Ridge 3-1/2 cup pull",
+      "queryES": "Amerock Highland Ridge tirador concha 89mm"
+    },
+    {
+      "name": "Hickory Hardware Bridges Cup Pull (Dual 3\" & 3-3/4\" CC)",
+      "badge": "Best Retrofit Cup Pull",
+      "bestFor": "Refacing projects replacing 3\" or 96mm pulls without patching holes",
+      "centerToCenter": "Dual 3\" (76.2mm) & 3-3/4\" (96mm)",
+      "material": "Die-Cast Zinc Alloy",
+      "finish": "Bright Chrome / Satin Nickel / Black Iron",
+      "priceRange": "$7–$11 per pull",
+      "keySpecs": [
+        "Dual-tapped rear bosses fit 3\" (76.2mm) and 3-3/4\" (96mm)",
+        "11/16\" (17.5mm) slim projection",
+        "Stepped flange hides old lacquer rings"
+      ],
+      "pros": [
+        "Fits both 76.2mm and 96mm drill patterns",
+        "Rear #8-32 bolts clamp stronger than wood screws"
+      ],
+      "cons": [
+        "11/16\" shallow scoop feels snug for large hands"
+      ],
+      "analysis": "Hickory Hardware's Bridges Cup Pull eliminates guesswork on cabinet retrofits spanning legacy 3\" (76.2mm) and 3-3/4\" (96mm) screw patterns—just remember never to confuse 3-3/4\" (96mm) with 4\" (101.6mm) spacing. Dual rear bosses accept standard #8-32 machine screws, clamping firmly without wood-screw tear-out, while its slim 11/16\" projection clears tight galley walkways cleanly.",
+      "queryUS": "Hickory Hardware Bridges cup pull dual 3 3-3/4",
+      "queryES": "Hickory Hardware Bridges tirador concha 96mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rear-post-cup-vs-front-screw-bin",
+      "heading": "Rear-Post Cup Pulls vs. Face-Mounted Bin Pulls",
+      "level": 2,
+      "paragraphs": [
+        "Though often grouped together, rear-post cup pulls and face-mounted bin pulls handle load differently. Rear-post cup pulls feature two blind-tapped bosses cast behind the shell, secured from inside the drawer box with #8-32 UNC (or M4 x 0.7) machine screws. Because the bolt head pulls against the inner box wall, the outer dome stays smooth and withstands heavy cookware loads.",
+        "Traditional bin pulls mount from the front using short #6 wood screws. On 1/4\" recessed Shaker center panels, wood screws strip quickly, while driving them into a 3/4\" top rail can split narrow stiles. Save front-screw bin pulls for solid 3/4\" slab fronts."
+      ],
+      "callout": {
+        "label": "Shop Rule",
+        "text": "On 5-piece Shaker drawers, check whether both rear-post screws land inside the 1/4\" recessed center panel or on the 3/4\" frame rail—never straddle mismatched wood thicknesses under one cup."
+      }
+    },
+    {
+      "id": "lip-depth-ergonomics-wet-hands",
+      "heading": "Lip Projection and Stopping Wet-Hand Knuckle Pinch",
+      "level": 2,
+      "paragraphs": [
+        "Cup pull comfort hinges on pocket projection and bottom-lip radius. Any cup projecting under 3/4\" (19mm) forces fingertips to curl tightly inside a narrow pocket. When hands are wet, damp skin drags against painted drawer faces, scraping fingernails and pinching knuckles against the cup edge.",
+        "For deep drawers on Blum TANDEM 563H (5/8\" max side) or 563F (3/4\" max side) undermount runners—or 1/2\" side-mount slides—spec 7/8\" to 1\" of projection with a rolled bottom lip. Heavy soft-close detents take 10–15 lbs of breakout force, and a rounded lip distributes that tug across three fingertips comfortably."
+      ]
+    },
+    {
+      "id": "drilling-math-and-screw-lengths",
+      "heading": "Hole-Center Math and Double-Front Screw Sizing",
+      "level": 2,
+      "paragraphs": [
+        "Cup pulls depart from standard 32mm bar-pull increments (5-1/16\" = 128mm, 6-5/16\" = 160mm, 7-9/16\" = 192mm) and regularly use fractional centers like 2-1/2\" (64mm), 3\" (76.2mm), 3-1/2\" (88.9mm), and 3-3/4\" (96mm). Never confuse 3-3/4\" (96mm) with 4\" (101.6mm) during replacements.",
+        "Double-front drawer boxes—a 5/8\" or 3/4\" box plus a 3/4\" applied front—measure 1-3/8\" to 1-1/2\" thick. Swap standard 1\" screws for 1-1/2\" to 1-3/4\" #8-32 bolts, checking blind-boss thread depth first so tips never bottom out."
+      ],
+      "table": {
+        "headers": [
+          "Cup Pull Style",
+          "Common CC Spacing",
+          "Ideal Projection",
+          "Double-Front Fastener"
+        ],
+        "rows": [
+          [
+            "Rear-Post Cast Cup",
+            "3\" (76.2mm) or 3-1/2\" (89mm)",
+            "3/4\" to 1\" (19–25mm)",
+            "1-1/2\" to 1-3/4\" #8-32 UNC"
+          ],
+          [
+            "Dual-Boss Retrofit Cup",
+            "Dual 3\" (76.2mm) & 3-3/4\" (96mm)",
+            "11/16\" to 7/8\" (17.5–22mm)",
+            "1-1/2\" #8-32 UNC (+ washer)"
+          ],
+          [
+            "Wide Heavy-Drawer Cup",
+            "5-1/16\" (128mm) or 6-5/16\" (160mm)",
+            "1\" to 1-1/8\" (25–29mm)",
+            "1-3/4\" #8-32 UNC (twin >30\")"
+          ],
+          [
+            "Face-Screw Bin Pull",
+            "3\" to 3-1/2\" flange pattern",
+            "3/4\" to 15/16\" (19–24mm)",
+            "#6 x 5/8\" Oval Wood Screws"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cup-pull-orientation-and-door-warnings",
+      "heading": "Correct Cup Orientation and Door Mounting Warnings",
+      "level": 2,
+      "paragraphs": [
+        "Always mount horizontal cup pulls with the mouth facing straight down so crumbs, grease, and drips cannot collect inside. Center cups on narrow slab drawers; on tall 5-piece drawers, mount on the top rail or upper third of the center panel, using twin cups on drawers over 30\" wide under the one-third proportion rule.",
+        "Avoid mounting cup pulls vertically on hinged doors, where rotated pockets catch water and strain wrists. Pair drawer cups with matching 1-1/4\" door knobs positioned clear of 35mm hinge cups (bored 12–13mm deep at 3–6mm K-tab) on both 1/2\" and 1-1/4\" overlay cabinets."
+      ],
+      "bullets": [
+        "Probe blind-boss depth with a toothpick before tightening 1-3/4\" bolts; add a #8 washer under the screw head if a screw bottoms out early.",
+        "Use a self-centering brad-point bit inside your jig so rear machine screws enter dead square."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you install a cup pull upside down with the opening facing up?",
+      "answer": "No. Upward-facing cup pulls trap flour, dust, and spilled liquids inside the pocket and force an awkward wrist angle on heavy drawers."
+    },
+    {
+      "question": "Why are my rear-post cup pull screws spinning loosely?",
+      "answer": "Your screw likely bottomed out inside the blind cast boss 1/8\" before clamping the drawer wood, or an M4 bolt was forced into a #8-32 boss. Add a #8 washer under the head or verify thread pitch."
+    },
+    {
+      "question": "Will a 3-3/4 inch (96mm) cup pull fit existing 4-inch cabinet holes?",
+      "answer": "No. A 3-3/4\" (96mm) pull is 1/4\" (5.6mm) narrower than a legacy 4\" (101.6mm) pattern. Measure existing bores with a steel rule before ordering."
+    },
+    {
+      "question": "How many cup pulls belong on a 36-inch wide pot drawer?",
+      "answer": "Mount two 3\" to 3-3/4\" cup pulls spaced evenly near the outer thirds so both hands pull heavy cookware slides straight without racking."
+    }
+  ],
+  "relatedSlugs": [
+    "best-12-to-18-inch-appliance-pulls",
+    "best-3-3-4-inch-96mm-cabinet-pulls",
+    "best-3-inch-76mm-cabinet-pulls",
+    "best-10-inch-256mm-pot-drawer-pulls"
+  ]
+}

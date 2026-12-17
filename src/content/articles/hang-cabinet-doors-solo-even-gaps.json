@@ -1,0 +1,200 @@
+{
+  "id": 170,
+  "slug": "hang-cabinet-doors-solo-even-gaps",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "Hang Cabinet Doors Solo With Even 1/8\" Reveals",
+  "metaDescription": "Use a door-mounting jig, playing-card shims, and 3-way hinge cams to line up an entire bank of upper and lower Shaker doors alone.",
+  "primaryKeyword": "how to hang cabinet doors evenly",
+  "secondaryKeywords": [
+    "how to hang cabinet doors evenly",
+    "drilling jigs and tools guide",
+    "Kreg KHI-CDIJ specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to hang cabinet doors evenly\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-CDIJ"
+  ],
+  "specBadge": {
+    "holeCenter": "35mm Cup / 32mm Plate",
+    "screwThread": "#6 x 5/8\" & 5mm Euro",
+    "material": "3/4\" Solid Wood / MDF",
+    "overlayOrLoad": "1/2\" or 1-1/4\" Overlay",
+    "bestFit": "Solo Shaker Door Installs"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min read",
+  "wordCount": 1506,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To hang cabinet doors evenly by yourself, clamp a support jig like the Kreg KHI-CDIJ to the bottom rail so every door rests at an identical baseline height. Lock the hinges in their mid-range neutral positions, verify consistent 1/8\" gaps with shims or stacked playing cards, then tune height, lateral reveal, and depth in sequence.",
+  "products": [
+    {
+      "name": "Kreg KHI-CDIJ Cabinet Door Mounting Jig",
+      "badge": "Essential Solo Support Jig",
+      "bestFor": "Supporting heavy Shaker doors at repeatable heights while driving hinge screws",
+      "centerToCenter": "9 height positions (flush to 2\" offset in 1/4\" steps) + 1/16\" and 1/8\" shims",
+      "material": "Glass-reinforced nylon with hardened steel positioning pin",
+      "finish": "Kreg Blue / Steel",
+      "priceRange": "$28–$36",
+      "keySpecs": [
+        "Works on both 3/4\" frameless boxes and 1-1/2\" face-frame stiles",
+        "Reversible left- and right-hand support arm holds up to 25 lb solid-wood doors",
+        "Includes snap-on 1/16\" and 1/8\" micro-shims for bottom-reveal dialing"
+      ],
+      "pros": [
+        "Eliminates the need for a helper or precarious bar clamps on tall upper cabinets",
+        "Identical pin index guarantees adjacent doors start at the exact same elevation"
+      ],
+      "cons": [
+        "Does not work on full-inset doors with zero bottom rail projection unless shimmed carefully"
+      ],
+      "analysis": "Hanging a 42-inch upper Shaker door alone without a third hand usually ends with the bottom stile drifting 1/16\" low by the time you drive the second screw. The Kreg KHI-CDIJ fixes that drift mechanically. You clamp the jig onto the bottom cabinet shelf or face-frame rail, drop the support arm onto one of nine indexed 1/4\" pin positions (with optional 1/16\" and 1/8\" micro-shims), and rest the door directly on the saddle. Because both hands stay free, you can hold the door flush against the cabinet face while sinking #6 x 5/8\" screws into the mounting plates without fighting gravity.",
+      "queryUS": "Kreg KHI-CDIJ cabinet door mounting jig",
+      "queryES": "Kreg KHI-CDIJ plantilla montaje puertas gabinete"
+    },
+    {
+      "name": "Kreg KHI-HINGE Concealed Hinge Jig",
+      "badge": "Best Cup-Boring Companion",
+      "bestFor": "Consistent 35mm cup depths and K-tab setbacks across custom doors",
+      "centerToCenter": "35mm carbide-tipped bit; adjustable 3mm–6mm edge setback",
+      "material": "Glass-filled nylon body with steel drill guide collar",
+      "finish": "Kreg Blue",
+      "priceRange": "$32–$40",
+      "keySpecs": [
+        "Indexes 3mm, 4mm, 5mm, or 6mm K-tab distance from the door edge",
+        "Built-in depth stop collar locks cup bore cleanly at 12mm to 13mm",
+        "Integrated 1/16\" pilot-bit guide holes prevent crooked hinge-wing screws"
+      ],
+      "pros": [
+        "Repeatable cup-to-edge offset keeps every door's lateral baseline identical",
+        "Stop collar protects 3/4\" stiles from blow-through"
+      ],
+      "cons": [
+        "Only bores standard 35mm Euro cups, not 26mm miniature hinges"
+      ],
+      "analysis": "Even the best mounting jig cannot save doors whose 35mm hinge cups were drilled at sloppy setbacks. If one hinge sits at a 3mm K-tab and the lower hinge drifts to 5mm, you burn through half your cam adjustment just squaring the door. Pairing the KHI-CDIJ with the Kreg KHI-HINGE keeps every cup bore locked at an exact 12.5mm depth and consistent 4mm or 5mm edge setback across an entire kitchen run.",
+      "queryUS": "Kreg KHI-HINGE concealed hinge jig 35mm",
+      "queryES": "Kreg KHI-HINGE plantilla bisagra cazoleta 35mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "door-reveal-and-overlay-math",
+      "heading": "Door Reveal and Overlay Math Before You Touch a Hinge",
+      "level": 2,
+      "paragraphs": [
+        "Uneven cabinet gaps rarely start at the hinge—they start with mismatched door sizing or wrong-overlay hardware. Standard American kitchens aim for a crisp 1/8\" (3mm) reveal between paired center doors and along adjacent cabinet banks. On frameless 3/4\" boxes, full-overlay doors use 5/8\" overlay hinges on the outer gables (leaving a clean 1/8\" outer edge) while overlapping 5/16\" per door onto a shared 3/4\" center partition so the two meeting stiles hold a dead-even 1/8\" gap down the middle.",
+        "Face-frame cabinets work differently. A traditional 1/2\" overlay hinge sits on a 1-1/2\" wide stile, leaving 1\" of exposed wood between adjacent cabinets, while modern 1-1/4\" full-overlay face-frame hinges cover nearly the entire stile to mimic custom frameless Euro styling. Before hanging a single door, measure every opening and verify that every hinge in your hardware box matches the overlay stamped on the cup arm."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Construction",
+          "Target Reveal",
+          "Typical Hinge Overlay",
+          "35mm Cup K-Tab Setback"
+        ],
+        "rows": [
+          [
+            "Face-Frame Traditional",
+            "1/8\" center pair / 1\" stile show",
+            "1/2\" overlay",
+            "3mm–4mm"
+          ],
+          [
+            "Face-Frame Full Overlay",
+            "1/8\" uniform bank gap",
+            "1-1/4\" overlay",
+            "4mm–5mm"
+          ],
+          [
+            "Frameless (3/4\" Carcass)",
+            "1/8\" (3mm) all edges",
+            "Full overlay (5/8\" end / 5/16\" mid)",
+            "4mm–5mm"
+          ],
+          [
+            "Flush Inset",
+            "3/32\" to 1/8\" perimeter",
+            "Inset cranked arm",
+            "5mm–6mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "setting-up-your-solo-jig-baseline",
+      "heading": "Locking Every Door to One Baseline With a Mounting Jig",
+      "level": 2,
+      "paragraphs": [
+        "Before hanging any door, check that all 3-way adjustment cams on your concealed hinges are centered in the middle of their travel range. Turning every screw back to neutral gives you roughly ±2mm of play in all three directions once the bank is hanging. Next, snap the hinge cups into the pre-bored 35mm holes on the door, square the hinge wings with a combination square, and pre-drill 5/64\" pilot holes before driving #6 x 5/8\" flat-head screws.",
+        "Clamp your Kreg KHI-CDIJ onto the bottom face-frame rail or bottom box deck of the first cabinet. Set the support pin so the door sits flush with the bottom edge—or stepped up 1/16\" to 1/8\" depending on your reveal plan—and seat the door into the jig saddle. Hold the door lightly against the box with your hip or shoulder, confirm the hinge plates sit plumb against the inside stile or Euro line-bore holes, and drive one screw per plate first so you can verify clearance before locking down the remaining screws."
+      ],
+      "callout": {
+        "label": "Pro Tip",
+        "text": "Run a 4-foot aluminum straightedge or laser level across the bottom of upper wall cabinets before setting jig height. If the cabinet installer shimmed one box 1/16\" out of level, adjust your jig pin or shim on that box so the bottom door edges form one unbroken horizontal line."
+      }
+    },
+    {
+      "id": "playing-card-shims-and-squaring",
+      "heading": "Using Playing Cards and Tile Spacers to Equalize Gaps",
+      "level": 2,
+      "paragraphs": [
+        "Plastic-coated playing cards are an old finish-carpenter trick that outperforms tapered wood shims when aligning tight door banks. A standard bridge or poker card measures roughly 0.011\" to 0.012\" thick, meaning a stack of 10 to 11 cards creates a dead-flat 1/8\" spacer. Better yet, you can peel off one or two cards at a time to compensate for slightly racked face frames without guessing.",
+        "On double-door base cabinets, slip a pair of 1/8\" ABS tile spacers or a 10-card stack between the two center stiles near the top and bottom corners while both doors are closed. If the gap narrows at the top into a V-shape while the bottom widens, your upper hinge lateral cam needs turning inward or the lower cam outward. For inset Shaker doors where even a 1/32\" tilt screams off the frame, wedge stacked playing cards along all four perimeter edges before tightening the final mounting-plate lock screws."
+      ]
+    },
+    {
+      "id": "three-way-hinge-cam-sequence",
+      "heading": "The Exact 3-Way Cam Sequence for Zero-Rework Alignment",
+      "level": 2,
+      "paragraphs": [
+        "Adjusting Euro hinges in random order chases alignment errors in circles. Follow a strict three-step sequence across the entire cabinet bank so every tweak builds on the previous lock:"
+      ],
+      "bullets": [
+        "Step 1 — Vertical Height First: Use the elongated slot screws or height cam on the mounting plate to bring the bottom edges of all doors across a wall run onto one continuous laser or straightedge line.",
+        "Step 2 — Lateral Side-to-Side Reveal Second: Turn the front-most overlay screw on the hinge arm to split the center gap between paired doors to an even 1/8\" from top to bottom, eliminating V-shaped taper.",
+        "Step 3 — Depth (In-and-Out) Last: Adjust the rear cam screw so every door face sits dead coplanar with its neighbor and compresses the rubber bumper pads evenly without hinge bind."
+      ]
+    },
+    {
+      "id": "fixing-common-door-hang-mistakes",
+      "heading": "Troubleshooting Tall Pantry Doors and Face-Frame Twist",
+      "level": 2,
+      "paragraphs": [
+        "Tall 54-inch or 84-inch pantry doors introduce two forces that short upper doors ignore: gravity sag on the top hinge and slight cup-to-box twist. Any door taller than 40 inches should carry at least three hinges—and four hinges above 60 inches—with the center hinge installed slightly above the midpoint so it shares the top cantilever load. When tuning a four-hinge door, set the top and bottom hinges first to establish the reveal, then loosen and snug the middle two hinges so they do not fight the outer hinges and pop open."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many hinges do I need per Shaker cabinet door?",
+      "answer": "Doors up to 36 inches tall and under 12 pounds work reliably with two 35mm concealed hinges placed 3 to 4 inches from the top and bottom edges. Step up to three hinges for doors between 37 and 60 inches tall, and four hinges for full-height pantry doors over 60 inches."
+    },
+    {
+      "question": "Why does my cabinet door pop open slightly after I close it?",
+      "answer": "That bounce happens when the hinges are depth-adjusted too close to the cabinet box, causing the back edge of the door to bind against the face frame before the self-closing spring snaps shut. Back the rear depth cam out one full turn so the hinge sits 1/16\" proud of the frame."
+    },
+    {
+      "question": "Can I use a Kreg KHI-CDIJ door jig on lower base cabinets with countertop overhang?",
+      "answer": "Yes. Because the Kreg KHI-CDIJ clamps onto the bottom deck or lower face-frame rail rather than the top edge, a 1-1/2\" countertop overhang never blocks the jig. Simply rest the door on the bottom support arm and swing it closed onto the mounting plates."
+    },
+    {
+      "question": "What screw size should I use when mounting concealed hinges to cabinet doors?",
+      "answer": "Most 35mm cup hinges ship with #6 x 5/8\" flat-head wood screws for 3/4\" solid wood or MDF stiles. If you are mounting European system plates into pre-drilled 5mm grid holes on frameless particleboard boxes, use 5mm x 13mm Euro dowel screws instead of tapered wood screws."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "kreg-khi-pull-vs-khi-pull-pro"
+  ]
+}

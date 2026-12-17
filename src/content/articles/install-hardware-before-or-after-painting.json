@@ -1,0 +1,204 @@
+{
+  "id": 80,
+  "slug": "install-hardware-before-or-after-painting",
+  "type": "informational",
+  "cluster": "measurement-placement-and-budget",
+  "title": "Drill Cabinet Hardware Before or After Painting?",
+  "metaDescription": "Pros and cons of boring new holes before priming vs after final cure—and how to avoid imprinting hardware feet into soft enamel.",
+  "primaryKeyword": "drill cabinet hardware before painting",
+  "secondaryKeywords": [
+    "drill cabinet hardware before painting",
+    "measurement placement and budget guide",
+    "Bondo Wood Filler specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"drill cabinet hardware before painting\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Bondo Wood Filler",
+    "Kreg KHI-PULL"
+  ],
+  "specBadge": {
+    "holeCenter": "3/16\" (4.76mm) Standard Through-Bore",
+    "screwThread": "#8-32 UNC / M4 x 0.7 Machine Screw",
+    "material": "Hardwood, MDF & Waterborne/2K Enamel",
+    "overlayOrLoad": "7–14 Day Cure Before Torque",
+    "bestFit": "3/4\" Doors & 1-1/2\" Double-Front Drawers"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min read",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Drill new cabinet hardware holes before priming and painting, then wait until the topcoat finishes curing before tightening pulls or knobs onto the doors. Pre-drilling raw wood avoids jig-clamp dents, chuck scuffs, and back-face blowout on fresh enamel—while delaying installation 7 to 14 days prevents pull feet from welding into soft paint.",
+  "products": [
+    {
+      "name": "Kreg KHI-PULL Cabinet Hardware Jig",
+      "badge": "Best Pre-Paint Boring Jig",
+      "bestFor": "Repeatable 3/16\" drilling across Shaker stiles and drawer fronts before spraying",
+      "centerToCenter": "2-1/2\" (64mm) to 5\" (128mm) Guides",
+      "material": "Glass-filled nylon body with hardened steel guides",
+      "finish": "Kreg Blue / Reversible Edge Stop",
+      "priceRange": "$28–$36",
+      "keySpecs": [
+        "Hardened 3/16\" (4.76mm) steel bushings in inch and metric scales",
+        "Adjustable 1\" to 5\" (25mm–127mm) edge fence for stile centering",
+        "Includes 3/16\" bit for #8-32 UNC and M4 x 0.7 screws"
+      ],
+      "pros": [
+        "Reversible stop flips from left to right doors without resetting spacing",
+        "Steel bushings prevent bit drift in soft MDF cores"
+      ],
+      "cons": [
+        "Single-pass guide maxes out at 5-1/16\" (128mm) centers",
+        "Requires painter's tape padding if clamped onto cured enamel"
+      ],
+      "analysis": "Finish carpenters use the Kreg KHI-PULL to lock hole centers before primer touches bare wood. Two hardened 3/16\" (4.76mm) bushings slide along dual scales covering 2-1/2\" (64mm), 3\" (76.2mm), 3-3/4\" (96mm), 4\" (101.6mm), and 5-1/16\" (128mm) pulls, while the 1\" to 5\" edge stop centers hardware cleanly on 2-1/4\" Shaker stiles. Boring raw maple or MDF eliminates the biggest hazard of post-paint drilling: clamp pressure bruising semi-cured waterborne alkyd or 2K polyurethane coatings. Pre-drilling also lets you sand rear exit splinters flat and brush primer inside the bore wall.",
+      "queryUS": "Kreg KHI-PULL Cabinet Hardware Jig",
+      "queryES": "Kreg KHI-PULL plantilla tiradores armarios"
+    },
+    {
+      "name": "Bondo Wood Filler (12 oz, Model 20082)",
+      "badge": "Best Two-Part Hole Patch",
+      "bestFor": "Filling abandoned 3/16\" bores permanently when changing pull center spacing",
+      "centerToCenter": "Universal Patch (Up to 3/8\" Holes)",
+      "material": "Two-part polyester resin with cream hardener",
+      "finish": "Paintable salmon-tan cured surface",
+      "priceRange": "$14–$20",
+      "keySpecs": [
+        "Chemically cures in 15–20 minutes regardless of humidity",
+        "Zero-shrinkage polyester avoids sunken rings under enamel",
+        "Sands flush with 180–220 grit under shellac or oil primer"
+      ],
+      "pros": [
+        "Does not shrink concave weeks after topcoating like latex fillers",
+        "Bonds tightly to maple, birch, and raw MDF edges"
+      ],
+      "cons": [
+        "Short 4–5 minute pot life once hardener is folded in",
+        "Requires ventilation and an organic-vapor respirator"
+      ],
+      "analysis": "When switching from legacy 3\" (76.2mm) or 3-3/4\" (96mm) pulls to 5-1/16\" (128mm) bars, water-based wood fillers shrink and leave visible rings under semi-gloss paint. Two-part Bondo Wood Filler cures via chemical cross-linking with zero shrinkage. Lightly chamfer both sides of each old 3/16\" hole, press Bondo through from back to front, let it harden for 20 minutes, and block-sand flush at 180 and 220 grit before priming.",
+      "queryUS": "Bondo Wood Filler 20082 12 oz",
+      "queryES": "Bondo masilla poliester madera relleno"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-pre-paint-drilling-wins",
+      "heading": "Why Boring Before Primer Beats Post-Paint Drilling",
+      "level": 2,
+      "paragraphs": [
+        "Production cabinet shops bore doors on a line press before they enter the spray booth, and field painters should copy that exact sequence: strip, degrease, patch old holes, sand, drill every new 3/16\" (4.76mm) bore, and then prime and topcoat.",
+        "Drilling bare or pre-primed wood prevents four costly shop errors. A wandering drill chuck on raw maple sands out in seconds, whereas a slip across cured Sherwin-Williams Emerald Urethane or Benjamin Moore Advance requires spot-patching and respraying the whole door. Clamping a jig onto fresh paint can also bruise thermoplastic coatings, and boring before primer seals exposed MDF or birch grain inside the hole wall near sink bases and dishwashers."
+      ],
+      "bullets": [
+        "Zero finish damage: Pencil centerlines and minor tear-out sand away prior to primer.",
+        "Crisper rear exits: Back-face splintering clears cleanly before spray coats lock fibers in place.",
+        "Sealed bore walls: Primer wicks inside raw holes to block steam swelling."
+      ],
+      "callout": {
+        "label": "Shop Rule: Open the Hardware Box First",
+        "text": "Wait until the physical pulls arrive before boring 128mm or 160mm holes. Budget imports sometimes ship stamped 5\" (127mm) instead of true 5-1/16\" (128mm), binding M4 x 0.7 screws in tight bores."
+      }
+    },
+    {
+      "id": "stage-by-stage-painting-matrix",
+      "heading": "Workflow Matrix: Raw Wood vs. Repaints vs. Existing Holes",
+      "level": 2,
+      "paragraphs": [
+        "Your exact prep order changes depending on whether you are finishing raw Shaker doors, shifting pull center spacing on an existing kitchen, or reusing the original layout."
+      ],
+      "table": {
+        "headers": [
+          "Scenario",
+          "Hole Patching",
+          "When to Drill 3/16\"",
+          "Bore Masking",
+          "Hardware Mount"
+        ],
+        "rows": [
+          [
+            "Raw Unfinished Doors",
+            "None; check 1/3 drawer rule",
+            "Before primer with backer block",
+            "Foam earplugs before topcoat",
+            "7–14 days post-cure"
+          ],
+          [
+            "Repaint + New CC Size",
+            "Chamfer & fill with Bondo; sand 220",
+            "After Bondo sands flat, pre-primer",
+            "Plug after primer or hand-ream",
+            "10–14 days post-cure"
+          ],
+          [
+            "Repaint + Same Holes",
+            "Glue 3/16\" dowel in loose bores",
+            "Pre-prime: clear grit by hand",
+            "Silicone plugs during HVLP spray",
+            "After fingernail hardness test"
+          ],
+          [
+            "Post-Paint Change",
+            "Existing holes already patched",
+            "14+ days post-cure with maple backer",
+            "Layout on blue painter's tape",
+            "Mount gently with nylon washer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stopping-paint-buildup-and-blowout",
+      "heading": "Keeping Paint Out of Bores (And Drilling Painted Doors Safely)",
+      "level": 2,
+      "paragraphs": [
+        "Heavy HVLP primer and two topcoats can narrow a 3/16\" (4.76mm) hole enough to snag #8-32 screws. Leave holes open for primer, then push half a foam earplug or a silicone masking plug into the rear of each bore before spraying topcoats. Never spin a reverse bit through cured enamel to clear paint bridges—twist a 3/16\" bit gently by hand instead.",
+        "If a homeowner changes pull sizes after curing, tape both sides of the stile, pad your Kreg KHI-PULL fence with blue tape, and clamp a scrap maple backer tightly behind the exit point. Use a sharp brad-point bit at high RPM with light feed pressure so its outer spurs shear a crisp ring before the wood exits—and never wallow out 3-3/4\" (96mm) holes to fit 4\" (101.6mm) pulls."
+      ]
+    },
+    {
+      "id": "cure-time-and-imprinting-trap",
+      "heading": "Dry Time vs. Cure Time: Avoiding Imprinted Pull Feet",
+      "level": 2,
+      "paragraphs": [
+        "Installing hardware too early ruins otherwise flawless cabinet finishes. Label times like \"dry to touch\" (2 hours) or \"recoat\" (16 hours) measure surface evaporation, not chemical cure. Two-component 2K polyurethanes reach hardware torque hardness in 5 to 7 days, while single-component waterborne alkyds take 14 to 21 days to stop compressing.",
+        "Tightening a zinc pull onto day-two enamel drives the base straight into soft paint, welding metal to finish. Use temporary painter's-tape pull tabs inside top drawer lips for the first week—or slip a 0.5mm clear nylon washer under each foot and snug screws gently with a hand #2 Phillips driver rather than an impact."
+      ],
+      "callout": {
+        "label": "Screw Math Reminder: Doors vs. Double-Front Drawers",
+        "text": "Standard 3/4\" (19mm) doors use 1\" #8-32 screws, whereas 1-1/2\" double-front drawers (3/4\" box plus 3/4\" face) require 1-1/2\" to 1-3/4\" screws. Keep M4 x 0.7 metric packets strictly separate from #8-32 UNC."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long after painting cabinets can you install knobs and pulls?",
+      "answer": "Wait at least 7 days for catalyzed 2K polyurethane or conversion varnish, and 10 to 14 days for single-component waterborne alkyd or urethane trim enamels. Mounting hardware earlier compresses soft film and can peel paint if a pull is ever removed."
+    },
+    {
+      "question": "What drill bit size should I use before painting cabinet doors?",
+      "answer": "Use a sharp 3/16\" (4.76mm) brad-point bit for #8-32 UNC and M4 x 0.7 screws. That leaves roughly 0.5mm of clearance around the 4.17mm #8-32 thread so normal primer buildup will not bind the screw."
+    },
+    {
+      "question": "Can I use regular wood filler instead of Bondo before painting?",
+      "answer": "Water-based latex wood fillers shrink as moisture escapes and often swell under primer, telegraphing a halo ring under satin enamel. Two-part polyester Bondo Wood Filler cures chemically without shrinking and sands dead flat in 20 minutes."
+    },
+    {
+      "question": "Should you plug cabinet pull holes before spraying primer and paint?",
+      "answer": "Leave holes open during priming so primer seals exposed wood or MDF fibers inside the bore wall. Before spraying heavy build topcoats, press half of a foam earplug or a silicone plug from the rear face to keep paint from bridging the hole."
+    }
+  ],
+  "relatedSlugs": [
+    "best-kitchen-hardware-kits-under-100",
+    "best-mixed-knob-and-pull-bundles",
+    "best-rental-flipper-bulk-hardware",
+    "drawer-pull-vertical-placement-guide"
+  ]
+}

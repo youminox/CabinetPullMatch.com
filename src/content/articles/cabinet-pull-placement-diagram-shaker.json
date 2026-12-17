@@ -1,0 +1,200 @@
+{
+  "id": 44,
+  "slug": "cabinet-pull-placement-diagram-shaker",
+  "type": "informational",
+  "cluster": "measurement-placement-and-budget",
+  "title": "Cabinet Pull & Knob Placement Guide (Shaker & Slab)",
+  "metaDescription": "Exact rail and stile coordinates for Shaker, flat slab, raised-panel, and beadboard doors—so every pull aligns visually at eye level.",
+  "primaryKeyword": "cabinet hardware placement guide shaker",
+  "secondaryKeywords": [
+    "cabinet hardware placement guide shaker",
+    "measurement placement and budget guide",
+    "Kreg KHI-PULL-PRO specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"cabinet hardware placement guide shaker\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-PULL-PRO"
+  ],
+  "specBadge": {
+    "holeCenter": "3\" (76.2mm) to 12\" (305mm) CC",
+    "screwThread": "#8-32 UNC / M4 x 0.7",
+    "material": "Hardened Aluminum Jig / Solid Wood & MDF Doors",
+    "overlayOrLoad": "1/2\" Partial to 1-1/4\" Full Overlay",
+    "bestFit": "Shaker, Slab, Raised-Panel & Beadboard"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "6 min read",
+  "wordCount": 1296,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "On Shaker cabinet doors, center pulls and knobs horizontally on the vertical stile—typically 1-1/4\" from the outer edge on standard 2-1/2\" stiles—and set the bottom pull screw or knob center level with the inside horizontal rail seam (2-1/2\" from the top or bottom door edge). On flat slab doors, use a 1-1/4\" to 1-1/2\" corner inset.",
+  "products": [
+    {
+      "name": "Kreg Cabinet Hardware Jig Pro (KHI-PULL-PRO / KHI-XLPULL)",
+      "badge": "Top Installer Pick",
+      "bestFor": "Repeatable Shaker stile and wide drawer drilling without layout drift",
+      "centerToCenter": "1-3/4\" (44mm) to 12\" (305mm) CC",
+      "material": "Anodized Aluminum Rail & Hardened Steel Drill Guides",
+      "finish": "Kreg Blue / Brushed Aluminum",
+      "priceRange": "$75–$95",
+      "keySpecs": [
+        "1-3/4\" to 12\" center-to-center capacity plus single knobs",
+        "8\" vertical edge stop centers pulls on drawers up to 16\" tall",
+        "Hardened steel bushings sized for 3/16\" (5mm) brad-point bits",
+        "Laser-etched imperial and metric scales"
+      ],
+      "pros": [
+        "Zero flex on long 224mm and 256mm drawer spans",
+        "Reversible end-stop flips left-to-right doors without re-measuring",
+        "Deep depth bar clears raised Shaker rails"
+      ],
+      "cons": [
+        "3/16\" or 5mm drill bit sold separately",
+        "Overbuilt for tiny single-vanity projects"
+      ],
+      "analysis": "Holding layout tolerance across forty kitchen doors comes down to jig rigidity. Polymer templates flex when a bit catches oak grain, throwing a 5-1/16\" (128mm) pull off plumb by 1/16\"—enough to spot down an island run. The Kreg Cabinet Hardware Jig Pro (KHI-PULL-PRO / KHI-XLPULL) pairs an extruded aluminum beam with hardened steel bushings that keep a 3/16\" (5mm) bit dead square to the door face. Dual sliding guides span 1-3/4\" up to 12\" (305mm) center-to-center, while the movable vertical stop reaches 8\" down to center pulls on 12\" to 16\" pot drawers. Laser-etched inch and millimeter scales let you switch between domestic #8-32 pulls and metric 96mm (3-3/4\") or 160mm (6-5/16\") hardware without conversion errors, and the reversible end-stop speeds up mirrored Shaker stiles.",
+      "queryUS": "Kreg Cabinet Hardware Jig Pro KHI-XLPULL KHI-PULL-PRO",
+      "queryES": "Kreg plantilla tiradores mueble cocina aluminio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "shaker-door-rail-and-stile-math",
+      "heading": "Shaker Door Coordinates: Centering on the Vertical Stile",
+      "level": 2,
+      "paragraphs": [
+        "Shaker doors use two vertical stiles, two horizontal rails, and a recessed 1/4\" or 3/8\" center panel. Because the frame is 3/4\" thick while the center panel drops back, mounting hardware must anchor squarely on the solid stile—never straddling the inside step.",
+        "Measure your stile width before marking holes. Standard US Shaker doors run 2-1/4\", 2-1/2\", or 3\" stiles, placing the X-axis centerline at 1-1/8\", 1-1/4\", or 1-1/2\" from the outer door edge.",
+        "For vertical Y-placement on upper doors, align the bottom pull screw (or knob center) flush with the inside seam where the bottom rail meets the recessed panel. On base doors, align the top screw with the upper rail seam so every pull body stays cleanly on the vertical stile."
+      ],
+      "bullets": [
+        "Cope-and-stick joints: Keep drill centers at least 1/2\" off the inside corner seam to avoid splitting tenons.",
+        "Mitered Shaker frames: Place knobs at the diagonal intersection (e.g., 1-1/4\" x 1-1/4\") right on the 45-degree miter line.",
+        "Slim 1-1/2\" Shaker frames: Center at 3/4\" using narrow 3/8\"–1/2\" pull bases so rosettes never overhang the bevel."
+      ],
+      "callout": {
+        "label": "Field Check",
+        "text": "When using knobs on 2-1/2\" Shaker stiles, drop the base-door knob center 1/4\" below the top rail seam (2-3/4\" from the top edge) so knuckles clear the countertop overhang."
+      }
+    },
+    {
+      "id": "slab-raised-panel-and-beadboard-offsets",
+      "heading": "Flat Slab, Raised-Panel, and Beadboard Door Offsets",
+      "level": 2,
+      "paragraphs": [
+        "Flat slab doors—typical on frameless 32mm cabinets with 1-1/4\" full overlay—lack frame seams, so sightlines depend strictly on edge math. Set X-offsets 1\" to 1-1/2\" from the opening edge and Y-offsets 1-1/2\" to 2\" from the top or bottom edge.",
+        "Raised-panel doors carry contoured cove or ogee profiles that tilt pull bases if placed too far inward. Measure the flat outer stile outside the router profile—usually 2-1/4\" wide—and drill at 1\" to 1-1/8\" so the rosette seats flat.",
+        "Beadboard doors pair solid perimeter rails with 1/4\"–3/8\" tongue-and-groove center slats. Always anchor door pulls through the outer solid stile; on beadboard drawers, check whether the pull foot straddles a vertical V-groove and add a backplate if needed."
+      ]
+    },
+    {
+      "id": "drawer-bank-proportions-and-screw-math",
+      "heading": "Drawer Bank Vertical Rules and the 1/3 Width Rule",
+      "level": 2,
+      "paragraphs": [
+        "Applying the 1/3 drawer width rule keeps horizontal pulls proportional: pair 15\"–18\" drawers with 5-1/16\" (128mm) pulls, 24\" drawers with 6-5/16\" (160mm) or 7-9/16\" (192mm) pulls, and 30\"–36\" pot drawers with 8-13/16\" (224mm) or 10-1/16\" (256mm) bars—or twin 128mm pulls at the quarter points.",
+        "Center pulls vertically on shallow 5\"–6\" top drawers. On deep 9\"–12\" pot drawers with recessed Shaker panels, either center the pull in the panel or mount it on the top solid rail for easier reach and 3/4\" screw bite.",
+        "Account for drawer stack thickness before assembly: 3/4\" doors take #8-32 x 1\" screws, whereas a 3/4\" drawer front bolted to a 3/4\" box totals 1-1/2\" and demands #8-32 x 1-1/2\" or 1-3/4\" screws (or M4 x 0.7 metric equivalents)."
+      ],
+      "table": {
+        "headers": [
+          "Door / Drawer Style",
+          "X-Axis (From Edge)",
+          "Y-Axis (Top or Bottom)",
+          "Screw Length",
+          "Alignment Note"
+        ],
+        "rows": [
+          [
+            "Shaker Door (2-1/2\" stile)",
+            "1-1/4\" centered on stile",
+            "Bottom screw at 2-1/2\" seam",
+            "#8-32 x 1\" (3/4\" door)",
+            "Pull body sits vertically on stile"
+          ],
+          [
+            "Flat Slab Door",
+            "1-1/4\" to 1-1/2\" from edge",
+            "1-1/2\" to 2\" from corner",
+            "#8-32 x 1\" / M4 x 25mm",
+            "Match reveal across adjacent banks"
+          ],
+          [
+            "Raised-Panel Door",
+            "1-1/8\" (outside cove)",
+            "2-1/2\" (inside rail seam)",
+            "#8-32 x 1\"",
+            "Keep rosette clear of ogee bevel"
+          ],
+          [
+            "Utility Drawer (5\"–6\" H)",
+            "Horizontal center",
+            "Vertical center (2-1/2\"–3\")",
+            "#8-32 x 1-1/2\" to 1-3/4\"",
+            "Follow 1/3 width rule (128mm–160mm)"
+          ],
+          [
+            "Deep Pot Drawer (10\"–12\" H)",
+            "Center or quarter points",
+            "Top rail or panel center",
+            "#8-32 x 1-1/2\" to 1-3/4\"",
+            "Top rail eases reach in 3/4\" stock"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "eye-level-alignment-and-hinge-clearance",
+      "heading": "Eye-Level Sightlines, Overlay Reveals, and Hinge Clearances",
+      "level": 2,
+      "paragraphs": [
+        "Across mixed 30\", 36\", and 42\" upper wall cabinets, lock every bottom pull screw to one continuous horizontal datum from the bottom door edge so the kitchen reads level at eye height.",
+        "Confirm concealed hinge and slide clearances before drilling narrow 12\"–15\" cabinets. Standard 35mm cup hinges bore 12mm–13mm deep with a 3mm–6mm K-tab setback, and 1/2\" partial overlay vs. 1-1/4\" full overlay changes interior frame proximity—just as side-mount slides require 1/2\" side clearance versus Blum TANDEM 563H (5/8\" max) or 563F (3/4\" max) drawer boxes.",
+        "Also double-check hole spacing before swapping older hardware: 3-3/4\" (96mm) pulls will not cover 4\" (101.6mm) holes without doweling and refinishing."
+      ]
+    },
+    {
+      "id": "clean-drilling-sequence-for-zero-tearout",
+      "heading": "Clean Drilling Sequence for Zero Tear-Out",
+      "level": 2,
+      "paragraphs": [
+        "Tape two real pulls onto the door face and inspect them from across the room before drilling. Painted MDF and stained oak splinter on exit if drilled unsupported, so clamp a hardwood scrap behind the back face and bore from the finished front using a sharp 3/16\" (5mm) brad-point bit."
+      ],
+      "bullets": [
+        "Apply painter's tape under metal jig clamps to protect satin lacquer.",
+        "Verify plumb with a 6\" torpedo level after installing the first test pull."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should a Shaker door pull sit centered on the corner rail seam or entirely on the vertical stile?",
+      "answer": "Most cabinetmakers set the bottom screw of an upper pull (or top screw of a base pull) level with the inside horizontal rail seam so the entire pull sits vertically on the stile. Centering the pull midpoint on the seam pushes one foot onto the rail, which looks crowded on smaller doors."
+    },
+    {
+      "question": "What pull size works best on a 30-inch or 36-inch wide Shaker drawer?",
+      "answer": "Using the 1/3 width rule, a 30\" drawer fits an 8-13/16\" (224mm) to 10-1/16\" (256mm) pull, and a 36\" drawer fits a 10-1/16\" (256mm) to 12\" (305mm) pull—or twin 5-1/16\" (128mm) pulls at the quarter points."
+    },
+    {
+      "question": "Can I use 3-3/4\" (96mm) pulls to replace older 4\" center-to-center pulls?",
+      "answer": "No. A 3-3/4\" pull is 96mm center-to-center while a 4\" pull is 101.6mm. That 5.6mm gap leaves one hole exposed unless you plug, fill, and repaint the door or install pulls with backplates."
+    },
+    {
+      "question": "Why do #8-32 x 1\" pull screws come up short on kitchen drawers?",
+      "answer": "Doors are 3/4\" thick and fit 1\" screws, whereas drawers attach a 3/4\" front onto a 1/2\"–3/4\" drawer box (1-1/4\" to 1-1/2\" total thickness), requiring 1-1/2\" or 1-3/4\" #8-32 machine screws."
+    }
+  ],
+  "relatedSlugs": [
+    "best-kitchen-hardware-kits-under-100",
+    "best-mixed-knob-and-pull-bundles",
+    "best-rental-flipper-bulk-hardware",
+    "count-kitchen-hardware-before-ordering"
+  ]
+}

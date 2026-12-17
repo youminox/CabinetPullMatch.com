@@ -1,0 +1,208 @@
+{
+  "id": 39,
+  "slug": "how-to-set-up-cabinet-hardware-jig",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "How to Set Up a Cabinet Hardware Jig Step by Step",
+  "metaDescription": "Zero-error workflow for upper doors, lower doors, and centered Shaker drawer fronts—plus the #1 mistake of forgetting to flip left/right stops.",
+  "primaryKeyword": "how to use cabinet hardware jig",
+  "secondaryKeywords": [
+    "how to use cabinet hardware jig",
+    "drilling jigs and tools guide",
+    "Kreg KHI-PULL-PRO specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"how to use cabinet hardware jig\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Kreg KHI-PULL-PRO"
+  ],
+  "specBadge": {
+    "holeCenter": "2-1/2\" (64mm) to 12\" (305mm) CC capacity",
+    "screwThread": "3/16\" (4.8mm) bore for #8-32 / M4 screws",
+    "material": "Anodized aluminum rail & hardened steel guides",
+    "overlayOrLoad": "1/2\" to 1-1/4\" door overlays & Shaker stiles",
+    "bestFit": "Repeat upper/lower doors & centered drawers"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTime": "8 min read",
+  "wordCount": 1683,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "To set up a cabinet hardware jig, verify your pull's exact center-to-center spacing against the drill bushings, lock the edge guide to half your stile width, and test on scrap stock first. Batch-drill all left-hinged doors before flipping the top stop for right-hinged doors, and mark a centered pencil plumb line before boring drawer fronts.",
+  "products": [
+    {
+      "name": "Kreg KHI-PULL-PRO Cabinet Hardware Jig Pro",
+      "badge": "Best Prosumer Jig",
+      "bestFor": "Batch-drilling kitchen doors and long drawer pulls up to 12\" center-to-center",
+      "centerToCenter": "1-3/4\" (44mm) to 12\" (305mm) imperial/metric",
+      "material": "Thick aluminum rail with hardened steel drill guides",
+      "finish": "Anodized Kreg blue & natural aluminum",
+      "priceRange": "$70–$85",
+      "keySpecs": [
+        "Movable 3/16\" hardened steel drill guides",
+        "Reversible anti-slip edge guide with imperial/metric stops",
+        "Built-in centering scales for symmetric drawer layouts"
+      ],
+      "pros": [
+        "Reaches 10-1/16\" (256mm) and 12\" (305mm) pantry pulls without custom extensions",
+        "GripMaxx pads hold steady against slick painted or thermofoil doors"
+      ],
+      "cons": [
+        "Thumbscrews require firm tightening so guides do not creep after 20+ holes",
+        "Requires switching to pencil-line indexing on deep pot drawers taller than 10\""
+      ],
+      "analysis": "Standard homeowner plastic templates flex under drill torque and top out at 5-1/16\" (128mm) pulls, forcing installers to freehand larger appliance and wide-drawer handles. The Kreg KHI-PULL-PRO upgrades to an extruded aluminum backbone with movable, hardened steel 3/16\" (4.8mm) drill guides that resist ovaling across a full 35-door kitchen remodel. Its reversible edge guide flips smoothly from left-hand to right-hand stiles, while laser-etched inch and millimeter scales let you dial in 3-3/4\" (96mm), 5-1/16\" (128mm), 6-5/16\" (160mm), or 10-1/16\" (256mm) spacings directly. Because the jig spans up to 12\" (305mm) center-to-center out of the box, you can move from 6\" spice drawers to 36\" wide pot drawers using one setup workflow, provided you check thumbscrew tension every ten doors.",
+      "queryUS": "Kreg KHI-PULL-PRO cabinet hardware jig pro",
+      "queryES": "Kreg KHI-PULL-PRO plantilla tiradores"
+    },
+    {
+      "name": "True Position Tools TP-1934 Cabinet Hardware Jig",
+      "badge": "Heavy-Duty Shop Upgrade",
+      "bestFor": "Full-time finish carpenters needing zero-flex CNC billet aluminum repeatability",
+      "centerToCenter": "1-1/2\" to 12\" (with standard sliding rod)",
+      "material": "CNC-machined aircraft aluminum & case-hardened steel bushings",
+      "finish": "Hard-anodized black with laser-etched scales",
+      "priceRange": "$175–$205",
+      "keySpecs": [
+        "5mm / 3/16\" replaceable case-hardened steel bushings",
+        "Dual-sided reversible top/bottom stop collar",
+        "Zero-play sliding T-square rail"
+      ],
+      "pros": [
+        "Zero rail deflection even on heavy 24\" tall pantry doors",
+        "Knurled lock collars hold calibration across hundreds of holes"
+      ],
+      "cons": [
+        "Nearly triple the price of the Kreg Pro for single-kitchen DIYers",
+        "Optional extension kit needed for extra-long 18\" appliance pulls"
+      ],
+      "analysis": "If you install cabinetry every week, the True Position Tools TP-1934 eliminates the slight thumbscrew play found in lighter stamped or polymer-assisted jigs. Its sliding T-square rail and knurled lock collars lock down onto solid billet aluminum, holding +/-0.005\" repeatability from door one to door fifty. Unlike entry-level guides that rely on thin sheet-metal stops, the TP-1934 uses a rigid reversible stop block that stays squarely registered against slightly rounded Shaker outer edges or 1/2\" to 1-1/4\" overlay slab profiles. For homeowners tackling one kitchen, Kreg's KHI-PULL-PRO offers 90% of the functionality for far less cost, while cabinet shops will appreciate True Position's durability.",
+      "queryUS": "True Position Tools TP-1934 cabinet hardware jig",
+      "queryES": "True Position TP-1934 plantilla herrajes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calibrate-spacing-and-test-scrap",
+      "heading": "Calibrate Bushings Against the Actual Pull First",
+      "level": 2,
+      "paragraphs": [
+        "Never set a cabinet hardware jig solely by reading the stamped ruler or the printed box label. Hardware manufacturers frequently stamp nominal inch approximations over metric castings: a 3-3/4\" (96mm) pull and a 4\" (101.6mm) pull look nearly identical to the naked eye, yet that 5.4mm gap binds #8-32 UNC screws dead in the threads. Worse, budget cast pulls can vary up to 0.5mm from batch to batch.",
+        "Loosen the drill guide thumbscrews, hold your physical cabinet pull directly against the steel bushing centers, or thread two #8-32 screws into the pull bosses and drop them right through the jig's 3/16\" bushings to confirm zero bind. Lock the guides firmly, then test-drill one piece of scrap 3/4\" plywood or MDF and thread the actual pull on before touching a single finished door."
+      ],
+      "callout": {
+        "label": "The #1 Rookie Mistake",
+        "text": "Forgetting to flip or mirror the edge stop between left-hinged and right-hinged doors puts your pull on the hinge stile right over the 35mm cup bore. Always batch-drill all left doors first, reset the stop, confirm orientation with blue tape, then drill all right doors."
+      }
+    },
+    {
+      "id": "upper-vs-lower-door-setup",
+      "heading": "Upper Wall Doors vs. Base Cabinet Doors",
+      "level": 2,
+      "paragraphs": [
+        "Cabinet doors use two different vertical anchor edges depending on eye level. On base cabinets, pulls sit near the top corner opposite the hinges so you reach down comfortably. On upper wall cabinets, pulls sit near the bottom corner opposite the hinges."
+      ],
+      "bullets": [
+        "Center the stile width: Measure your Shaker stile width (commonly 2-1/4\" or 2-1/2\"). Set the side edge stop to exact half-width: 1-1/8\" (28.6mm) for a 2-1/4\" stile, or 1-1/4\" (31.8mm) for a 2-1/2\" stile. On flat slab doors without stiles, standard backset is 1-1/4\" to 1-1/2\" from the opening edge.",
+        "Set the vertical corner offset: For knobs, align the single bushing either dead-even with the inside rail-to-stile cope line (typically 2-1/4\" or 2-1/2\" from the bottom/top edge) or 1/4\" below the horizontal rail seam on base doors so the knob base clears the bevel. For vertical bar pulls (3-3/4\" / 96mm or 5-1/16\" / 128mm), set the bottom-most bushing on uppers—or top-most bushing on lowers—1-1/4\" to 1-1/2\" from the horizontal door edge, or align the outer pull foot flush with the inside rail shoulder.",
+        "Verify 35mm hinge clearance: Check the back of every door before drilling. Concealed European cup hinges sit 3mm to 6mm (K tab) from the hinge edge with a 35mm bore 12mm to 13mm deep, safely on the opposite stile, so if your jig ever touches a hinge plate, stop immediately—you forgot to flip the side stop."
+      ]
+    },
+    {
+      "id": "centered-shaker-drawer-setup",
+      "heading": "Centering Pulls on Shaker and Slab Drawer Fronts",
+      "level": 2,
+      "paragraphs": [
+        "Drawers demand horizontal centering and careful depth math—especially on five-piece Shaker fronts. Most designers apply the 1/3 width rule: a 24\" drawer takes an ~8\" overall pull (typically 6-5/16\" / 160mm or 7-9/16\" / 192mm center-to-center), while a 30\" drawer steps up to 8-13/16\" (224mm) or 10-1/16\" (256mm) CC.",
+        "On drawers taller than the jig's top-stop travel—or on deep 10\" to 12\" pot drawers—do not rely purely on a top-edge stop. Stick a 4\" strip of blue painter's tape across the drawer centerline, measure actual width edge-to-edge (e.g., 23-3/4\" on frameless 1/8\" reveals or 23-1/2\" on 1/2\" overlay face-frame boxes), divide by two, and strike a crisp 0.5mm mechanical pencil crosshatch at exact horizontal and vertical center. Align the jig's center witness notch directly over that vertical line while referencing the top edge stop at half-height (H / 2), or centered vertically inside the recessed Shaker panel."
+      ]
+    },
+    {
+      "id": "jig-setup-reference-table",
+      "heading": "Jig Setup & Screw Length Matrix by Cabinet Zone",
+      "level": 2,
+      "paragraphs": [
+        "Use these standard US cabinetry references to dial in stop offsets and match #8-32 UNC or M4 x 0.7 screw lengths before clamping onto finished woodwork."
+      ],
+      "table": {
+        "headers": [
+          "Cabinet Zone",
+          "Jig Edge Reference",
+          "Typical Offset / CC Size",
+          "Standard Screw Length (#8-32 / M4)"
+        ],
+        "rows": [
+          [
+            "Upper Wall Door (2-1/4\" Shaker Stile)",
+            "Bottom edge + opening side",
+            "1-1/8\" stile center; 1-1/4\"–1-1/2\" from bottom",
+            "1\" screw (3/4\" solid stile)"
+          ],
+          [
+            "Base Lower Door (2-1/2\" Shaker Stile)",
+            "Top edge + opening side",
+            "1-1/4\" stile center; 1-1/4\"–1-1/2\" from top",
+            "1\" screw (3/4\" solid stile)"
+          ],
+          [
+            "Shallow Top Drawer (5\"–6\" Tall)",
+            "Top edge + pencil centerline",
+            "H / 2 vertical; 5-1/16\" (128mm) or 6-5/16\" (160mm)",
+            "5/8\"–3/4\" (1/4\" Shaker center) or 1-1/2\" double-front"
+          ],
+          [
+            "Deep Pot Drawer (10\"–12\" Tall)",
+            "Top edge (upper 1/3) or dead center",
+            "3\"–4\" down from top OR H / 2; 7-9/16\" (192mm)–10-1/16\" (256mm)",
+            "1-1/2\" to 1-3/4\" (3/4\" front + 5/8\"–3/4\" box)"
+          ],
+          [
+            "Full-Height Pantry / Pull-Out Trash",
+            "Top edge + stile or vertical center",
+            "8-13/16\" (224mm) to 12\" (305mm) heavy bar pull",
+            "1-1/2\" to 1-3/4\" washer-head bolt"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "drilling-technique-zero-blowout",
+      "heading": "Clean Drilling Technique and Double-Front Screw Math",
+      "level": 2,
+      "paragraphs": [
+        "Even the stiffest aluminum jig cannot stop veneer tear-out if you push a dull twist bit too hard. Chuck a sharp 3/16\" (4.8mm) brad-point drill bit, run your drill at 1,200 to 1,800 RPM, and clamp a flat scrap hardwood backer block tightly behind the exit face on every door and drawer front. Keep the drill perpendicular to the steel bushing, let the brad-point spurs slice the exit fibers cleanly, and vacuum wood dust from the jig's stop corners between cuts so sawdust never throws a door 1/16\" out of square.",
+        "Before installing screws, check drawer construction. Doors and false sink-front panels are 3/4\" thick and take standard 1\" #8-32 machine screws. Working drawers almost always bolt through both a 3/4\" decorative drawer front and a 5/8\" or 3/4\" maple dovetail box (1-3/8\" to 1-1/2\" total thickness), requiring 1-1/2\" or 1-3/4\" #8-32 screws—unless you are boring inside a thin 1/4\" recessed Shaker panel with an open rear cutout, which drops screw length to 5/8\"."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should drawer pulls be centered vertically on the whole drawer or inside the Shaker panel?",
+      "answer": "Always check the outer frame vs. center panel proportion. On standard 6\" to 10\" Shaker drawers, centering vertically inside the recessed center panel looks balanced and matches the top/bottom rail reveal. On very shallow 4-1/2\" to 5\" top drawers where the recessed panel is under 1-1/4\" tall, ensure the pull's mounting foot fits inside the flat panel without rocking onto the angled bevel—or mount the pull centered on the upper rail if the drawer box clears."
+    },
+    {
+      "question": "What drill bit size should I use inside a 3/16\" cabinet hardware jig?",
+      "answer": "Use a 3/16\" (4.76mm) or 5mm brad-point bit for standard #8-32 UNC (4.17mm major diameter) and M4 x 0.7 (4.0mm) machine screws. That tiny 0.6mm–0.8mm clearance lets you nudge a pull square if a cabinet door has slight grain pull without enlarging the bore past the pull's foot."
+    },
+    {
+      "question": "Do I drill from the front or back of the cabinet door with a hardware jig?",
+      "answer": "Register and drill from the finished front face into a clamped rear backer block. Drilled front-to-back, the steel bushing prevents the bit from skating across slick lacquer or paint, and any tiny entry burr is covered by the hardware base while the clamped backer stops exit splintering on the inside face."
+    },
+    {
+      "question": "How do I avoid drilling the wrong corner on upper vs. lower doors?",
+      "answer": "Stick a piece of blue painter's tape over the target corner of every single door before picking up the drill. Group all left-hinged lower doors and right-hinged upper doors together if they share the same diagonal jig orientation—or strictly finish all left-hinged doors first, flip the stop, check against a taped door, and then drill all right-hinged doors."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "drill-cabinets-without-splintering"
+  ]
+}

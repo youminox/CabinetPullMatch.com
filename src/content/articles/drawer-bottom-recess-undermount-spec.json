@@ -1,0 +1,184 @@
+{
+  "id": 114,
+  "slug": "drawer-bottom-recess-undermount-spec",
+  "type": "informational",
+  "cluster": "drawer-slides-and-glides",
+  "title": "1/2\" Drawer Bottom Recess for Undermount Slides",
+  "metaDescription": "Why concealed Blum and Salice slides fail if your drawer bottom sits flush—and how to add spacer strips when retrofitting old boxes.",
+  "primaryKeyword": "undermount slide bottom recess",
+  "secondaryKeywords": [
+    "undermount slide bottom recess",
+    "drawer slides and glides guide",
+    "Blum TANDEM 563H specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"undermount slide bottom recess\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Blum TANDEM 563H"
+  ],
+  "specBadge": {
+    "holeCenter": "1/2\" (13mm) Max Bottom Recess",
+    "screwThread": "#6 x 5/8\" Truss / Locking Device Screws",
+    "material": "1/2\"–5/8\" Birch Plywood or Hardwood Sides",
+    "overlayOrLoad": "100-lb Dynamic / 9/16\" (14mm) Bottom Clearance",
+    "bestFit": "Concealed Undermount Drawer Boxes & Retrofits"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min read",
+  "wordCount": 1536,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Concealed undermount drawer slides such as the Blum TANDEM 563H and Salice Futura require a 1/2\" (13mm) maximum recess from the bottom edge of the drawer sides up to the underside of the drawer bottom. Flush-bottom boxes lack the hidden pocket needed for the steel runner and front locking clips, causing the drawer to bind or ride too high unless spacer strips are added.",
+  "products": [
+    {
+      "name": "Blum TANDEM plus BLUMOTION 563H Undermount Slide",
+      "badge": "Shop Standard Undermount",
+      "bestFor": "Custom 1/2\" to 5/8\" (12mm–16mm) drawer boxes requiring a true 1/2\" bottom recess and 100-lb soft-close",
+      "centerToCenter": "Opening Width Minus 1-21/32\" (42mm) Inside Box Width",
+      "material": "Cold-rolled zinc-plated steel with BLUMOTION hydraulic damper",
+      "finish": "Zinc-Plated Steel / Orange T51.1901 Locking Devices",
+      "priceRange": "$36–$48 per pair",
+      "keySpecs": [
+        "1/2\" (13mm) maximum bottom recess measured to the underside of the drawer bottom",
+        "Accommodates 1/2\" to 5/8\" (12mm–16mm) thick drawer side walls",
+        "100-lb static/dynamic load rating with 9/16\" (14mm) required bottom clearance"
+      ],
+      "pros": [
+        "Tool-free height, side, and tilt adjustments built into the front locking devices and rear runner",
+        "Consistent 42mm inside-width deduction simplifies batch milling across 1/2\" and 5/8\" boxes"
+      ],
+      "cons": [
+        "Will not fit 3/4\" (19mm) drawer sides without stepping up to the 563F series",
+        "Requires 35mm × 13mm rear notches plus Ø6mm × 10mm rear hook holes"
+      ],
+      "analysis": "The Blum TANDEM plus BLUMOTION 563H sets the North American shop benchmark for concealed undermount slides, and nearly every cabinetmaker error traced to it comes down to drawer-box recess math. Built for 1/2\" to 5/8\" (12mm to 16mm) drawer sides, the 563H tucks its steel carriage and orange T51.1901 front locking clips completely inside a 1/2\" (13mm) maximum pocket below the drawer bottom panel. That recessed cavity keeps the hardware invisible when the drawer opens while holding overall bottom clearance down to 9/16\" (14mm) from the underside of the bottom panel to the cabinet floor or lower rail. When paired with Blum's T51.1901.20 left/right locking clips, you gain smooth vertical height adjustment (+3mm), side-to-side play centering, and reliable soft-close action up to 100 pounds. Before ordering, confirm your drawer side wall thickness never exceeds 5/8\"—older 3/4\" solid-wood boxes require the Blum 563F model instead.",
+      "queryUS": "Blum TANDEM 563H undermount drawer slide with locking devices",
+      "queryES": "Blum TANDEM 563H guias ocultas cierre suave"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-flush-bottoms-fail",
+      "heading": "Why Concealed Slides Fail on Flush-Bottom Drawer Boxes",
+      "level": 2,
+      "paragraphs": [
+        "Unlike side-mount ball-bearing slides that bolt visibly to the outer cheeks of a drawer, concealed undermount slides ride inside the vertical shadow created by the drawer sides extending down past the bottom panel. On a flush-bottom drawer—common in older side-mount cabinets or stapled utility boxes—the bottom panel sits level with the lower edge of the sides (0\" recess).",
+        "If you try to screw a Blum TANDEM or Salice Futura locking device onto a flush bottom, two problems happen immediately. First, the locking device housing and slide carriage add roughly 9/16\" (14mm) beneath the drawer floor, forcing the box upward so the top edge slams into the cabinet rail or countertop apron. Second, the rear locating pin sits too low to drop into the drawer back, and the front clips stick down visibly underneath the front rail where nothing shields them from racking."
+      ]
+    },
+    {
+      "id": "undermount-recess-and-clearance-table",
+      "heading": "Exact Undermount Recess & Clearance Specs by Series",
+      "level": 2,
+      "paragraphs": [
+        "Not every undermount slide shares the exact same side-wall tolerance or inside-width deduction, even though the 1/2\" (13mm) bottom recess remains the standard across major European platforms. Check your box dimensions against this spec matrix before cutting plywood or spacer strips."
+      ],
+      "table": {
+        "headers": [
+          "Slide Series",
+          "Drawer Side Thickness",
+          "Max Bottom Recess",
+          "Required Bottom Clearance",
+          "Inside Box Width Formula"
+        ],
+        "rows": [
+          [
+            "Blum TANDEM 563H",
+            "1/2\" – 5/8\" (12–16mm)",
+            "1/2\" (13mm)",
+            "9/16\" (14mm) below bottom panel",
+            "Opening Width − 1-21/32\" (42mm)"
+          ],
+          [
+            "Blum TANDEM 563F",
+            "3/4\" (19mm)",
+            "1/2\" (13mm)",
+            "9/16\" (14mm) below bottom panel",
+            "Opening Width − 1-15/16\" (49mm)"
+          ],
+          [
+            "Salice Futura",
+            "1/2\" – 5/8\" (12–16mm)",
+            "1/2\" (13mm)",
+            "9/16\" (14mm) below bottom panel",
+            "Opening Width − 1-21/32\" (42mm)"
+          ],
+          [
+            "Grass Dynapro",
+            "1/2\" – 5/8\" (12–16mm)",
+            "1/2\" (13mm)",
+            "9/16\" (14mm) below bottom panel",
+            "Opening Width − 1-21/32\" (42mm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "measuring-dado-height-vs-bottom-recess",
+      "heading": "Dado Height vs. Bottom Recess: Avoid the Quarter-Inch Math Trap",
+      "level": 2,
+      "paragraphs": [
+        "Cabinetmakers frequently confuse the dado shoulder location on the table saw with the finished undermount recess. Manufacturers specify the 1/2\" (13mm) maximum recess from the bottom edge of the drawer side to the underside of the drawer bottom—never to the top face of the bottom panel.",
+        "If you mill a 1/4\" dado for a 1/4\" plywood bottom, setting your dado blade fence 1/2\" off the table places the underside of the bottom panel cleanly at 1/2\" (and the top surface at 3/4\"). Step up to a heavy-duty 1/2\" birch bottom panel for pots and pans, and the underside still must remain at 1/2\" max—meaning the dado upper shoulder climbs to 1\" up from the bottom edge. Keeping the recess slightly shallower, such as 7/16\" (11mm), still works within spec, whereas exceeding 1/2\" (13.5mm+) prevents the front locking clips from engaging the runner teeth."
+      ],
+      "callout": {
+        "label": "Pro Tip: Heavy Drawers With 1/2\" Bottoms",
+        "text": "When using a 1/2\" plywood drawer bottom on 1/2\" drawer sides, a full 1/4\" deep dado weakens the side wall. Instead, mill a 1/4\" × 1/4\" rabbet along the underside perimeter of the 1/2\" bottom panel so it drops into a shallower 1/4\" dado while keeping the center span rigid."
+      }
+    },
+    {
+      "id": "spacer-strip-retrofit-method",
+      "heading": "How to Add Spacer Strips When Retrofitting Flush-Bottom Boxes",
+      "level": 2,
+      "paragraphs": [
+        "Replacing existing side-mount slides with concealed undermount slides does not force you to throw away dovetailed maple boxes that happen to have flush bottoms. As long as your drawer box still leaves at least 3/4\" of total vertical clearance inside the cabinet opening (1/2\" for the added strips plus ~1/4\" top clearance), you can build the 1/2\" recess directly underneath the existing box."
+      ],
+      "bullets": [
+        "Check inside width first: measure the drawer's interior span between the side walls. For Blum 563H slides, it must equal the cabinet opening width minus 1-21/32\" (42mm), with ±1/16\" total wiggle room.",
+        "Rip maple or birch spacer strips exactly 1/2\" (13mm) tall by the exact thickness of your drawer sides (e.g., 1/2\" or 5/8\" wide). Avoid pine or MDF strips, which split when receiving locking-device screws.",
+        "Glue and 18-gauge brad-nail the spacer strips flush along the bottom edge of the left and right drawer sides—never spanning across the rear notch zone—so the old flush bottom now sits recessed 1/2\" above the bearing edges.",
+        "Add matching 1/2\" × 1/2\" cleats across the bottom of the drawer front (if needed for locking-clip screw purchase) and cut the 1-3/8\" (35mm) wide by 1/2\" (13mm) high rear notches at the back corners, leaving the rear bottom edge open for the runner tails.",
+        "Bore the two Ø6mm × 10mm deep rear hook holes into the drawer back—positioned vertically per the Blum template above the underside of the drawer bottom—before snapping the box onto the slides."
+      ]
+    },
+    {
+      "id": "side-thickness-and-width-trap",
+      "heading": "Watching Top Clearance, Side Thickness, and Rear Brackets",
+      "level": 2,
+      "paragraphs": [
+        "Adding 1/2\" spacer strips raises the entire box height by 1/2\" unless you mount the slides lower inside the carcass. Always verify vertical arithmetic before gluing strips: a Blum 563H slide needs 9/16\" (14mm) below the underside of the drawer bottom plus at least 9/32\" (7mm) of clear space above the top edge of the drawer sides so the box can tilt upward off the front locking pins for removal.",
+        "Finally, check wall thickness on vintage solid-wood drawers. Many 1980s and 1990s custom drawers used 3/4\" (19mm) poplar or oak sides. Standard 563H slides max out at 5/8\" (16mm) side walls; forcing a 3/4\" box onto 563H slides binds the orange clips against the runner body. Either rabbet the bottom 3/4\" of the outer cheeks down to 5/8\" or order the Blum TANDEM 563F series engineered specifically for 3/4\" sides (using the opening-width-minus-49mm inside formula)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can an undermount drawer recess be 3/8 inch instead of 1/2 inch?",
+      "answer": "Yes. Blum specifies 1/2\" (13mm) as the maximum bottom recess for TANDEM 563H and 563F slides, while 3/8\" (9.5mm) to 1/2\" (13mm) sits inside the working window. Just remember that a shallower 3/8\" recess drops the runner slightly lower beneath the drawer side edge, so check that you still maintain at least 9/16\" (14mm) total clearance below the underside of the drawer bottom."
+    },
+    {
+      "question": "What happens if my drawer bottom recess is deeper than 1/2 inch (like 5/8 inch)?",
+      "answer": "If the recess exceeds 1/2\" (13mm)—for instance, 5/8\" or 3/4\"—the front locking devices sit too high inside the pocket to clip onto the steel slide tips, and the rear locating hook will miss the 6mm bore hole in the drawer back. You must either trim 1/8\"–1/4\" off the bottom edge of the drawer sides or shim the front locking devices downward cleanly with rigid 1/8\" spacer pads."
+    },
+    {
+      "question": "Do I need rear notches if I add 1/2\" spacer strips to a flush-bottom box?",
+      "answer": "Yes—or even simpler, stop your left and right spacer strips 1-3/8\" (35mm) short of the rear corners if your drawer back already stops flush with the drawer bottom. If the drawer back drops down level with the new 1/2\" spacer edge, notch out 1-3/8\" wide × 1/2\" high at both rear bottom corners so the runner clears cleanly."
+    },
+    {
+      "question": "What size screws mount Blum T51.1901 locking devices under the drawer?",
+      "answer": "Use #6 × 5/8\" truss-head or pan-head wood screws driven angled up into the inside corners of the drawer front and side walls (or pre-mounted front sub-rail). Never drive screws straight upward into a thin 1/4\" plywood drawer bottom, as the tips will punch through inside the tray."
+    }
+  ],
+  "relatedSlugs": [
+    "best-100-lb-side-mount-drawer-slides",
+    "best-pull-out-trash-roll-out-slide-kits",
+    "best-soft-close-undermount-drawer-slides",
+    "blum-tandem-563h-vs-563f-review"
+  ]
+}

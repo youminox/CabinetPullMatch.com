@@ -1,0 +1,201 @@
+{
+  "id": 174,
+  "slug": "what-size-drill-bit-for-cabinet-pulls",
+  "type": "informational",
+  "cluster": "drilling-jigs-and-tools",
+  "title": "What Size Drill Bit for Cabinet Pulls? (#8-32 / M4)",
+  "metaDescription": "Why 3/16\" (4.8mm) is the universal sweet spot for #8-32 and M4 cabinet screws—giving clean clearance with 1/32\" micro-adjustment wiggle.",
+  "primaryKeyword": "drill bit size for cabinet pulls",
+  "secondaryKeywords": [
+    "drill bit size for cabinet pulls",
+    "drilling jigs and tools guide",
+    "Bosch 3/16\" Brad-Point specs",
+    "cabinet installation math"
+  ],
+  "searchIntentSummary": "Informational technical guide answering \"drill bit size for cabinet pulls\" with exact measurements, tables, and real Amazon recommendations.",
+  "amazonBrandsModels": [
+    "Bosch 3/16\" Brad-Point"
+  ],
+  "specBadge": {
+    "holeCenter": "3/16\" (0.1875\" / 4.8mm) Universal Clearance",
+    "screwThread": "#8-32 UNC (0.164\") & M4 x 0.7 (0.1575\")",
+    "material": "Brad-Point Alloy Steel / HSS",
+    "overlayOrLoad": "~1/32\" Micro-Adjustment Clearance",
+    "bestFit": "3/4\" Doors & 1-1/2\" Double-Front Drawers"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min read",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Use a 3/16\" (0.1875\" or 4.8mm) brad-point drill bit for virtually all #8-32 UNC and M4 cabinet pull and knob screws. Unlike a tight 5/32\" hole that forces threads to bite into wood, 3/16\" gives smooth slip-fit clearance plus roughly 1/32\" of play to level your hardware before tightening.",
+  "products": [
+    {
+      "name": "Bosch BP14602 3/16\" Brad-Point Drill Bit",
+      "badge": "Shop Standard Bit",
+      "bestFor": "Splinter-free through-holes in painted Shaker doors, maple stiles, and MDF drawer fronts",
+      "centerToCenter": "3/16\" (0.1875\" / 4.76mm) Diameter",
+      "material": "Alloy Steel with Ground Center Spur and Outer Scribers",
+      "finish": "Bright Polished Flute / Black Oxide Land",
+      "priceRange": "$6–$10",
+      "keySpecs": [
+        "3/16\" diameter with matching 3/16\" cylindrical shank for 3-jaw chucks",
+        "3-5/16\" overall length clears double-thick 1-1/2\" drawer fronts easily",
+        "Precision needle tip locks into jig bushings or awl dimples without skating"
+      ],
+      "pros": [
+        "Outer shearing spurs sever wood fibers ahead of the flute to minimize front-face tearout",
+        "Fits Kreg, True Position, and most aluminum cabinet hardware jig bushings natively"
+      ],
+      "cons": [
+        "Keep a spare in your pouch—the fine center brad point dulls fast if it taps a steel hinge plate",
+        "Not designed for stainless steel overlay plates or porcelain tile"
+      ],
+      "analysis": "When boring dozens of visible holes across freshly sprayed cabinet doors, a standard 118-degree twist bit likes to wander across the grain and leave ragged exit splinters on the inside stile. The Bosch BP14602 3/16\" Brad-Point Drill Bit solves both issues with a sharp central spur that pins directly onto your layout punch mark and twin outer scoring spurs that slice a clean perimeter ring before lifting chips out. Its 3-5/16\" overall length is long enough to bore clean through a 3/4\" drawer front stacked over a 3/4\" sub-front (1-1/2\" total thickness) in one straight pass without bottoming out the chuck against the finish. Because 3/16\" matches the hardened steel guide bushings inside popular cabinet hardware jigs, the bit runs concentrically without chewing up the sleeve.",
+      "queryUS": "Bosch BP14602 3/16 brad point drill bit",
+      "queryES": "Bosch 3/16 broca madera punta centradora"
+    },
+    {
+      "name": "Kreg KHI-PULL Cabinet Hardware Jig",
+      "badge": "Best Companion Jig",
+      "bestFor": "Repeating exact 3/16\" pull spacing from 2-1/2\" up to 5-1/16\" (128mm) across full kitchens",
+      "centerToCenter": "Indexed Metric & Imperial Guides (3/16\" Bushings)",
+      "material": "Glass-Filled Nylon Body with Hardened Steel Drill Guides",
+      "finish": "Kreg Blue / Precision Steel",
+      "priceRange": "$30–$38",
+      "keySpecs": [
+        "Hardened steel 3/16\" (4.8mm) drill guides resist bit wobble",
+        "Reversible edge guide aligns left and right doors without re-measuring",
+        "Note: 3/16\" drill bit is sold separately from the standard KHI-PULL kit"
+      ],
+      "pros": [
+        "Locks hole centers symmetrically across 3\", 3-3/4\" (96mm), 4\", and 5-1/16\" (128mm) pulls",
+        "Removable edge stop flips easily for centering pulls horizontally on drawer fronts"
+      ],
+      "cons": [
+        "Max single-pass center-to-center spacing stops around 5-1/16\" (128mm) without repositioning",
+        "Does not include a 3/16\" brad-point bit inside the package"
+      ],
+      "analysis": "Even the sharpest 3/16\" brad-point bit will drift if you freehand forty doors off pencil crosshairs. Pairing a Bosch 3/16\" bit with the Kreg KHI-PULL Cabinet Hardware Jig locks your perpendicular drill angle through hardened-steel guide bushings sized specifically for a 3/16\" (or 5mm) shaft. Once you set the edge-distance stop to match your Shaker stile centerline, flipping the jig lets you drill both left-swing and right-swing doors in seconds with zero layout math errors. Because Kreg ships the KHI-PULL without a bit in the box, picking up a quality 3/16\" brad-point bit at the same time prevents jobsite downtime.",
+      "queryUS": "Kreg KHI-PULL Cabinet Hardware Jig",
+      "queryES": "Kreg KHI-PULL plantilla tiradores muebles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-3-16-beats-5-32",
+      "heading": "The Thread-Diameter Math: Why 3/16\" Beats 5/32\" Every Time",
+      "level": 2,
+      "paragraphs": [
+        "Most cabinet pulls and knobs shipped in North America include either #8-32 UNC imperial machine screws or M4 x 0.7 metric machine screws. A #8-32 screw measures 0.164\" (4.17mm) across the outside of its threads, while an M4 screw measures 4.0mm (0.1575\"). Compare both numbers to a 5/32\" drill bit at 0.1563\" (3.97mm), and the problem becomes obvious immediately.",
+        "Drilling a 5/32\" hole leaves the opening tighter than the threads of both #8-32 and M4 fasteners. Instead of gliding freely through the cabinet stile, the machine screw acts like a coarse tap, biting into hard maple, oak, or dense MDF. If your drill wanders even one degree off square—or if your two holes for a 5-1/16\" (128mm) bar pull sit 1/32\" out of square—binding torque spikes as you tighten, often stripping the soft zinc or brass threads inside the pull base.",
+        "Stepping up to a 3/16\" (0.1875\" / 4.76mm) bit opens roughly 0.0235\" of clearance around a #8-32 screw and 0.030\" around an M4 screw. That subtle 1/32\" wiggle room lets you slide a long pull dead plumb before driving the screws snug, while standard #8 truss heads (0.38\"–0.44\" wide) and pan heads (0.32\" wide) still cover the hole completely."
+      ],
+      "callout": {
+        "label": "Fastener Length Rule",
+        "text": "Hole diameter is only half the math: use 1\" (#8-32 x 1\") screws for single 3/4\" cabinet doors and slab drawer fronts, and step up to 1-1/2\" or 1-3/4\" breakaway machine screws when fastening through a 3/4\" drawer front plus a 1/2\" to 3/4\" drawer box sub-front."
+      }
+    },
+    {
+      "id": "drill-bit-sizing-table",
+      "heading": "Cabinet Hardware Screw vs. Drill Bit Size Chart",
+      "level": 2,
+      "paragraphs": [
+        "While #8-32 and M4 fasteners cover roughly 90% of kitchen knobs and standard bar pulls, oversized 12\" to 18\" appliance pulls and lightweight vintage knobs change the equation. Always caliper or test-fit your fastener threads before boring an entire bank of drawers."
+      ],
+      "table": {
+        "headers": [
+          "Hardware Screw Thread",
+          "Major Thread Diameter",
+          "Recommended Drill Bit",
+          "Clearance Play & Best Application"
+        ],
+        "rows": [
+          [
+            "#6-32 UNC (Vintage / Light Knobs)",
+            "0.138\" (3.51mm)",
+            "5/32\" (0.156\" / 4.0mm)",
+            "0.018\" play; prevents small #6 heads from slipping"
+          ],
+          [
+            "M4 x 0.7 (Euro Standard Pulls)",
+            "0.1575\" (4.00mm)",
+            "3/16\" (0.188\" / 4.8mm)",
+            "0.030\" play; smooth slip-fit with 1/32\" adjustment"
+          ],
+          [
+            "#8-32 UNC (US Standard Pulls)",
+            "0.164\" (4.17mm)",
+            "3/16\" (0.188\" / 4.8mm)",
+            "0.024\" play; universal fit for 3\" to 10-1/16\" pulls"
+          ],
+          [
+            "M5 x 0.8 (Heavy Euro Handles)",
+            "0.1969\" (5.00mm)",
+            "7/32\" (0.219\" / 5.5mm)",
+            "0.022\" play; clears metric M5 bolts cleanly"
+          ],
+          [
+            "1/4\"-20 or M6 (Appliance Pulls)",
+            "0.250\" / 0.236\" (6.0mm)",
+            "9/32\" (0.281\" / 7.1mm)",
+            "0.031\" play; pair with 1/4\" flat washers inside door"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "brad-point-vs-twist-bits",
+      "heading": "Brad-Point vs. Standard Twist Bits: Stopping Exit Blowout",
+      "level": 2,
+      "paragraphs": [
+        "Even with the exact 3/16\" diameter locked in, bit geometry determines whether the inside face of your cabinet door looks shop-made or shredded. Standard 118-degree general-purpose twist bits push wood fibers outward as the tip breaks through the back of a stile, tearing nasty chips out of red oak, birch plywood, and painted MDF.",
+        "A wood-cutting brad-point bit prevents that tearout through two design features: a sharp needle center spur that anchors directly into your awl mark or jig bushing without skating on semi-gloss conversion varnish, and raised outer spurs that shear a crisp circle before the main cutting lips evacuate waste."
+      ],
+      "bullets": [
+        "Clamp a scrap maple or MDF backer block tightly against the exit side whenever drilling bare or clear-coated doors without a jig.",
+        "On double-front drawers, ease off drill feed pressure during the final 1/4\" of travel so the bit exits cleanly inside the drawer box.",
+        "If a bit hits an old 3-3/4\" (96mm) vs. 4\" (101.6mm) hole mismatch, never angle the bit sideways to wallow out the wood—step one hole up to 7/32\" and use a #8 fender washer behind the screw head."
+      ]
+    },
+    {
+      "id": "double-front-drawer-tips",
+      "heading": "Drilling Double-Thick Drawer Fronts Without Wandering",
+      "level": 2,
+      "paragraphs": [
+        "On five-piece Shaker doors you drill through a single 3/4\" stile, so even slight drill tilt rarely shifts the exit point more than 1/64\". Drawers are far less forgiving: boring through a 3/4\" decorative drawer front, an air gap or adjustment screw pocket, and a 1/2\" to 5/8\" birch dovetail sub-front doubles your drilling depth to nearly 1-1/2\".",
+        "Keep your drill motor perpendicular in both planes—or rely on hardened jig bushings like the Kreg KHI-PULL or True Position TP-1934—so the 3/16\" bit never drifts across the seam between the false front and the drawer box. Before finalizing your pull holes, temporarily drive two #8 x 1-1/2\" installation screws through the handle so they clamp the false front tight against the box without bowing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use a 5/32\" drill bit instead of 3/16\" for cabinet pulls?",
+      "answer": "You can only use 5/32\" (0.156\") comfortably for smaller #6-32 screws (0.138\"). For standard #8-32 (0.164\") and M4 (0.1575\") cabinet pull screws, 5/32\" is actually smaller than the screw threads, forcing them to thread directly into the wood and eliminating any micro-adjustment play."
+    },
+    {
+      "question": "Will a 3/16\" hole be too big for the screw head on cabinet knobs?",
+      "answer": "No. Standard #8-32 and M4 cabinet hardware screws feature truss or pan heads measuring roughly 5/16\" to 7/16\" (0.32\"–0.44\") in diameter, giving plenty of shoulder bearing around a 3/16\" (0.1875\") bore. If a knob includes unusually narrow #8 fillister heads, slip a #8 flat washer under the head."
+    },
+    {
+      "question": "What drill bit size do I need for 12-inch or 18-inch appliance pulls?",
+      "answer": "Heavy-duty appliance pulls almost always ship with 1/4\"-20 or M6 bolts rather than #8-32 screws. Step up to a 9/32\" (or 17/64\") drill bit for smooth slip-fit clearance, or drill 1/4\" if you want a snug zero-play fit on solid wood panels."
+    },
+    {
+      "question": "Should I drill cabinet pull holes from the front or the back?",
+      "answer": "Always drill from the front (finished) face inward using a jig or brad-point bit while holding a scrap wood block firmly against the inside face. Drilling from the front keeps your visual layout exact and forces any minor exit splintering to happen inside the cabinet where washers and screw heads hide it."
+    }
+  ],
+  "relatedSlugs": [
+    "best-35mm-concealed-hinge-jigs",
+    "best-cabinet-hardware-drilling-jigs",
+    "true-position-tp1934-vs-kreg-pro",
+    "best-self-centering-vix-hinge-bits"
+  ]
+}
