@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/budget-calculator/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/guides/`, lastModified: latestArticleDate, changeFrequency: "daily", priority: 0.85 },
     { url: `${SITE_URL}/about/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/carlos-eden-lingan-borja/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/contact/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.4 },
     { url: `${SITE_URL}/privacy-policy/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "yearly", priority: 0.3 },
     { url: `${SITE_URL}/terms-of-service/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "yearly", priority: 0.3 },

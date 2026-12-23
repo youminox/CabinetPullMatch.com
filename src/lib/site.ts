@@ -10,7 +10,7 @@ export const LAUNCH_DATE_ISO = "2026-12-17";
 export const REVALIDATE_SECONDS = 86400;
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   location: "Lima, Peru",
   email: "info@charlielingan.com",
 };

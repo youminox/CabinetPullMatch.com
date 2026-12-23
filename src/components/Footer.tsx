@@ -89,10 +89,22 @@ export default function Footer() {
                   Contact &amp; Legal Notice
                 </Link>
               </li>
+              <li>
+                <Link href="/carlos-eden-lingan-borja/" className="transition-colors hover:text-[#f5f1e6]">
+                  Website Owner
+                </Link>
+              </li>
             </ul>
-            <p className="mt-4 text-[11px] leading-relaxed text-[#8f8a81]">
-              Operated by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}) ·{" "}
-              <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-[#e5c68f]">
+            <p className="mt-4 text-[11px] leading-relaxed text-[#d6d0c4]">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-[#e5c68f] underline underline-offset-2 transition-colors hover:text-[#f5f1e6]"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              . ·{" "}
+              <a href={`mailto:${LEGAL_OWNER.email}`} className="text-[#a8a29e] underline hover:text-[#e5c68f]">
                 {LEGAL_OWNER.email}
               </a>
             </p>

@@ -29,6 +29,7 @@ export async function GET(
       { loc: `${SITE_URL}/budget-calculator/`, lastmod: LAUNCH_DATE_ISO, changefreq: "weekly", priority: "0.9" },
       { loc: `${SITE_URL}/guides/`, lastmod: LAUNCH_DATE_ISO, changefreq: "daily", priority: "0.8" },
       { loc: `${SITE_URL}/about/`, lastmod: LAUNCH_DATE_ISO, changefreq: "monthly", priority: "0.5" },
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: LAUNCH_DATE_ISO, changefreq: "monthly", priority: "0.6" },
       { loc: `${SITE_URL}/contact/`, lastmod: LAUNCH_DATE_ISO, changefreq: "monthly", priority: "0.4" },
       { loc: `${SITE_URL}/privacy-policy/`, lastmod: LAUNCH_DATE_ISO, changefreq: "yearly", priority: "0.3" },
       { loc: `${SITE_URL}/terms-of-service/`, lastmod: LAUNCH_DATE_ISO, changefreq: "yearly", priority: "0.3" },
