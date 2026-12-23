@@ -33,8 +33,7 @@ export default function AffiliateDisclosurePage() {
           Amazon.com and Amazon.es.
         </p>
         <p>
-          When you click a product recommendation link on this site (marked with{" "}
-          <code>rel=&quot;nofollow sponsored&quot;</code>) and complete a qualifying purchase on
+          When you click a product recommendation link on this site and complete a qualifying purchase on
           Amazon, we may receive a small referral commission at <strong>no additional cost to you</strong>.
           This commission supports ongoing research, calculator maintenance, and editorial hosting
           without influencing our engineering verdicts or brand rankings.
